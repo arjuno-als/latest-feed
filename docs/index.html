@@ -152,7 +152,8 @@
 <script>
 (() => {
 const SEED = null; // replaced in preview builds
-const FEED_URL = 'feed.json';
+// Live data comes straight from GitHub, so the page can be hosted anywhere (Cloudflare) and never needs redeploying.
+const FEED_URLS = ['https://raw.githubusercontent.com/arjuno-als/latest-feed/main/docs/feed.json', 'feed.json'];
 const REFRESH_MS = 10 * 60 * 1000;
 const GAP = innerWidth < 700 ? 560 : 640;
 const START = 260;
@@ -355,10 +356,12 @@ function showUpdated() {
 }
 async function load(first) {
   let data = null;
-  try {
-    const r = await fetch(FEED_URL + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
-    if (r.ok) data = await r.json();
-  } catch {}
+  for (const u of FEED_URLS) {
+    try {
+      const r = await fetch(u + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+      if (r.ok) { data = await r.json(); break; }
+    } catch {}
+  }
   if (!data) data = SEED;
   if (!data) return;
   const before = new Set(feed.items.map(i => i.id));

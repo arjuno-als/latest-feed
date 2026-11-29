@@ -1,29 +1,16 @@
 {
-  "updated": "2026-11-29T11:31:53.699Z",
-  "count": 272,
+  "updated": "2026-11-29T11:53:55.895Z",
+  "count": 236,
   "sources": {
-    "bing": 11,
+    "bing": 0,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 12,
-    "google+Arjun Kanungo interview": 10,
+    "google+Arjun Kanungo song": 54,
+    "google+Arjun Kanungo concert": 28,
+    "google+Arjun Kanungo interview": 45,
     "google+Arjun Kanungo Island Vision": 5,
-    "google+Arjun Kanungo new single": 27,
+    "google+Arjun Kanungo new single": 48,
     "google-hi": 23,
-    "history-2014": 1,
-    "history-2015": 6,
-    "history-2016": 8,
-    "history-2017": 9,
-    "history-2018": 12,
-    "history-2019": 9,
-    "history-2020": 23,
-    "history-2021": 14,
-    "history-2022": 53,
-    "history-2023": 11,
-    "history-2024": 12,
-    "history-2025": 20,
-    "history-2026": 33,
     "youtube": 15
   },
   "items": [
@@ -52,7 +39,9 @@
       "id": "1282ed28b36f",
       "story": "4d79ba02fd4f",
       "spread": 11,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -73,13 +62,15 @@
       "url": "https://www.musiculture.in/arjun-kanungo-charlie-jeer-simone-ashley-so-good",
       "source": "MusiCulture",
       "date": "2026-11-20T12:00:00.000Z",
-      "image": "",
+      "image": "http://www.musiculture.in/wp-content/uploads/2026/11/PHOTO-2026-11-20-14-13-03-1.jpg",
       "via": "bing",
       "domain": "musiculture.in",
       "id": "c22160935f77",
       "story": "4d79ba02fd4f",
       "spread": 11,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -100,13 +91,15 @@
       "url": "https://radioandmusic.com/news-entertainment/arjun-kanungo-teams-up-with-charlie-jeer-and-simone-ashley-on-a-new-version-of-so-good",
       "source": "Radio and Music",
       "date": "2026-11-20T09:30:00.000Z",
-      "image": "",
+      "image": "https://radioandmusic.com/wp-content/uploads/2026/11/Arjun-Kanungo.jpg",
       "via": "bing",
       "domain": "radioandmusic.com",
       "id": "663134f85d25",
       "story": "4d79ba02fd4f",
       "spread": 11,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -127,13 +120,15 @@
       "url": "https://www.dailyprabhat.com/arjun-kanungo-charlie-jeer-collaborate-for-new-version-of-track-so-good",
       "source": "Daily Prabhat",
       "date": "2026-11-19T18:00:00.000Z",
-      "image": "",
+      "image": "https://www.dailyprabhat.com/wp-content/uploads/2026/11/ANI-20261119163949-3iq5FS.jpg",
       "via": "bing",
       "domain": "dailyprabhat.com",
       "id": "1db7c8d6b2f3",
       "story": "4d79ba02fd4f",
       "spread": 11,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -147,7 +142,9 @@
       "id": "a2884aad0509",
       "story": "4d79ba02fd4f",
       "spread": 11,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -168,13 +165,15 @@
       "url": "https://aninews.in/news/entertainment/music/arjun-kanungo-charlie-jeer-collaborate-for-new-version-of-track-so-good20261119221006",
       "source": "ANI News",
       "date": "2026-11-19T16:40:00.000Z",
-      "image": "",
+      "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261119163949-thumbnail-320x180-70.jpg",
       "via": "bing",
       "domain": "aninews.in",
       "id": "292854d1048f",
       "story": "4d79ba02fd4f",
       "spread": 11,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -200,7 +199,10 @@
       "domain": "msn.com",
       "id": "4d79ba02fd4f",
       "story": "4d79ba02fd4f",
-      "spread": 11
+      "spread": 11,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -283,13 +285,15 @@
       "url": "https://www.mediainfoline.com/alliances/the-hello-group-india-signs-arjun-kanungo-to-worldwide-exclusive-management-bookings",
       "source": "MediaInfoline",
       "date": "2026-01-12T10:00:00.000Z",
-      "image": "",
+      "image": "https://www.mediainfoline.com/wp-content/uploads/2026/01/The-Hello-Group-x-Arjun-Kan.jpg",
       "via": "bing",
       "domain": "mediainfoline.com",
       "id": "cce861f1a934",
       "story": "2873a4169a56",
       "spread": 4,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -297,13 +301,15 @@
       "url": "https://www.musicplus.in/arjun-kanungo-global-management-deal-the-hello-group-india-sony-music-2026",
       "source": "MusicPlus",
       "date": "2026-01-12T08:00:00.000Z",
-      "image": "",
+      "image": "https://www.musicplus.in/wp-content/uploads/2026/01/arjun-kanungo_musicplus-1.jpg",
       "via": "bing",
       "domain": "musicplus.in",
       "id": "8167a071a485",
       "story": "8167a071a485",
       "spread": 1,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -376,13 +382,15 @@
       "url": "https://t2online.in/music/indian/arjun-kanungo-on-performing-in-kolkata-on-nye-and-about-2026/2002979",
       "source": "t2ONLINE",
       "date": "2026-01-04T04:14:00.000Z",
-      "image": "",
+      "image": "https://images.t2online.in/cdn-cgi/image/width=1280,height=720,fit=cover,gravity=face,quality=50,format=auto/https://apis.t2online.in/getImageStream/3560/1767500381313.jpg",
       "via": "bing",
       "domain": "t2online.in",
       "id": "1c284c8d6539",
       "story": "1c284c8d6539",
       "spread": 1,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -735,7 +743,9 @@
       "id": "e052490796fc",
       "story": "e052490796fc",
       "spread": 1,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -944,7 +954,9 @@
       "id": "4659065a3d98",
       "story": "4659065a3d98",
       "spread": 2,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -1010,7 +1022,9 @@
       "id": "1ff583f28451",
       "story": "1ff583f28451",
       "spread": 1,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -1050,7 +1064,9 @@
       "id": "90e2dbfd04c0",
       "story": "90e2dbfd04c0",
       "spread": 2,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -1064,20 +1080,6 @@
       "id": "e180c4fceaa8",
       "story": "e180c4fceaa8",
       "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: After a songs becomes a hit, music labels tell us replicate it, which is insulting",
-      "url": "https://www.hindustantimes.com/entertainment/music/arjun-kanungo-supports-amaal-mallik-s-decision-to-focus-on-independent-music-says-non-film-is-the-future-101681109960171.html",
-      "source": "Hindustan Times",
-      "date": "2023-04-09T23:59:00.000Z",
-      "image": "https://www.hindustantimes.com/ht-img/img/2023/04/10/1600x900/Recently--Arjun-Kanungo-tweeted-to-support-singer-_1681109955066.jpg",
-      "via": "bing",
-      "domain": "hindustantimes.com",
-      "id": "aee6357bf16f",
-      "story": "aee6357bf16f",
-      "spread": 1,
-      "imageTried": true
     },
     {
       "type": "news",
@@ -1185,6 +1187,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo on Life After Marriage: 'We Have Not Even Been to Our Honeymoon Yet' | Exclusive",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcnFCNVpfWW5CazRfM3dPajV1cDc5b3M3T01NakpTdlZrWFcya09Ha3pSR3Rham53WWVNc2k1aXF5aTVzeWpZUFhVT05Lc0RtbDFxbnlRcjY3SFNvYTc2bnFJWkJsQTRZUVJXNXpfSVNRUnJaVGwwdW5OVHNXQ1k0WncwTE9FUnMydk03VnhYVURHWFkyNmtJRWxVM2tXaDVIeFhsdldtTjdRUzFRZ2p1RUlUbEVkbUdvQ1V3ZFhPLUpCVTdYNkFqRnJnT1lCRllDTE1j0gHYAUFVX3lxTE9jX2tIbW9LRzBnbElOTC1vNVkyWDFzSngxTlgta1ljQWpaX3ZFdXR3MVFWZUIxb3MyZHlJQm9nYWtVUFNoMzRIQlg0cWF0WFhUa3Bacl9oTEhfcFNaakpPQ0JKRDBLamtSWmQwbUdUa3JNMklHV0hKVU1NZDR6aUcwWFlwdmFHcWdjb243Yml2S1MtdmFhRi1zcWhvT3ppN1JnQS1kQXlLdXpiU3BSb1hhbVBYcl9FTjQ5ZlVMTTNLdkxxYktIWmNlMnBiSEh3by1FR2pRbEw4ZA?oc=5",
+      "source": "News18",
+      "date": "2022-10-17T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "6c00f5106881",
+      "story": "6c00f5106881",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo, Tulsi Kumar's 'Killer Haseena' is lethal, gothic and mysterious",
       "url": "https://timesofindia.indiatimes.com/entertainment/hindi/music/news/arjun-kanungo-tulsi-kumars-killer-haseena-is-lethal-gothic-and-mysterious/articleshow/94537016.cms",
       "source": "Indiatimes",
@@ -1195,7 +1210,9 @@
       "id": "45a1ec1b72bc",
       "story": "7516376750d2",
       "spread": 2,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -1209,7 +1226,8 @@
       "id": "7516376750d2",
       "story": "7516376750d2",
       "spread": 2,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true
     },
     {
       "type": "news",
@@ -1249,7 +1267,8 @@
       "id": "f4ee60f7a696",
       "story": "f4ee60f7a696",
       "spread": 1,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true
     },
     {
       "type": "news",
@@ -1315,7 +1334,9 @@
       "id": "44ce3439f565",
       "story": "44ce3439f565",
       "spread": 1,
-      "imageTried": true
+      "imageTried": true,
+      "inspected": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -1852,6 +1873,19 @@
     },
     {
       "type": "news",
+      "title": "Here are some loved-up photos of Arjun Kanungo and Carla Dennis ahead of their wedding ceremony",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOQnprWUVNMU9mN19YNnQwT192bVEwZURtNHJIYXNaSW1tWGJ5SEZmWlktQ0hldXBHeW80Z1I2Zmg5V3lNNUxPOE5kM0F3ZlBjVjJGVTdUV2ppTHh0MGxzUGxoVDNhYmJLRW5ibXFpcGx0SlRkdVFTTTd3TUZ5YlhYMGZvLXVHQ04xN3k3b0xsLVRBWnF3YURURzVfMlViNlZDMVo4S3BwcGlIejdFNS1kYjdpTVlHb3NPN1lQXzJlelBxanU1UW1lbXIwWk1hMVlpb1l6NVd5V2drMlZfeW5DWkh4REVPaGcyTXBmSVV5aTZBSHVfNDdLOG82SQ?oc=5",
+      "source": "Mid-Day",
+      "date": "2022-08-01T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mid-day.com",
+      "id": "065d9c1a841b",
+      "story": "b0a909088fd6",
+      "spread": 2
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo to marry long-time girlfriend Carla Dennis: ‘She has changed my life’",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSXNMU2hrQU1LVzVDQXU4TXNhakwtSVdpMTloQnJfQmhCU3UtZnRJdTFPVXFFd05tNzZDSl82Wm9GM0t6S2JYUVdGd3FoSHFuNWU3czRCdnZFaEZPU3pINllnUWhYaGlnQy1ZVk53ZzRnb0RpT1dMbzF5MV9BYS01ZWJfVlhFZjk5bTdDVkxfY2VZcEhDcmxVQUZscWpsSDVqLUVKNmNHTnlCY3RrT0NZZE14QVdERVp3dlVhTE1Ld3pSY25tSjBfbE1HbUlLRjhoRWNZWjVPczdSd2E2SEZvVGYtWjE1WGxhUVh30gHyAUFVX3lxTE8tSW9IQmRpc2FJbkduRHU3Nl9fWWREb3ZJVEU0bkNKbXJYdDVIZ2N4S2hnNlA2Z1lBaWxpVWJCSTJFS204OGVMOTNMUVRIZTBBeEFQQXh5T3ZuSnFKMUNQYTBwWVFYaFQycDR0Y3JMd2R4eHNXYl9QOUllQklqSm9IM2paRUZTc08yOVhSeVIzVHo1azFmNFUwN3BEOWRPOTFXZHEwMU5rLTBLTmd2eVE4NUN2ajRjRzlQR1V4OXVxSVFnc25fWWZaU24xSEltbjhNLUpKTDVNNUVMQktobzV4NkxqcVZuNnJvLVRRV2wzUmp3?oc=5",
       "source": "The Indian Express",
@@ -1939,7 +1973,7 @@
       "domain": "thestatesman.com",
       "id": "b0a909088fd6",
       "story": "b0a909088fd6",
-      "spread": 1
+      "spread": 2
     },
     {
       "type": "news",
@@ -3083,487 +3117,6 @@
       "domain": "dnaindia.com",
       "id": "05e3bc0b8347",
       "story": "05e3bc0b8347",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Hindi Song Fursat Sung By Arjun Kanungo Feat. Sonal Chauhan | Hindi Video Songs",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLTNVUzllZmFTUXRHT1JCdGVZTW0xTDU2SUdKU2ZBSktFN1c2dlA1VmpERkxIbGRzNE13cDIweUNjS0JURGdrR0JBUFFTa25MM3o4dkNCNlhldmFkX2RUc0htU2lfRlFXZ3JfVDFkTnR0aFJEOGtpejRQdC1qbnROczdQdGJvQ2VvMFhFYkQzX3FaU0x1VExfZFlCNVdmLXIyekFXb05FdVJQT1huX0h5ajY5aEhxUGg0eE9qLUxXcnM5VnRBUl9iQXJjWENMRTJDXzVjRXB0U01xeWRzZTRrOWpOM2Y?oc=5",
-      "source": "The Times of India",
-      "date": "2018-08-02T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "6f21b56d8ca2",
-      "story": "6f21b56d8ca2",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Hindi Song Baaki Baatein Peene Baad Sung By Arjun Kanungo Feat. Badshah",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOLUU4aU5YUGJuSWR3QUFUeFdibE9veXNUVmdpRG5aNjZNbnA1clJCNHFabl9sb0p5bUlxTmtJOS1CYkwta1I0VEMyaGNtTXkwM3AwWHhTX3lsd3FxbmZyVzBGNUdya1o4Y2ZiZUNyalVIR2V5b1pnQURtaXdPZWJZVHhNOGIwMDJxdUhOV1hoUzRqbzF2dEg2alN2MmtxX2gwQ2FqNmkxS21ILUtoNGpBd0gzdGtKbFBJMHQ0RjJEeHVFcW85dUY2RXo2bkRuZGRFaWNNOGpVel9LZTB6V1otODByTVQtOUM2Tm5uQ2lId0pFTDhG?oc=5",
-      "source": "The Times of India",
-      "date": "2018-07-28T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "44bd055dbe8f",
-      "story": "44bd055dbe8f",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo on his career: “I’ve made every move carefully…”",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbjByaTY1c0RpY2czR0d4Y0dlbTRTNjZ2UVZDMVo0Ul9wU2ZTRjJKOUVHSXhOQ2JPWFdwdUJPQ1YyUHJHd3JaSzNUTkwyNHU5VFl3R1FPZVlqcWVBeTl4dVN4dS1YVGFieXpXR0RaT1ZBbWZ0VDlBY2VSSUxQU1NaaGF3ZDZRQQ?oc=5",
-      "source": "BizAsiaLive",
-      "date": "2018-07-26T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "bizasialive.com",
-      "id": "70a4c5e78f46",
-      "story": "70a4c5e78f46",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "I had no music scene till I was 18: Arjun Kanungo",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSGxCdlZyTkQtUjhRam1CZ2lQMFREYWcxQVNtRFEwSFRjcEhxb004cGF0MHdMSVVOTW1JNmVWNUZKYVNGczVkTThaNnlILTVlUFFMM1pfazBRTzM3VGFCdnA5Z0tWYjhTR1FOZzN4dGl6TDVLLWVvRjlqSjZaaUR0ZThrbXlnakJaNjk3V1V2ZXhiWDRuSnI0dzg2NzRjd9IBowFBVV95cUxNcHNwenB5NjBCTENNSkF5X0tDMW1vY1FJQlZWRkU2cG81SDJCY254ZjdwUWFSTWcwQVBhcU10OXZ1alVxMVNvNWZhZkYzVDNhd19Xd0tYUEFNNWFOUWxMS2g1aE1FMXJwTi1fc2JUS1Exb2JzNU9YUUpqR3d3QUZsMlJBWTBub2YtVlVxX0xTaU1qTEFic1lyY1hlaHppaWJmSzFj?oc=5",
-      "source": "The Statesman",
-      "date": "2018-07-19T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "thestatesman.com",
-      "id": "95aa0b997f12",
-      "story": "95aa0b997f12",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Hindi Song La La La Sung By Neha Kakkar ft. Arjun Kanungo",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObFVzNXNQREljbG9CdEt2UnVnMHhZU2tkMVpSOHJZLXNrR0NBbkhkY0V6Nmx2SlpYUkxtMWY1bnExWlBodVlDLUI2aWc3YkhfR0x6MGQ2NGJJYXA0ZE5xcmpqaHBGUTV2RnlJWXpqMUtMQ1VhU0JmQU44eDFBZnBDUE9McUVHRUFsQ2tBaVYwbXZwR202azJKSFc3Qk9KRmpSNkNMbzdOQ0cxVzd5Rjk2WlpOeXREbVpkc3ZJZTJYLWhFLUlUd1VVTEJBZG5MQnZEUzlnQmtoMVJHUE5YbTl1S0l3?oc=5",
-      "source": "The Times of India",
-      "date": "2018-07-13T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "3ae4929c896b",
-      "story": "3ae4929c896b",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "I have my whole life to do Bollywood: Arjun Kanungo",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVFBnNGRsZElWdmFaX1VOMExiMm5uTm13bzhrR1B6WnlRcGwzckZKVEVYT2ZYTEpDTXhWOE1kQUNuRzQ4SUJHUENRcld0Ynozam1XOTBIa0ZZY3k5a1FmTkJMSl91WDJGVFllZ19RSDdWX29uR0tNSjhmY0hWNlFsNmdmWHRoeE5rZjhZeDZaS3RUalI0M01UdlhLNlE2N1JyYWdjRWd0RUZIS1XSAbABQVVfeXFMTU03ek44ZTJXd2s3Z3JOeFlndEJiNl9memx2WEl3MVJxRnBmRDd5UlVtZDVxd0VQYTdhVGdfQk80SWlRcnJpcFNoMHFqa2paUHFoa1UzWEJrRnpZX1NjekhPVVMwZm00c0NrUXc2WWN6d2pPSG05czZTZFdJU01wazRteUFqVzE4bk5YY3RXQzgwbEVLVEpEd0VvQjgxVVRjNlppU2FwMG9tMjJncm5ZMmo?oc=5",
-      "source": "DNA India",
-      "date": "2018-07-11T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "dnaindia.com",
-      "id": "e134069fd6bb",
-      "story": "e134069fd6bb",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: I would love to sing more for Bollywood; it’s just that right now my focus is on singles",
-      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOMEJNbXkzVmN1R19OV0xudHUxOEh3czI4dzVialNVa0pybmtnTmVjRXo5aU45c2FvUURKckp1TWhQRWRQeXIwWlByMFZLci1HTXBOeDl6V3B3MUlIMy10QlJCLXhhU3JWRGJ0NjJxbWRKdXZ6Sk5URElRVGtwZDFveVNsWXRTSzlia2QxSUVjZGJFTE93cXo4NzNjM0RiNzZfdHhEREVETFhqMVpmaGRLc1F5a3VfNzdWZmNrNjh2VHhtSTY1WVJyMnItX0RPMDRYME42S2tNVXE3STdCcEtUTFdEbXBJbHdTQXByelAzdEVfU0FmbGt6anRUTnk1dkRtOTBYMFJMX2JIdkhraGtvUU10c1J0QmlFUjk4MNIBogJBVV95cUxOeDU0N1ZtWld0N1N5bFEwa1NhSzhXRGFRU3dGVjRwdTFXd2pzTlJOX1NCaUdpM3QxQ3R2eDl6Nm9FVkJsUDZmS2Vud21iczk3Tk9Hb1kyZjRzSFdxb1Zlc1hzVTlVZmhqYW15Y1p6Zld3Q05UZzhLZndJWXZCUTFIeFhTaFkzVTZtRURkblRXMDRqZUdOOUw3X0tZYjJHSjIyR05HVDlJQTU2WENWMTBUcmJTZk9qTzdldTg4cXUxMnZFWGdncVdYdlBnaHptcDliVmhUa2JWbHVmWmhDZTFHaFhIclA2NmcySGtDU3VuQmF2UXVsOTdpWmlzWk1EeWkxQ0JudzV3QlNEWk5CYjJoRzlhWndNSUJFT3hNTjNXS1VnQQ?oc=5",
-      "source": "The Times of India",
-      "date": "2018-07-02T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "3a57118b6286",
-      "story": "3a57118b6286",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "In Video: Arjun Kanungo ft. Momina Mustehsan – Aaya Na Tu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRXpkRjVxWXhVaEJ5MndUbFNuVDg5WENtSTQ4d1JqRnBWdEdoeE1kNnB0VE5PWkZ1c0VRa0hXMTFxRmlsNUsxZjBzN2RxajdTcDVzZFlZREdYSE1FMWg1aUxXaVdEMmZnUkVNbUtMMDNGbk8wTTBpV21PeDBrZTFVS3RvTW5JZkhI?oc=5",
-      "source": "BizAsiaLive",
-      "date": "2018-07-02T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "bizasialive.com",
-      "id": "ada13c859a4f",
-      "story": "ada13c859a4f",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo and Momina Mustehsan sing about love that didn't last",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1IyQXJpVVFwSlMxM2tBWS1QeUVvYWpzcWx6QnJrVGV3cUw0ZVI0bzkyR3ZwYUVYaUxzb0V3T0FLWjVhVzZ5bmgtTE1qdTVOTW5VLVlkTEdzeVloeEtqRE1haGVmQ1NwNlFCS3d2eEpBekkzTWlZajlsdEQtZW5PaVV0QU96eGpuU3dkVGhPZWU1SXV3NU83OXpyNzdQWGNzUDJzY21zdVpzeldjVnJGMXlxUXdZTl9veUhSa0xiaw?oc=5",
-      "source": "Mid-Day",
-      "date": "2018-06-24T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "mid-day.com",
-      "id": "9e48b98a7918",
-      "story": "9e48b98a7918",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Kunaal Vermaa's collab with Arjun Kanungo",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMmE5Tk5KTWpZZ2lCQUxfdWZSQnpOdnRjY0xVa0l3TGl3X1lqUm5kMzVKdUxkVDJuZEs2T21NZXhqSTZTRWVUOGpOSmRvcDFfcWhuMVRfUDEyV2U3blRyQ1JvODRKVUp0SklkbzA1N0QwSVNFM0lwbjVJSG1GS3hfeS1qaU41c2s4Z0wxY0dPMVcteTZOM3hHMXRJc9IBoAFBVV95cUxQOThERS1SSnU2UUc5MEN0WEUzYy12RUpNNGN1SDJiNzMxZmhnbTUxV0tSLUpqRUI4eWg1Y1VtN085b0tfMzIwMUJObmNBeklvQlB0dWREYUdRZFNBWkdBX1p6U1NCdEVSXzk1QlF3bGdiakF5a29pOFFrUmVpbHpjR0t2NUh5UFVINzliZm5zLTlzVjhLRDdTdEdUelBHbXNs?oc=5",
-      "source": "DNA India",
-      "date": "2018-06-22T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "dnaindia.com",
-      "id": "ce20bb2a5311",
-      "story": "ce20bb2a5311",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Singer Arjun Kanungo has no qualms about collaborating with Pakistani singer Momina Mustehsan",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQWkpwVWcwNXRnQUVQeGQ3TW1SNnc0LTg1eV81VmJvY3pIWkg5MGZfaHIzUVAxQTJWVmhNdVVfaGNJUjBlRU1EXzNRNWx3QnlaZU1mdXMwOTZQYTV5bTMwc1FZSmtlWk81cFVvaDhVeXhuNlVOMHE3VjI3dlE3eWUydU5kV0pxUlV5NDlpeFVqY1RSWm1mMmlSb3g5cS1NV3VLT0VBZ3lsV1pWcGh1MjZ6ZHZXSjhHSGRUbGhCUVhVRk9SdnlsVFltc3paSXV0ZTBmSHpTR1lUT0tXNmtxUG8wVmdFajQ1ZERlV1VKWEQwV1p3Uk5rTjZqVHhsRUxIeXJ2a3JvMDU2ZlEyejlkbmJsMm4wZ9IBmAJBVV95cUxOZ1Uwa3RHUUdZQUhBUFUteTVDbWl2dks5YlViV3pzRnIySnZhRlVTWXIzd3NuSTYtTV9HejFZZm1sU0ZMZ2ppaDFnMWE1ZnhRem9adGJVMThaVXAzTDk2NFFycHUxeFZZQ2Nkdk9rNGJsczlQWVROMzBaRVJMeFNMQnRDaGdPSFlURGVZcUN0T3lxNVhrNUxYMGJWcnFIX3dVaG16cDg3eHRlNDVJWDNtX3F5bTFQTDJQdy1NY2g0ZTFlUzhMQTlsbFZ4X2MtZEpleWZZcVFJN1ZnYjVUSzNnQjNNWWNRalRBaWwxQzlQNS1RX29VMU9QdVh3NldZeGI5ZWZZSUNoRnhpTUdvYk1UU2xLbFVjVFV3?oc=5",
-      "source": "The Times of India",
-      "date": "2018-06-20T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "2832661fd179",
-      "story": "2832661fd179",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Momina Mustehsan works with Arjun Kanungo for debut single",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWWJvOXJCNzh3TEU1bk00alhfRHZZWnNQUWtLdzBZMm9xOFYtT2k5Sl9LYVAzM3FDb0xhQy1QZWgtOUxiOEZnTllBbFJ0SEJFRzlCVWRHWmxRV3EzOEpucm5SWFJFV2t6NUQ5cjdYUG1zNk81MzVCYVdyYkJ6eUJ2SzBZT0kxa2lyQnRnSFJQdjM?oc=5",
-      "source": "INDIA New England News",
-      "date": "2018-06-20T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "indianewengland.com",
-      "id": "97b4e4e5aadb",
-      "story": "97b4e4e5aadb",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Momina Mustehsan releases a duet with Indian singer Arjun Kanungo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnczMUtTczR4SVdzaDhhWmI3M19aX3pzR2NpYUs2OC1pVWdpeW5DS3lCRnFwdGRrY3pFUkhMU0pqSnFBb0RoVm5xb1I4dDFZRjJaOU1DcXpJS1FWVjNqZkFTNkFqdzFjYlFlNHdkeDNCX0VzNl9nN3FPU3JkZEV3Ul90TTdaS2ZGUk1nZVZCR2lINGtOSXM5c215LWFOdDlRS05BdGJLOGUxQdIBpgFBVV95cUxQcTJqNmRZNzYzQW94TURRMU9VSkk4ZFV6WnFrZHlwcGpiNGJxTDJnVnR0dzFibUo1eHVhUlloRHVHb1o1N3dpUTF3RXZ1dlNMWnozOTNMN3NPZndxbWY0b2VqX2pZN0RfdVJsOXRaMnA1d3J5R2NEQWlaTWd4TllISkZXbi16eXRYVThtTy1tNUFEZzIwTmV2eUJOMjlzbHV0SkxIRml3?oc=5",
-      "source": "The News International",
-      "date": "2018-06-20T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "thenews.com.pk",
-      "id": "170cd47f2ddb",
-      "story": "170cd47f2ddb",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Afreen singer Momina Mustehsan and Arjun Kanungo release single Aaya Na Tu",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFF5YzhvTFNfRmNINnpOY0cxMHFUUjBQZnhyQW9JcUxhRV8xX0lYd1hBNDR4MENvZXY2SDBfT3NFcWhxYUh3NHBFLWdERXppa2tpZ21ZdExLdjFydGRSRFdRSUZPRC1udjQyTy1BQlJheUY5SFZ1b0xTMGV2cFpPR29jOXQxWWFhUnNRSjhTejVGMTBHckdId0ZpRVdMMldISTBJc3pPaHhXUXNxY1QwWUNFN1ZwMHRfWUdMelVPWFdHRHdZbXc?oc=5",
-      "source": "Firstpost",
-      "date": "2018-06-20T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "firstpost.com",
-      "id": "a863bf03a0b0",
-      "story": "a863bf03a0b0",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo knows his game",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDRfZDVkdm8xOVN1WXotNG1XSFpsZFpjcm1QUUVhUThNSFE5Ykk5OXBiWDhwRkYyczZtVmNsNVpLMy1oVHNlRzVCTXA3WWJYbG9ZNDM1bU9iZGJTRFNRdU9STHNkeDJVbVJxbV9EaDF6bzdOdkZ3WUJXRlhNbFAwT1lMTmNkQlpkX3pUeTF4cDBCR01NenR30gGcAUFVX3lxTE9NR2xGUjJjZGRRamtNdG14UE5laEd3b195a3Y0Smo3eEJUcExFQTgyOWwxa0NhaFcyS2RjVDZPWkRJTzVVcmswOXRGSkd2N3RnNEVlZWY0ZVdMVjhaSThvb0NzZndWSThTemQzWmlBWF9IRXlwSnBCZlpLbXd6c3JQM3dQMFZHNmdGZ2tRYWxZa2dNeGNMU1REM01uYw?oc=5",
-      "source": "Deccan Chronicle",
-      "date": "2018-04-03T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "deccanchronicle.com",
-      "id": "46c7df6602b7",
-      "story": "28fd3e85ae9e",
-      "spread": 2
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo knows his game",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1dZaURFRTBTQmF1Snp2b1B6T0hEeWVPOU1HYnlaMUt0cl96Nnpici02YkRQWlQ0bUIxdjNuLVdlWUYxajVlTlljc0M4YXdvbU5BM3BGZkUwZEtFQnV0Z25BUms1NHloX1pWN2RhdU5OT2gxQzhtb196TEVYRjMzRTgzQWxNY1VlN3dpTENB0gGTAUFVX3lxTE1xMDVLN2xSeGttTWZzdHo1cWJQUDN0eVhjQzF4bnRVQnVTN1VfV3pOY3NoQV9UaUNWeW1UMjJSdlI0ZENhZlVRLU51eTJNRHdRZDg2OU5EQl8tWG9ibU5FRVJiX3FoY0EzNXlad19EaV9Bd1hrazZpbG1vTnV6U3Z6SEFEN29VSVgwcVNWWHdmU24zcw?oc=5",
-      "source": "The Asian Age",
-      "date": "2018-04-02T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "asianage.com",
-      "id": "28fd3e85ae9e",
-      "story": "28fd3e85ae9e",
-      "spread": 2
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: I have just been a little unlucky (in Bollywood)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcy1HMUhCaVdsa2h2eUN3Tm80dWNSMFlFZlRBaHNHS20zbURXOFVlQWp5aGc3V2xwaU83SFBQQlJaSW5UX2g3RUFDOVBNd05QWWJKMHpidFRXRE1lQ01TR2g3SlNEY2J5X1FPZllnQUp6bWRUN0hCS1FwS3dhOE5BaUg3S2E2SXdXOWNXY3pEckpyZ0JlS1ZUWDlGZDVRNFlSUno3REpn?oc=5",
-      "source": "India Forums",
-      "date": "2018-03-27T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "indiaforums.com",
-      "id": "a9f17ac91cf6",
-      "story": "a9f17ac91cf6",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Interview of Singer, actor Arjun kanungo",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNUxVUERHVW84cldkVXRkZ0UtRmZvRURpNDE3Yy11ODJFTUpOY0ZvZUw0VklOMEZaTXQ3Tjg1SEYzb1hEY1JVWmdlbG9EWEVHWlJ5REhaeDNiXzgyVGJrNDRkN1NWZ1dFOThvY2JubVBwYjl1NU8zcUpJWGY5MHlhTDdjM21mdHUzNjA5VnJ4SFpNcU1ud0VkT21QanPSAZsBQVVfeXFMUHh3S1BSTUVkZDIxY3RySlNwekN4NEIyUkFzOTlDd2ptTFVqQ0lYUFczb2JBVjVDWnZScEdZVnFYeG1vN2pWYi1leVhiLUs1b2g0SEliVEl5TEV0SkhRWkZIRFNDUGxiRk1Mc2ZUUlJjV0xrSi1vWG5uXzZ0N2R0eWs5cjJiNDdrcDNMMVFBTWpKNk9tSWp0ZWIxemM?oc=5",
-      "source": "Femina",
-      "date": "2018-03-25T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "femina.in",
-      "id": "f18b92c4feb5",
-      "story": "f18b92c4feb5",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo on performing in Chennai",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbUJKTkdLUHUxRWFHSTVrdXBLc3VINEdESGJ4RFdwV3VOemF1eEJ6LUhHRHVGd0daR2Q2WGN6SXdid0Z2aTBBUk00ZXROMVhSZlZheTFiOWdpNzdtNlp4MEUxLWd2dG5NQXFkbkFhdlBhNTJjWU85ZTltQ2N1VVBEWXZmeW1mVTdWbW1TaUJnY2FJSksyUXA5SVpROGplNWxKSTMyX2RR0gGsAUFVX3lxTE00dms4SWpLTFlHUU15ZnJjc2lUZGVhQlNOcFd2SFdoT0NTbWhnTFVycG5XclpRR2FEOENsTEZyRk44U3JrT1N5ekF4WHFNdHlrRzRLV2JZcnpXSUQ1cUtuZGpPMTJKRnpqWXd2cE03TWlUZm93VnZZMS1tTVRndjRJenh3NXNqYnBxZ1EtQ2t2NGRNamQya01EeGtJZXU4Q3o2N0l3OEI1dGlXMjA?oc=5",
-      "source": "The Hindu",
-      "date": "2017-12-28T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "thehindu.com",
-      "id": "4e54412ece09",
-      "story": "4e54412ece09",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: I make music for people",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcGFFZFZyb2gyc3F1cEhVV19BLXFfOUpzZmdLcEd5MGFJb3hERmVvblo5MkUzengxLVBoOXlJN2tGY2lxU3hLclQyNVpmMkVsMkdYelQyU0d3RUZaM0dHM0VSZC1KbG9NdlFjWFI0cU90bW0zQ1Y5VE5wUzV1dnJVc2RPZmY3eUs5aU1rMG1VXy16cERreG9tUUNOZkPSAaIBQVVfeXFMUG94MlJ6bDBPSk5hQ0NNaU9CbDNTMlJtUWZXSUc4cTcyX2M0b2x1T2NxQ0tIOTZDS2V6WGRnX3FWU2pwelduS3oyTUJBaEVXekNQb25hd2VIMmt2SlpSQmNvWkozUDlrUi1aNE1QN0tLclhnLThza2NMbXBNaXJMRDdvOURNV2FEbzJpTkIzckZURE5DandkTV9RRjd1eVRXeVdn?oc=5",
-      "source": "India TV News",
-      "date": "2017-12-01T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "indiatvnews.com",
-      "id": "860a4b7bd2f6",
-      "story": "860a4b7bd2f6",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo’s Gallan Tipsiyaan audio is out",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQakREOFRKa09lVTNXYU5wd2I1VmMxOERvLXE4c3pvTXlvQ1dERk56R0pyR052eUhZRU9BRGtueHhDeHlzTlpnNFAzdENDQWptTVNkb3JyeExzOU5GUko5eWY2anhzRkZyVi1XdnJTOTJULXdZVHFidVM4TTdyd2VxYWNsWTBFcmhsNV93NTRjbUpkTVJ2dW9uRWUyVEprLXRIYjUzUkIzVzRXQmRKWTZYbWViNVROdGVqWG9jMGdnZV9HVjNSMkRKYk56d9IB0AFBVV95cUxPNF8tYWZtLWhhY011RU9LYW4yQS1VTHh1bURybTBWbVZzYnNjTzJPcmhBamlBNkRhdWtvamh4a3VnYkgtSThCWjlVR0c1TEYyOTM0UXU3TDhQWmI4Ti1VMFNkM0txaFFIRVh5V0tYMVFTTW1uREt6OE15REYyVTBDSkJvY1JMVzk3Q1ZNTzE3UmNpUEdUNktjVXZxcWkzTlpSc3pmZ0JHVnhfRlQwRncweTduMHF4dE0tX1ZwUFBFM1llbmFhX1ZJN0NLNnpaNFBL?oc=5",
-      "source": "The Times of India",
-      "date": "2017-11-21T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "b4651b846a69",
-      "story": "b4651b846a69",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo to perform at Windmill Festival",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRDZiTngtT2x6akxWNkc4ZzBNYktLamRLV09ydF9WSU1VajNXa29JSVdLMzM2LUJ3YktOWlg3ODlRcmc0Z2stOVBfb2tPT3lSbmlJZDdtQ0NxWU5EOTg5dGd2VTVBRXZXWjByRXg2RmlwZnRUN0UzdEtaMHpUaE9KTlI2LXhsQm9QWGxVM0tPWjB1NlNEWlgyeUE5WS1ibFHSAaQBQVVfeXFMTnRrTW1sVU9OeEV0Q2VQay15R0NRNkwxT0dzQXY4aTFfaUhiYWIxWVZoaW1aQnBZWU9FMG5ocTZQZmJzUWRBZkxNVkV3ZXJiMGhESHNyd0R3SmE4cUF1dHZrOUxSSjRpSUxodk92UmFKT2pnQ29aMlN1S3BpSWVXMU9yOGhaLWZMclc1MFplRFpBT2F3MFlhcXFIZWlXYlVIdFpOZFA?oc=5",
-      "source": "Qatar Tribune",
-      "date": "2017-11-18T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "qatar-tribune.com",
-      "id": "af0974eecc95",
-      "story": "af0974eecc95",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Actor-singer Arjun Kanungo's style mantra: Never dress shabby",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDBScVB5bkJpLWxuZUxkRUJXZUZfOXVJZ3k1Wk4tVDJfTUItN056YkUwZXgwVmwxLU1wc3VGYmNEQjlhVUtoYzJjVmEzVERxUVE0TVF1NFgzM3U5bThCSGNHWlNlVnJMaWRSUUtUekJtWUlvWjVLeFQzWUlFYkxHcWUtWm5ucWVZeWJwNkgwT3dXR2tzYTAzZjA0aWNGa3M0VFBWZWRsZnc2ZVg3dUFVaElCcTlvQzd4aDVTSk5ad183VXF2cmhqZElB0gHPAUFVX3lxTE1lSGhLaGhsN0NCenJCbmU0R1pGcGYzeEdlZWYzSEQtMklfNEZIcHdRb094dExHZzJ5LVFqRjZ0eUJ5VlVkNnl0VU4xbjZiMV9XZE51NVdmMXNJMTJRT2tVVFlOaG9oOWhhLU9OTEVqQnZPQ0tsUEM2S041WXJrR2s2Wjd5SEM3Sm5mZlprbFJVU2RFVWU5WF8wRHVwVlc2eWhYODNZWUpSaTFjaUJFS1loOFNoRDR1bmE5YjJUMEJnbV9NejhrdWpWcHJyNGdFYw?oc=5",
-      "source": "The Economic Times",
-      "date": "2017-05-23T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "economictimes.com",
-      "id": "e2c8194820a4",
-      "story": "e2c8194820a4",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: there's nothing sexual about my songs",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOREtzNzJIckpqeXYtbGROWXgxeXVkcWI2eUMyeGdwbXhNZEdrdjViS00yYlJ1ZEJPSmNNUE40Tk5MdXhRMnpCZlVZeE9BTllMd2ZIUUU4UEpmdXpaTHhEV1dBTFZ6TGlZeHJEcFFvUzJTSklQTVY4Ym1WSkZBWlotU3hSa2YxSUxlWVBCdkx6SmpPRWx0dzIxUGtqS3NYeVNqa3NCQjliZnBOcm1tdXdIRVJvZTNadEHSAcQBQVVfeXFMT3dTYXl3MDBmLUF1Q3RJMkcxMUFmOGJyNWpuZmpNQUhuQ1B2aG5GZkVqODhBaUZ3Z0xET2lVaDdSU0N2dG9mYU8tZk5JMGFzRU5fVVhMUXVSY29XYU5ISmFIUDVkbzdacW1ibEh2SUtSTm40cGp3TFA1U3ZzMnVtdS1IVzFOa1VnRGRnc001ZVR2bUZsb2xuQjcybjRfZXFKaUQyQnpFNEFxLUdTbmVjeFNrVmRaOWpRUER1T2MwcFk5Y1VJUg?oc=5",
-      "source": "IndulgExpress",
-      "date": "2017-05-16T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "indulgexpress.com",
-      "id": "c353ba48901a",
-      "story": "c353ba48901a",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "I am going to have a high-energy show in Mumbai, says singer Arjun Kanungo | Bollywood",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNEpCT1c5eUFhYzlIYm5OaE9XcnpBcnF1S1BSSGJ3ZmpHMXh6dEdmRE04X2ZyY3MyUFJULUtraS02bHNrZXV3ZEt0bXBSekNJUnJrbjgwd3ZrdF94cnJ0RFZOci1TcTNwY3pfcS01aENNdVhzRWQ5X2Y4cm44bWVjV0p3MDlkYkkzb2VQZnNibHNmZ0hOcUpQTVhYSFVkajRBcWFDNW01cU1lUnZJZ2doMm5zOVJJZV9SUktEc0xyRHJrTDNwMjhrbll2Vlg0UjJMOGFBSGJjdjlYNEpLZEI5dEVB0gHnAUFVX3lxTFA3SFdhMC1XNndkcXlIZC1UbmhoSjZZeDhuSk5udGRvNjZKVWc3Z28yeDJUN0I3R0JnUTVxSm1NU3NfY1dKWTRoU3NFTElSU1U3MlVJemtyM2M0d1NFY0ZuaUYzYXhuN2Zya05jSTZka2IwTnZSRVFDRW5UOV8tM2N1ckRncFBzV1BteThCb0JDeXduVGRSWEVBY0VpdmFnaTJLaDlWYlFueEFzYm5neHhJN1VmTmQ2c3p4bmJNWlBEbFRUMER2c1RuZWp3ajkxV1ZpYWFCaC1HclVWclJvajRtSnljYThzVQ?oc=5",
-      "source": "Hindustan Times",
-      "date": "2017-05-06T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "dd3e576855f1",
-      "story": "dd3e576855f1",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "The love of audiences has made me more responsible: Singer Arjun Kanungo | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMTRfV1JhMjV2Skdkc3lUdEFyYmwyWUF2OUVrRU1yaFdGNHlpd3g5NzZtYmF0X0JOVlFxSm9hVVpMcWg0dC1XT2pTMWp3VHJJOHU3UTMwZjlfVUpkX3BRWVIwLXdpcUl5Q0stTFF4SnV6SDVHaUhRM0U5d21xSG1adzBtazNRNzYxQUp5ZG5sRDQ3d3BsSm0xTGhVNjJ1Skt5RW9sNUtRd3hGNmxzWnVtYk5YMlVKVS1KalJtbHJGRUU5c1FJSHZrNWFoa0I5SXZNNGgyNzdmMmh6QdIB3wFBVV95cUxQWWhwYnVGQlVPT2dpNlpqVnRqYnAzVTUyWmF5aFNxSHpMbW11YXV0ZlFEWEJfaWlPaHBPbWFFNGw2UnhjdUtpZ21oY2VWNi05ZnE0OHZJRktqYlNQZGtaTFhyYUtYV0RwWGVESnVtVUNyTDRBRnpDYUxvaFV2QVJHSU14WThSWEhKeENwZ0dtVjVXY0FHV0ljQW5DVnBDTlJ6NzFKWDg3M2UxRXFveFlXLVpZaEJJYU5fLXliVzVvV3NuUUxVV3N2T1FxbnZuTkpzLUF6dEJBVXRpRlpPam5z?oc=5",
-      "source": "Hindustan Times",
-      "date": "2017-02-06T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "017df029d6f0",
-      "story": "017df029d6f0",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Ek Dafaa by pop star, Arjun Kanungo, has all ingredients to becoming a hit",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb21pcHBERHNPTnZORDFrYmtSeXNxVGtHY254d2gwOHBtSlgxQk5oRTV5ODRJSEFkMk12TmludkFmTXJVXzQ5dlZMMUlrVVd5bnBfTVRZN1Fzbkc0ZFhsdWJUNVpYRC1VX29sZ0thTEVRaEw1TFNoX0xKajR5SFJ1MTh3dmlDZzc1VmRyaFJWSHVjWWh4QlhuRm5RU2psa2QwYklINXRpVF9rSUM1?oc=5",
-      "source": "bollynewsuk.com",
-      "date": "2017-01-29T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "bollynewsuk.com",
-      "id": "245e5312926e",
-      "story": "245e5312926e",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Anirudh patiently taught me: Arjun Kanungo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRzRFZVNUd3BsbXJUalB0eE52ZG5MWTJsQkx1RkFzT2NLaHJ6M3NKbTNzSnB0T3FoeXpPc3pCVWhwdDNTaFlvckhXeTJzU01ZYlBlR0R2QnZvWHhRc0RFRDdGbmJqWXVLdDNFc01jdjdOVUhXR19BRllqQU9ueWsyYVd6dXhJeGdfUWw4dWx0VFk2ZEF2c1V2R2VCUGhlOE1kUnprWS13V0VXbXhwXzB0OWpIdU9zb3YyRUs3Zl9fODUwSTlYMWhn0gHMAUFVX3lxTE9qaVZZZGIwZFVpNkdXSnY2cnJtbUx6RHZlLWhQTjBsSFBsQUpPTlN2MHpEbG13aXdPZHoxcVpJR3B5QlV1Y0pqblZhNjFuMWx5V1A5R2Uxblp3b1NmaFBqQXBsTEZmQWxaVkttaTNSNGNtQVFMZERJZWtiYUZLcnR6cldOdVhoaktTZHBnZkpmVFZKYXJCYlduWkw1dDV2QzFjblUyNkZuekMyM09qZ1FzWHlkLWlBenBPeFI0NTE0Y0p3SzNmbHJ2Mml1bw?oc=5",
-      "source": "The Times of India",
-      "date": "2017-01-14T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "ab33ba5669cc",
-      "story": "ab33ba5669cc",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Popular singer Arjun Kanungo records a song for Anirudh in Remo",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHd0WkFJang4dldaR2haakE3UEZKVV9OVWF2Znoyak9raTUwcV80clQyVlRvWDRsSFVHb09BNGxfanY3LVZpUkhkelJ0R0N5UndXRXZoSVBCRC1vamhiQ0NFRnVhMDE4NWpicERrWFRweXJBTjlLX3dwc1ZGMTY2RXJVSUZOTmhQUGZLTXd5b013WkRIWi1tQVZn0gGfAUFVX3lxTFBJZEFPeFBMdkVVNl9VWm1rT28wMTdVblhuTUNFdGg1Q2Y4bkpFeHA3WEJONlNvazhZdldBVms2c1pTcUtBalJyVmZodzU0T1ZWMjgwUWdsNVFHNEpzZmtiMkt6a0JkMWJWc1duVmhndW9hV1YxaFg3TncyQnBYU3ZiSXR4TmxSUURiMC1SNWx3WF9VZEJnM3R0VXlVX0R6bw?oc=5",
-      "source": "Only Kollywood",
-      "date": "2016-07-27T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "onlykollywood.com",
-      "id": "c605c71fe150",
-      "story": "c605c71fe150",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo makes his Tamil debut with 'Remo'",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFY1ajFCTkgyVzJUdkxsNXBJMWVMN1pSNTlJT1VRSTU2YmpJNVRnTHRjb0twR0FvdjNHQWNWN1FHb1BjMV9fdFBWXzg5UmNIQjVOeEFIVnBpbVNMSm40QktyZkRnaDZ3VjgzWGJiOGxPUnJBbjROdTQySkwyX0NTQ3ZIbEpBbnZJZE16aXBOYWdCTUJLTk5DMmtMaXdJbXNhVk52eHFiZDEwTGJPZzhoNklwLURmT3lqVW1Ud1NMb2UxZFFXNTlCNlVVc3FrSWE20gHeAUFVX3lxTE40MFNaQ1JpLXNTeXFmQjR3U3hWYjdtZmZ5T2xMYi1oandXSWdvaTAtSHVJVElESFJYSEl2THlFd1dHM1l4bzFpMXhXVTNONGRINmRadzcxX0RaQVFzLU03dEwwaFN0a0lPNWEwcEEyTHFhWmE5WnZkS1NjQ2pNMTNHaXJLLWZDSFJmeGR3MWJRcU9tYXF1U3ZnQlowNVFMc21heExFbWt3V1QxVDNfOFpKVHI3enBSQ2lIU3l4ZGwyc0NQQzdsODBwODZob09oOFhKMjRlWTAtWEwyUVpmZw?oc=5",
-      "source": "The New Indian Express",
-      "date": "2016-07-26T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "newindianexpress.com",
-      "id": "58ca2c0f2c15",
-      "story": "58ca2c0f2c15",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo's new single Fursat featuring Sonal Chauhan will leave you speechless!",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc2RWeTdIMVVDdlJ0X0NrZm0zOG52N1dVQ1VQZzdxYXowQndtbUlRZXdfZXBNdFoxWEZrMzZWTlg2d1h4dF9vaGtBYVoyMFMyaVdxVDdGUXF0ZWs0S2tvUWxCeFkyRndCS1FXc0hvWVRzSUdDYkVXX2U3bjNXaWlmSnY3dEFlVmlYXzVIN2hjMTEtbHJONEJiZzJuMmF0QWdabll0WF9Bcks4VFFpc1NqYWZUeERJekkyUEHSAb8BQVVfeXFMTW5KVWZsVXZhSzJDQmIxM2JJeC00Y2VJTjRWbTB0QU1KQno4aXViT1BDYmktQWtmZ2JzQkpzRTl3UGtDUE5fRnhmc1dXRkdhM013MFFKRmlnV21Ed1BoMnFXZGtHUXMxalJCMy1MMFBMd0JjbDJydFpLOEdwZzU4Vy1oSDdLamJFTU1VbktTM2JwRGtQenA2blhEYlZ2WHJqcFluVkJlVHFoTFVGaGJnTmFFUUY3dE5KbGVNQnNEREk?oc=5",
-      "source": "India.com",
-      "date": "2016-04-11T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "india.com",
-      "id": "06353030ef91",
-      "story": "06353030ef91",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Behind closet doors: Arjun Kanungo | Fashion Trends",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzRNZFQ4WVptS0pKRGt1SDhpekI2YXJWelpWcW0wUVUxdU5VQzRnNm5VeVBYa2gya3JWT2xKUUpLaUVWN0N1aHY5djZtbUhNTzNKTkhtY1pvQzNlaWpGaFh0STRfVE5weFpqVzFTTnZURndzTmN4V2NKZ1lsdzV3eEYwVWd3aTlSa1RuaDZGMWZJdzZwN3d4YnRvaHQtOFBmeWc0S3VUTmJkTE93MVRJTXVDSG5FQkhQ0gG-AUFVX3lxTE5rcE96ZkZ4d0xxZEhYdWJ2Y0VDcXFuNjRxOFI4SEdEWEVoMV84ZWxkWTJpYkFZMTByTV9CM29vWVgzX3ZXT0dDWXZGT3JvR3VrU19ERWdxSjYzdFVzemgzVEVQSWJrY1ZoSDQ1eENJYVF5cVlwTEl6ejVlSHFndXE4NV9uRmlLZUlBdi1MUGdoaWI5a0kwaElGRnNNajNrTWZYYW1EU19CSEZIN25jZkxLdWtUTEQxWmpxakRTYWc?oc=5",
-      "source": "Hindustan Times",
-      "date": "2015-11-26T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "6a5921536d36",
-      "story": "6a5921536d36",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Badshah, Arjun Kanungo join hands for new party song | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObzBZTHRuTnFYSnhoS2hEc3lvWm96bWhIUWdidzFoODhvNVF2TEc1YXJDMVNvR3R6dFgtV0FHUEZ5Wko2ZFlHUU1DZDBheFI2YTZpSDk2N0VhOGpibmltYjFaVWRMUlZ2eUV3X3d0VlVwcEExeDBicVpsYnNwdHVia2JoU1VuRkVwY1NKN2hYdmI4SlZjQ3B2eDF0dF9LaXhtS0xiWWRoS25hcW4tQ1gtXzRYYmk3dUJ2QXZaQVJiSdIBxAFBVV95cUxNaDNXMl94YnN6ZWI4TVI1TW8tVXBaZ3EzVzZETndwek5NVkRXdHl6ZEVLcE8xWXkzX1J6cEdaUFk4bnZpeTM0YjBBYmpLYjlzaDFjREJLb1FVa251LTNSbmtWdnk0X1BEakxpYjVUUHZBdFlKTzJQZF83RFpMaTRzV3FpQm5NQ1phcUwzeUNyMHBLRUwwcE9fNkVWaHNfQXR5dDhkU0k5dHh4WkU0a0sxcC1IdmlJUmxhazdTS21VbDdZa1Bu?oc=5",
-      "source": "Hindustan Times",
-      "date": "2015-09-26T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "a1c1aba6955e",
-      "story": "da3e6c732d52",
-      "spread": 3
-    },
-    {
-      "type": "news",
-      "title": "Badshah, Arjun Kanungo unite for new party song",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYS1rekg3WU1HSWtyNXhsbWZNOFFjRnhhY0pvUTJZbU1NWEtRZld0S0ppQ3R1dm0wOFRCTGRWb01hZy00MlR1Y2IzVWQtQklnWjBjT0pMVmVscW82RnlMUF9xaFY5V0FVUmdqblB0SFhONU90QnFoR1hKYWs1czVxelZTVGtqcVVxRXFaeVU5V3hTaDI3elBKa293cEJLRldja1lv0gGqAUFVX3lxTE93NWVndWVJZnNKQzRkaVhXZ21tOENXZVFDS1BGeHYwWDNaamFYX3RpdDRjay0tNjAtSEw4dnctMEV5SFF2bVM5VnRxVWFGelVadVdNUE9Na1J4aGh2WHdRcjNaMHFFdExoMFA0WUk2WERkb2VkSExyVmg2c2Vya3ZnNGJfUkZxMXdhcjVaYmEwN2V1WGxGRlFCZmlJaktKSzMtMXRHbi0zQlRR?oc=5",
-      "source": "The Indian Express",
-      "date": "2015-09-25T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "indianexpress.com",
-      "id": "da3e6c732d52",
-      "story": "da3e6c732d52",
-      "spread": 3
-    },
-    {
-      "type": "news",
-      "title": "Badshah, Arjun Kanungo unite for new party song",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHY4WFhFMHVsYkpHbTlMdVQ0aS02UnJ5N0RPc3BaXzFBcWJMRFhpa0d4SmpWZE96cDZvRUx4MXdOTWU2dmVZSUxlM1ZXSFUyR1JnVHpGRFJ0WHEwLUlNZGFmSmNCbFFkTEdYVnNtZnVkc3VxaHNiOTRmWmRtX2pEYTh1d1l2aExuMnJjalB5ZjEzUQ?oc=5",
-      "source": "India Forums",
-      "date": "2015-09-25T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "indiaforums.com",
-      "id": "fd6f34b297eb",
-      "story": "da3e6c732d52",
-      "spread": 3
-    },
-    {
-      "type": "news",
-      "title": "Rapper Badshah and singer Arjun Kanungo shoot for their music video",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcXhjMFZ1Z2lKalR6Q2FmLV8xa0ROWjcyWWtvMGtpTUlEWmdUSHhuVHRyR3A1bXprc3g2bmxDdEtUTDQ5TTRmcVlGUUpDdEFWOE93MUQtQVlGNUxEd09NOEEzUWkyOFVkdU1mcHF1OGEwZnRZa2NoOXhsc2kwYlNrUTM4LVlrbThIcGVMYi15eFBwaF84aTcwWXZhWHc5OXpleXo5czMtbFVkd3lYLWc4MU81dHk0OXJGYUVFTTQ0YXhUV1k4SDVKRTFfdEhSd2xTc2Rz?oc=5",
-      "source": "Mid-Day",
-      "date": "2015-09-16T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "mid-day.com",
-      "id": "eb8814c72eb3",
-      "story": "eb8814c72eb3",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: 'Umeedien' is about hope and ambition",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOTBiQmdkejd6bzVIdkI0eUNES0tJRFBocXVtQkR0TG1HQUU0ckh0X0wwOXpKUmdVX2V4TVdvN25oTENXWU9WeVFkM3Eyd1V3REJlT3dscGcxRGZyUHNRd0ZLam5lZ2oxTUl3Tk1aVUQ2TmpJczMxUm83NWM2TlZtMGJmdkMtcDFEYkNqWWc0emFOd3Bhemwxbi1KX05hZDVHcFZaZ0lqT0x0MGI3MU5pYl9BYXp1bE00cjE2UFVWT3NtaEgyMVdIbkFXS0JZV0xzWUVPY2dpenM?oc=5",
-      "source": "The Times of India",
-      "date": "2015-04-10T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "timesofindia.indiatimes.com",
-      "id": "0639c736a9f1",
-      "story": "0639c736a9f1",
       "spread": 1
     }
   ]

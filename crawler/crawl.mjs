@@ -158,6 +158,16 @@ async function youtubeSearch(q, order, key) {
 }
 
 async function reddit(q) {
+  try { return await redditJson(q); } catch (e) {
+    const xml = await fetchText(`https://www.reddit.com/search.rss?q=${encodeURIComponent(`"${q}"`)}&sort=new`, { key: 'reddit.rss' });
+    return blocks(xml, 'entry').map(b => ({
+      type: 'talk', title: stripTags(tag(b, 'title')), url: attr(b, 'link', 'href'),
+      source: attr(b, 'category', 'label') || 'Reddit', date: toISO(stripTags(tag(b, 'updated'))),
+      image: '', via: 'reddit', text: stripTags(tag(b, 'content')).slice(0, 400),
+    }));
+  }
+}
+async function redditJson(q) {
   const txt = await fetchText(`https://www.reddit.com/search.json?q=${encodeURIComponent(`"${q}"`)}&sort=new&limit=25&raw_json=1`, { key: 'reddit.json' });
   const data = JSON.parse(txt);
   return (data?.data?.children || []).map(({ data: d }) => ({
@@ -199,12 +209,12 @@ async function main() {
   if (S.googleNewsHindi) for (const n of cfg.hindiNames || [])
     jobs.push(['google-hi', () => googleNews(n, { hl: 'hi', gl: 'IN', ceid: 'IN:hi', key: 'gnews-hi.xml' })]);
   // history: once a month, sweep every year of coverage so the deep end of the feed fills up
-  if (S.googleNews && hoursSince(state.lastBackfill) > 24 * 30) {
+  const doBackfill = S.googleNews && hoursSince(state.lastBackfill) > 24 * 30;
+  if (doBackfill) {
     const y0 = cfg.historyFromYear || 2014;
     for (let y = y0; y <= NOW.getUTCFullYear(); y++)
       for (const n of cfg.names)
         jobs.push(['history-' + y, () => googleNews(`"${n}" after:${y}-01-01 before:${y + 1}-01-01`, { key: `gnews-${y}.xml`, exact: false })]);
-    state.lastBackfill = NOW.toISOString();
   }
   if (S.youtube) jobs.push(['youtube', () => youtube(cfg, state)]);
   const ytKey = process.env.YT_API_KEY;
@@ -219,10 +229,19 @@ async function main() {
   } else if (S.youtubeSearch) log('YouTube-wide search skipped: add the YT_API_KEY secret to switch it on');
 
   const report = {};
-  const results = await Promise.all(jobs.map(async ([name, fn]) => {
-    try { const r = await fn(); report[name] = (typeof report[name] === 'number' ? report[name] : 0) + r.length; return r; }
-    catch (e) { report[name] = 'failed: ' + e.message; return []; }
-  }));
+  const sleep = ms => new Promise(r => setTimeout(r, FIXTURES ? 0 : ms));
+  const results = [];
+  for (const [name, fn] of jobs) {
+    let r = [];
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try { r = await fn(); report[name] = (typeof report[name] === 'number' ? report[name] : 0) + r.length; break; }
+      catch (e) { report[name] = 'failed: ' + e.message; if (/429/.test(e.message)) await sleep(8000); else break; }
+    }
+    results.push(r);
+    await sleep(name.startsWith('google') || name.startsWith('history') ? 1500 : 300);
+  }
+  if (doBackfill && !Object.entries(report).some(([k, v]) => k.startsWith('history') && typeof v !== 'number'))
+    state.lastBackfill = NOW.toISOString();
   log('sources', JSON.stringify(report));
 
   const must = cfg.mustMention.map(s => s.toLowerCase());

@@ -1,29 +1,29 @@
 {
-  "updated": "2026-11-29T11:31:01.823Z",
-  "count": 252,
+  "updated": "2026-11-29T11:31:53.699Z",
+  "count": 272,
   "sources": {
-    "reddit": "failed: HTTP 403",
-    "history-2014": 1,
-    "google+Arjun Kanungo Island Vision": 5,
-    "history-2015": 6,
-    "history-2019": 9,
-    "history-2020": 24,
-    "history-2018": 12,
-    "history-2017": 9,
-    "history-2026": 12,
-    "history-2016": 8,
-    "google+Arjun Kanungo interview": 45,
-    "history-2025": "failed: HTTP 429",
-    "history-2023": 11,
-    "history-2022": 53,
     "bing": 11,
-    "google-hi": 23,
-    "history-2021": 14,
-    "google+Arjun Kanungo new single": 48,
-    "google+Arjun Kanungo song": 54,
     "google": 100,
-    "google+Arjun Kanungo concert": "failed: HTTP 429",
-    "history-2024": "failed: HTTP 429",
+    "reddit": "failed: HTTP 404",
+    "google+Arjun Kanungo song": 100,
+    "google+Arjun Kanungo concert": 12,
+    "google+Arjun Kanungo interview": 10,
+    "google+Arjun Kanungo Island Vision": 5,
+    "google+Arjun Kanungo new single": 27,
+    "google-hi": 23,
+    "history-2014": 1,
+    "history-2015": 6,
+    "history-2016": 8,
+    "history-2017": 9,
+    "history-2018": 12,
+    "history-2019": 9,
+    "history-2020": 23,
+    "history-2021": 14,
+    "history-2022": 53,
+    "history-2023": 11,
+    "history-2024": 12,
+    "history-2025": 20,
+    "history-2026": 33,
     "youtube": 15
   },
   "items": [
@@ -424,6 +424,19 @@
       "spread": 2
     },
     {
+      "type": "news",
+      "title": "Ashish Chanchlani reveals why he was stressed working with Arjun Kanungo in ‘Ekaki’",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORVlNMzRBal8xM0xiWUdCZzFZdVRBSjA1YktCLUxtRzB2Zlc3bi11NlVicXFMZDJ3UVloOFhTVkpQVVRGMXB4Z2t5Uk0yNFg1LXZtOW9vbTQ3WS1hQjJpMS10Wk9ZanZfckJLNGQyQlRwb1hlTHZ1YnllWFVhdG5mc2M1THd0X1NBN3JIbjFQUy1VLUc1Q3VwbnBSSmcwczJFWFhGUDhjNmpkMzRDOTNHS3hrczBfczk1Ymd2OdIBvAFBVV95cUxORVlNMzRBal8xM0xiWUdCZzFZdVRBSjA1YktCLUxtRzB2Zlc3bi11NlVicXFMZDJ3UVloOFhTVkpQVVRGMXB4Z2t5Uk0yNFg1LXZtOW9vbTQ3WS1hQjJpMS10Wk9ZanZfckJLNGQyQlRwb1hlTHZ1YnllWFVhdG5mc2M1THd0X1NBN3JIbjFQUy1VLUc1Q3VwbnBSSmcwczJFWFhGUDhjNmpkMzRDOTNHS3hrczBfczk1Ymd2OQ?oc=5",
+      "source": "Social News XYZ",
+      "date": "2025-11-28T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "socialnews.xyz",
+      "id": "c241e52d3dfd",
+      "story": "c241e52d3dfd",
+      "spread": 1
+    },
+    {
       "type": "video",
       "title": "Which city next?",
       "url": "https://www.youtube.com/watch?v=XnI7HnZ6O1o",
@@ -493,8 +506,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "e8e17a114b5f",
-      "story": "e8e17a114b5f",
-      "spread": 1
+      "story": "05560e626733",
+      "spread": 3
     },
     {
       "type": "news",
@@ -521,6 +534,32 @@
       "id": "f5634c205034",
       "story": "f5634c205034",
       "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Takes DIG At Ashish Chanchlani's Picture With Elli AvrRam, 'Jitna Lamba Aadmi Utna..'",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS0J4TlVhUUNhMnhrOEZqRXJpQ3ZELWJpcVp2QXNGX25ZbUxDR3piN2NXamlsYm5JS3BQRlRxanAwSGlEVWUzZlhCZ0xfSHhDNVc4MENHR3lDX1I1SHk4dWdRLWVva1RnUVUyRnpaWGV2VVBDay1RcVNkVGh6ZzBhMS16Uk1Za2RvWFpIQlBKM3VJaGdRSWh1cUpaVlhWXy0tNzZsdWY5MU1jeVhHT0JBZHI0Z0ZZcjMxamhV0gHAAUFVX3lxTE1JYmVaa1lxbVRzbXVDbzdfaXhYdE9obktfeW9Fdzd6WTNtRVFZdXVQVExEYnppWGpPZVhRR1FLOWIydjg0bGxKSWpiRHVURmQzNGFpRTBqQnBBc3JINWp1RmdXdUhnYktvdzNWRHQ4RklhMGF2YXNVdVVhemJsMzk4ZDYtYk5wZzdSMHNxeHQ4aWhQU2dXUWxwaG9LYXR2bDJxbDZZN0VnWWI2bkhsd21qLWpaampHN1NoWUFfb1N4bQ?oc=5",
+      "source": "BollywoodShaadis",
+      "date": "2025-07-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "bollywoodshaadis.com",
+      "id": "05560e626733",
+      "story": "05560e626733",
+      "spread": 3
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Drops Cheeky Comment On Ashish Chanchlani & Elli AvrRam’s Pic: 'Jitna Lamba Aadmi Utna...'",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQkNlR1FMNnlyZnI3eVdDNW9ZYl85aUNGbmdONXZVZFVvMlVfeGtNeTU2TTRObGd2Qno0V0RqSTZsT1NGUlBCUVV5ZWowdjNGMm1FMHF1dHUyeWdOcy1Hd0VVNnl0Wi1INFdnc2llSU5QUHRueE56XzNvYUpvb2VabTh6X0lYbDdUbVpvOWd0N2d3Z3ZsQUdPZkNIa0ZlQjdNcEFsSkIybFVralRhNG5Ya0Q3Ym52V3d3VktGMjlfVEVKMl9MTzd0eF9YTE83TEc5Y2Y0RWFvQ255c3RGV0lUcEFZV2JwVVB4X3fSAe8BQVVfeXFMTS1QUlpZRS1FcGY5WFFYazhSUDEzUnNzLVc0STJrSGkwZFlkM3ZNSHpGeGh2cmZGTE5UajVrSzg1UXNWNjR2R09zSnZlRUhDWE5lY3VZa2ZTTFlaTkZheHExSm9URWtGdUQzTlhDd3p4bTBWeTJDZno5aldYTXFfcTUzQjRrUkZYcmRlS2hFSW56Q1J4eFY2a1FjOWJ2dlgtZzk2ZEgyUGtwM2VCVzJEYVhRZDczYVYzQ2s0Tzl5TXpZWDRIMWg0cTBObjMtQ2NpckZfdDliU1YtZHdVR0lFNHFjTXNhTHplbkZ1VkFBNGs?oc=5",
+      "source": "News18",
+      "date": "2025-07-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "4693c8dd4db8",
+      "story": "05560e626733",
+      "spread": 3
     },
     {
       "type": "video",
@@ -617,7 +656,20 @@
       "domain": "news18.com",
       "id": "e4c17d71982c",
       "story": "e4c17d71982c",
-      "spread": 1
+      "spread": 2
+    },
+    {
+      "type": "news",
+      "title": "Valentines Day 2025: Arjun Kanungo knew Carla Dennis was ‘the one’ the moment he met her | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTktDeG11cnlIWWR4NVlJRC1jbWhtQmJpRU9ZOHBVS2RmT2djcUZDM0dybThKc295Y0tWaXpsd1hxSWN0c2pxRmFBaEYweThyNTlLZF9Ed0dBeE15WmU3MVpFbzhTcEwzX2UwUWhFQWpfMW1QTGlnbVdSYzVkZlVXVk5qVWEtRWVuRVduRldRQVZiVUFhUXh5Q0pwcmtxUE5vZFBRaDhXNDlUUnl4QzdPTTBlMWk4R0JkSm00X2RUUGRNb2Z1T0FSVFV0dXFqVzNnUmRRRGxZV2pnTGRfY0ZMUGI4Z0Vfd9IB6wFBVV95cUxPSzJMVTNmVXBNY0QyT2cyc0otb09mZ0xpaHFPZnJ4NmhqaUpfeEo0SU9NcFhJaW5BNlljcUdaTnRmYmlfelI0WXhWalV3NXdFcWwtN0JWazdma2NJUzUwLUNtQk5iek5BazFmYmFjcklGUzlZZUQ2WXJ6b3FHOTVhRzBxbF92QnhwM2MzbXhhRHdYWEtILVdmQ0ZNdUotVUgxQlN0d1ZYM243c25ZS29kak1XQ0ItMWc4TjhObk96TFNlYVEyU213cUYxc2JfdmYzYU1aRW9zZ2p1bVVlZ0l5d3lWRXBmUEJFX3JF?oc=5",
+      "source": "Hindustan Times",
+      "date": "2025-02-14T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "029945919454",
+      "story": "e4c17d71982c",
+      "spread": 2
     },
     {
       "type": "news",
@@ -630,6 +682,32 @@
       "domain": "bhaskar.com",
       "id": "adeda5f827f3",
       "story": "adeda5f827f3",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Musician Arjun Kanungo chronicles his 30-kilo weight loss journey!",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdHJhbVpjdzFkY2VpMG1kbFNpdmhEVEhxSVlnS0pTSXoySlUwZXhVcXhoVm9UMDhicHE5R1k0NFgtRHB1eERkRmI5ZTZjSHJvRFdvYlUzT0o5QW5zRFpKZlVHdUhONkxwbHpybmp1WVFWSm9WeFBXLUZZMHp5a1BRM0xuNTFHc0ViTnl4M1hoLTc0TVRoZ1JuYVo0dTJYYmhzTTBTWE0tSk9UbFRVUi1RMlBEUGVSNS1kb3NpRlBsWTZXekNkZUM4?oc=5",
+      "source": "Mid-Day",
+      "date": "2024-11-20T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mid-day.com",
+      "id": "46aeb1a7c6ea",
+      "story": "46aeb1a7c6ea",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Singer Arjun Kanungo reveals how he suffered a kidney issue despite being healthy",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQb3p6MlNXQUMwdDVEeGFDdGdNM1ZVZlpCUzYxVUxsUFp5a1Znb0xHSGJHQ1VIcC1GTEFJVjNTZDdoZWxmcFRselczYUFaRFRmOHlycG1sSXE5MnZibTA4OGpvN0Fja3I3OWNPeV9IZGp5d011Z0VoVy1nWGI4TVNVUmhHemk1N0RYZEg5b09fak13UVAyUEY4TnNsTFdyaEl3VmUzNnFMQjBtVkNpc0NrQ3VONXNyX041eDJkSXI0cEhPWGx1d3hjbVViT0RraTg?oc=5",
+      "source": "Mid-Day",
+      "date": "2024-11-20T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mid-day.com",
+      "id": "80e32ae47342",
+      "story": "80e32ae47342",
       "spread": 1
     },
     {
@@ -658,6 +736,32 @@
       "story": "e052490796fc",
       "spread": 1,
       "imageTried": true
+    },
+    {
+      "type": "news",
+      "title": "I lost all my confidence: Arjun Kanungo after gaining 30kg post hip injury | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUdycjFVMmNONHNnVl9xZG5WTGhZVkk4Tm1tWFlCT1VINzRIcVpKSWhJOFNpM1pvSERHaHpPMV81WlY5SG1sZUNmaWY4MjJPWEhrQnJkQUNtSHA2bkpZUExkVjdxU2JMRnpYbUVWZF91NVRHRFEtV2I3ZG5hRWltWkZQZE83UmVRR3RyaUpVYXBfYzBQMWFwajZLZVpkWmxLZ09hT0JLZUVJZ3JiRnlFSGg1by13UnM1clA1TE5PR0xHdGxxVWctVEVfUmp2TUNDZ1dmTV9B0gHbAUFVX3lxTE5XTHJIaDhPbDR5X29MeDJocnFZU2JKbHNQRC1ZSkxzZUU0ckRYQkF4WWVtdUVhdml5ZGRZTV9hVHBBNXBlcHJDVmlUdFZIdnhPOEdfZk4wMDRvR3VPN3hseTd4b1dZMU5UTmJoTl9Ic2VQMTU0NU5wa1RQQWRsR256OVVUWFVhLXJLblJfanBvR0FxbGRmb1lidGM0bjc1YV94bU1zY085d1QyZ0NVMC04d2p5YUk4Vi1JVUhMZzcwUWNTYlFqbUZEd2dsUUNzOGVsWnRMc3hVVlNGWQ?oc=5",
+      "source": "Hindustan Times",
+      "date": "2024-11-17T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "3b21169e114b",
+      "story": "3b21169e114b",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "It's family time for me: Singer Arjun Kanungo on Diwali | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWgyTUJIaXRjU2pnZVJ0ZkRpWEFOTENlajJEdV9JaEd0clo0a0NrRkcwSTYtci0wS2NUS09fSGk5WWVpdXhqMUxTc0FiUkttUE1aVDVMVmVIaTZYb3piNUkyTkI3Y2hpZ3RyYUV4cGpMOHlQTFFxdVoxWm9qQVp4OVdoMXNpOUlmNHBmZUdIX3RYN1ZYS29MT2tTRk5PaG42Smd6ZjBqbkZ2dUhCeWh6Ym1n0gG3AUFVX3lxTE5XeGJvbTY1dWt5bkgxcndIU25aN0syQXBIQ2FTOXVVVGpqd3cydWJ0X2FMSWQ0TEZGSjhtSTA5cmZaTzVGTk9lZElQWXJFc1V1R1B6WExTUUZKNXd2alk4UXhBaHhORFRSUDRLSTZGc0JTVFVRbUl4WmFmV29hM3lTN3lsUFBhX3pnUGRPLXVBaDJfTE1jN2FtS2dlQkZ0cDVrVl9XNHBjdkxMamhLOWZBVlZfT2xScw?oc=5",
+      "source": "Hindustan Times",
+      "date": "2024-10-31T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "9d079ee8f614",
+      "story": "9d079ee8f614",
+      "spread": 1
     },
     {
       "type": "news",
@@ -696,6 +800,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "ca539905898e",
       "story": "ca539905898e",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo’s shocking weight loss transformation: Here's how he lost 27 kgs in 18 months to ‘save his music career’ | Health",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOTjNBTk5IOVp3QWJuU05UTDl4WVl4X3JYeFRZQ3hXMWhwVVh2ZVR6Z21kNmUxcllkcHl2VkZidVB6TVNhRHhkLVVRNlkxZTI5Q0NpeUpHcmJEMUJBVmE5TXZvUEZwMFIwOFd1N0pORTQ5VHpqWjN1M0dsdkg4dkpnTFlpRlRBUUh5c1I1bXFQeWRtZTZBRDY4XzlxSjFOTUFubHBMbUxOWkRNXzFxTzJnQXdua2Z5dWFlSmtUQy15cUs1VUFGTEtFUXR4S0hXdlpMc19vX2hvUXQxREREckNGcUExUkJEbHVQN001UVZrMkd4N0x1SzRXVnF3OWUtdUtuTjJMVFN1M2tNaE5LRlZHVdIBlgJBVV95cUxOSWhpQWY3cGJMWHpNTmw5blRNYlR6UlVaWlk2WW9WX1hvbE1JemxZVnFaSXFlX0g4cGtFWEt4ZW5LbnVfMG1NZXpBc2pvc0J3Nk9FVDQ3UVBFQzRlT0JNbHQ0c0R0ZHR3blJsRS1tUVBzVlhaVmRtUlQydVJKYnB1TzhIN0hUWGV3MUVGMkZRcEdqaHduZXVHRjBSamV2WEJMeGM4dlhPMmU4aHhzaU1pSklKUGM5VVZDUHJXVWptZG43d1hRT0RtaS1teGU5b0d0cTdNdUN4WUhqMDM4ZlN2R1lsWE12S3doQWN4cjhPN083TUVBT0R1X1BSWDU5VC0xQlUydndEU1NTNGh3YkVCQl9tLU4xdw?oc=5",
+      "source": "Hindustan Times",
+      "date": "2024-09-19T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "800e24bed7d4",
+      "story": "800e24bed7d4",
       "spread": 1
     },
     {
@@ -791,6 +908,19 @@
     },
     {
       "type": "news",
+      "title": "Happy Birthday Arjun Kanungo: 6 Soul-Enriching Songs to Honor Arjun Kanungo",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRzBSbXB4cktiNFhpNDNLQnRzRHRFZy11anBReVNSTXpVNG13eDloV2dacmdLYkxtdXFWUVotR1BwT3NiQlJQa2RJWkhuZlZkdzRBQ1I3NGlsTXJDSnBNSEc1d2pOZXVGbHBXQlFPc0trRXFQY3J5TEozd3hENVdFcThoZTVNbHhodUFpX0hWamhqWkhVb0EyNXZtdW5OTWJtN0FORi1YSFJpa21yRUt1Y1VZWXBPcnhEeEl5eGZaLVFvczh4?oc=5",
+      "source": "Filmibeat",
+      "date": "2023-09-08T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "filmibeat.com",
+      "id": "5b68a83263a2",
+      "story": "4659065a3d98",
+      "spread": 2
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo celebrates b’day with wife Carla Dennis, says ‘everyday feels like a celebration’",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNakUtaFJKN3J2d3dxUzNpeVE3S3lkaGpOTXZ2NHNBNWdUVUo2Y014Ni0teC1MeldpcGF1MDFncEYzV1JnZHBCRDdORjljMF9zanRFZkt2WVRFZXV3b3V2UmZ2cjRYRkd0MUZWX2xWVVkzSFRZcEtBVUR5UjlqelVHV09yS2NCMHZLUnV4SXhmTDNSdVQ2cVZzeV9UQlBTOHhaYjdKdXpIRXZmNlllRzU1cUJ3QzNZa29QWEtVNGhNR3Y5QU5RZU93V2dON3gzbkN5TXVyM1IwNUJKUEV2YVJrTnNiYnLSAeoBQVVfeXFMT2s5YzJCblRwNVZsSWZRNklYeWRRbWpxMlVKV0V0WV9rYURLTW5ISERaXzM0TWwtU2IwZ2JYUUJFcVlPMmJ2M2hTWTl0WWM3WXVsM3BiWTRuODlPaHVWaldOUjVUXzlJTHpXckw4NkJyNE5ESG1MMVk0M1oyd1ZkdHJyOFdlZlZ6ams0cVNRckhMN2laRmg0cjhvVVI4aUluQ2J0N3RVZkNKbjZudUhUcDFzNEpHZUVhNUtoanhJMHU2UVI2M3JlWnVpTFAtb0V0NF9ndXZaaFc0Y2lSTGRDajVlYzMtdWJuVzhR?oc=5",
       "source": "The Statesman",
@@ -813,7 +943,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "4659065a3d98",
       "story": "4659065a3d98",
-      "spread": 1,
+      "spread": 2,
       "imageTried": true
     },
     {
@@ -1092,6 +1222,19 @@
       "domain": "aninews.in",
       "id": "ec39231edacf",
       "story": "ec39231edacf",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo performs at NM College’s ongoing college festival, Umang 2022",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTEx6UXIwNkwyMS1aRUtORnJhczhZZS1BR203TnlrR01vTlNsZEpWSHA1ODF2UFVrTWRmVmFrUDEyRVV2dTBDUmoxRXh0SzdWcmg3SkJtMTl0aUlDc09BZTNVaUVTY1E2eE84aGtMNy1aMWJpMkdpc08yV1hVVHRaTmZ0Mmc0aDBZQmFieUlNS2RmZGYyT1NBREtSY3hfMGppR0thNXNWYllVT0kwcnd1SFdTb2tWZmxHN0h1X1lwdFk2RVg2UC03WUItcHlnTlQtYURpN18wdnZ4b3U1a0ttbm9xeTM4c19UWEZUbDFtRHB4Q2JwMHRzZdIB_gFBVV95cUxOSWtxel9VaEtFSk9IYzRIVlBfRFg0Tjl5MDUxTzVnQklaY3plMDBmRHREWFpiV1J0NERnZ1ZlZncydzdWUlhycVl5RlRMUzJDY3dGcGhnbFFOa1gzZGZ0bkFDSTJ2QU15ZDZ1TGpqZ2dRLTVpbUFJZENnSlMwZUc5YlZyUmVMQzNDUExfa3RkdGh1bVRESUhSeXlIRWpZZTI5bG5VcVBNQ3VScVA3aVRhMWF3LVN4SW1MemxDV1VfNkgxNUd2Q05QME9zZ21vdVNkOVNTX0REaUNSekpBd0phUG90Zy1ka3JSNTBSWURDb1BNenpVdXhxLUVpQkMwUQ?oc=5",
+      "source": "The Times of India",
+      "date": "2022-09-17T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "ed1a654c379c",
+      "story": "ed1a654c379c",
       "spread": 1
     },
     {
@@ -1913,7 +2056,7 @@
       "domain": "musiculture.in",
       "id": "170623823892",
       "story": "170623823892",
-      "spread": 2
+      "spread": 3
     },
     {
       "type": "news",
@@ -1926,7 +2069,20 @@
       "domain": "thestatesman.com",
       "id": "6a66ebad8889",
       "story": "170623823892",
-      "spread": 2
+      "spread": 3
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo puts himself on the global map with the Indian rendition of Vaultboy's hit 'Everything Sucks'!",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUWNnamN3bVZGQXhMZWlkUlE3WHhzVVlfdl9ENzlLU2xBQWphOEpvSW02c3pwUVBUUlh3eTh3NkkzUnNia05aM2dNeXE0Skl0cU9VSjdkamh3Z0RRVFpFZEhVMWRWNXk2MUIxXzFkbmR5UzB3b3VKdkp2dWd3T2RwWmxYblQzRWt0YUlWd2lPTVJ5ZnR3dUJoSGNqY2pibERpaGpXa19WbW1aaVkxMUJmV2ZTamc4RzZ4UEVVekprYmpJR2kwS0t6azBlNmRXb1RHNFE1MlVGNF8?oc=5",
+      "source": "Urban Asian",
+      "date": "2022-06-14T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "urbanasian.com",
+      "id": "7379a58a5421",
+      "story": "170623823892",
+      "spread": 3
     },
     {
       "type": "news",
@@ -2030,6 +2186,19 @@
       "domain": "mid-day.com",
       "id": "6951a6886f4e",
       "story": "6951a6886f4e",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo to Jonita Gandhi: Singers We Love The Most",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSlYxaFMydkRmSWZZM0lLTGpFalVfd2kyd1BtSV8tVDRLUjgtV1hMdUl6cy1TU1A3N1B1djhUUVVZOHY4bnVlbFpiZE13Z0NOa2gzeG5ZSnVDdW54WnFYV25kLUM0d21YMlplLUk5SnB2aXIyeHhQQmI5cUREUlI0X0FfVkFJczlwTklOdkJybWVCQzExSC1sTlYyTUZlSEE2UFJDMmZhamZRaUkwVmc?oc=5",
+      "source": "IWMBuzz",
+      "date": "2022-01-08T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "iwmbuzz.com",
+      "id": "66da796007b0",
+      "story": "66da796007b0",
       "spread": 1
     },
     {
@@ -2177,6 +2346,19 @@
     },
     {
       "type": "news",
+      "title": "Armaan Malik, Arjun Kanungo, Sunidhi Chauhan among artistes uniting for Covid fundraiser",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZ2duUmpJMEsydk92YUNjVjdfc2d3OVhjMm43bEJyY1RLcmJXeXREWjN1ZUFOelN2T25YLXZESHBFZ1R6VS10YmdkdHFnbUxEejNvM1FqVmxDaW8tT05FZ2lRdmhxNWJfbk1EYmdtazZ0TlBpWGUySnZwS1otWW1kVW84TGZHRGxFLWNETUx5dXhocTlDRFM4blA5cExPNTVGZnRSV01ieEw2N0RqMFpYMno4bVJ4dFFtLTFmN1NmT0s3RlVhaHJDcnY0SDVQbC1Ya3lSd1FBV2LSAd4BQVVfeXFMT2NacXBEbE1MQ1JvUGRoWHV2eVYtWW5oLVRYUlFQWDN1WWltVlJ2SU1TQzFkVEZZZndVZkh6RklVRDBEdlUyNXBDbnh6NmFzelpwZEU4MVplLXBwVDhHR2cyMzFMM2FtS2RMY3NJdU44eUVUQjFfUXlldlhoTzhnblVKaXpqZ2piUGJiXzZjUlQzRXNDRm5XOWZOVUZVdzZhNFNEYnh4MFkySFA1QS1UREo5WE5UYVhPTVV2Sjd4NVFkTjJCY3YwYWt5R1Vtd3JaeXE1d0Y2VzZRU2xpSi13?oc=5",
+      "source": "India TV News",
+      "date": "2021-05-29T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiatvnews.com",
+      "id": "b4e5f37e3d7d",
+      "story": "b4e5f37e3d7d",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Singer Arjun Kanungo wins praises from fans for his performance in 'Radhe'",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWU1WMW5sdTJXbHNkek9TQ2xxYkxtcUxMNTZ1d1pUaW1PR3dFVER3Q2ZwRFVZT0p3eHhfbGR5ZXljdHdtUVJON0FQRU5WSWpPWnJWUkluNXFpNFpmb3I4Y1FIbEF4T00xSFhWQkpGcENCVF9qRnFDYV9nMnJrSzU1bnZJY2Nrd3FNSXg4bVJ6MUx2X21QN20yWmNmbVhscG0zaXl2T3dTRGlZcVVfVmVFUG9qZHJScjdIUWE4Wng1cUZPaXNiS2hHX09QbURIcUxPNHRwMjMybTZrQQ?oc=5",
       "source": "Mid-Day",
@@ -2316,6 +2498,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "e7d683aa76ab",
       "story": "e7d683aa76ab",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Shehnaaz Gill’s Catchy Version Of Arjun Kanungo's 'Waada Hai' Becomes A Hit On Social Media",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV3ROV1NqM1VOUloxSGFXS21YdUt1MjZzc29KOHQ4OVo5RXA3UXdzMlVMNWdxUlhqZDhGY1UyaG9wVWhVZDU4enlCQzF3b19uaUV5cVRIWndyN0gxakNaN3ZWQ2tKT0lqSmUxMTZJMGFNbVFOUVczblZsNVBpV1lYZGlzWVdoZGJOLW92eFpnWEt6THd6aG1ZM1d2blg1MmRyOTlEWUpCM1dGTVdRTHBpeFVfcUhVakRwOTMxc0NZai1MN1JC0gHKAUFVX3lxTFBTdjZjX2xRcnF4WWxrQU1MdlljTUc0NlR1TXM2Sk11bjQ4OFZaWHJtRXdwc2REZy03M0JKQ3JwZUZGOUNZOWpwY0lCdm1LUi1KQ0t4Y0wzcDZDalVfNTFKYzI3R3VtZVg2cDBPQVJhbHpsNmwtMDUzd3NWYzVWRXpQd1EyWDZuU1FTLUFIbnFkWTdzcVdBalI1UHplUi1lLXJJakg0UGNvNUR1MW02RVg5OWV5YXBwY3dnQjlaWk05d3FRd0RHeXZJR0E?oc=5",
+      "source": "MensXP",
+      "date": "2020-12-16T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mensxp.com",
+      "id": "a8ec4bca14d7",
+      "story": "a8ec4bca14d7",
       "spread": 1
     },
     {
@@ -2473,6 +2668,19 @@
       "id": "8c1c1e734e8b",
       "story": "aa9d66aa6bab",
       "spread": 3
+    },
+    {
+      "type": "news",
+      "title": "Bigg Boss 13 Fame Shehnaaz Gill Croons To Dil Diyan Gallan With Arjun Kanungo; Shares A Sneak-Peek Of The Cover-WATCH",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNcnRaVUFlc3RkYlEzLTA3bWlnekFsWG4xRXlYcURUUjNlTjBHWkVoMEJwbG5qZlF3S2dWMG9RRm94b1VBYVhLaTJ1VERNaUtBWUVKNG5nYXFpS1ZwMEt1dThGdTIwQ0NYbmYwWEtweW5vdHBpVGh4eWVtejRPVW5EY0ZDUW1udWtEazNUT085XzJjZllQcGllM0xuWDhrNUxoUnVQX3BUWUtmWUdaSWZwWFVZNjVoanE3NkdmRGFCaVpqYWlhaDUzTl8xRWdxLU1xRmxPTHRoYWIzRlJCTWhvV1BnNVJZNFQxYW80M1d2UmRHTVFuWllJZkhiRXRyaFZ3ZEhlM3F0QUxtMzBYdFpZTEwtTXFqbEtOblV5emRTSXRDenZt0gGqAkFVX3lxTFBsSUNsdGN2Ulo0MzE4UUxtRXhQZV9PY0xrRTQ5SE5iNkNxdjhKOUlTdzFrWWJ1c3o2SnZrNFNSUzBvblhvRjlhckhhNmZHWVhFeVlCQkU2cW1YUEdKcExaOXN3emVfTEFBRHN3V2tZUHpiR3NrZ1Z0Yk1Zelo5aHZIV09aaDNFOVhTaTlGUEp6Wl9LbGRoa0VWT0M5eXo0ZTFMVWhjR3BkU1A0Z1FfMFBTTm1QRWM2dS1pWGFvU0JWalB4V2pqb0YycVdJQWRSd3lLblpieHRxajJFOVU2U2hob2RvZkZPc0RVX2lSNU1BTHBXVE05R1lqUTVXNVFKNTA5Ymo1cUU3ems5T2RDVEtBR0lBeVBsUTg2cFVOUmdBdThQQVV0VC1BQUE?oc=5",
+      "source": "SpotboyE",
+      "date": "2020-10-20T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "spotboye.com",
+      "id": "bff5ce990d41",
+      "story": "bff5ce990d41",
+      "spread": 1
     },
     {
       "type": "news",
@@ -2745,6 +2953,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "b7641c9aee8a",
       "story": "b7641c9aee8a",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Pop to Bolly, it’s raining hits for Arjun Kanungo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWEVHTllMWFdwOHQ2SnVmb0VZczNDNmp0Y1pYNkxQd19qZ0UxcGQwbE9ZbE00Q3B5ME5POW5kN0xEZm9MQVlfbF90RkFCd0x3TEdoYlNwTHFrTXNmQ3RGMDR2V3lZaVV1anlqeWs1YlczM3RhWjNSdE54LWZNc3FIV1hnMW5aUmdXcHB6YzQ2cEJfU19SYjRwNEczelRvVE5nOGgxWmpvREhkNEd0Z0Zrcl91cWfSAboBQVVfeXFMT2RiRk5RQjYwanU1dXNSbGdrcVljQlpKcTF6Mk5HTUhRY3BLN0t3ZXNTTUdTRHVxQzNFYjlkVExLdWVuR19EUmoxMzYxWDVDRnB5ajBpd3ZSZ2FPMXVmUUVXY2N2akQ2anBJVkdlVmw4ZFRYUjh4S0U4UDdscDZ3S0lwamNUUnJxZXpCSjFPRDdzeGtPeGVzM08xSTFRb2tBc0dxcmxXOFI1aEFDUG9ieklib2FYZlhnMHlR?oc=5",
+      "source": "Telegraph India",
+      "date": "2019-12-03T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "telegraphindia.com",
+      "id": "3a6bf833aa4d",
+      "story": "3a6bf833aa4d",
       "spread": 1
     },
     {
@@ -3035,6 +3256,19 @@
     },
     {
       "type": "news",
+      "title": "Afreen singer Momina Mustehsan and Arjun Kanungo release single Aaya Na Tu",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTFF5YzhvTFNfRmNINnpOY0cxMHFUUjBQZnhyQW9JcUxhRV8xX0lYd1hBNDR4MENvZXY2SDBfT3NFcWhxYUh3NHBFLWdERXppa2tpZ21ZdExLdjFydGRSRFdRSUZPRC1udjQyTy1BQlJheUY5SFZ1b0xTMGV2cFpPR29jOXQxWWFhUnNRSjhTejVGMTBHckdId0ZpRVdMMldISTBJc3pPaHhXUXNxY1QwWUNFN1ZwMHRfWUdMelVPWFdHRHdZbXc?oc=5",
+      "source": "Firstpost",
+      "date": "2018-06-20T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "firstpost.com",
+      "id": "a863bf03a0b0",
+      "story": "a863bf03a0b0",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo knows his game",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSDRfZDVkdm8xOVN1WXotNG1XSFpsZFpjcm1QUUVhUThNSFE5Ykk5OXBiWDhwRkYyczZtVmNsNVpLMy1oVHNlRzVCTXA3WWJYbG9ZNDM1bU9iZGJTRFNRdU9STHNkeDJVbVJxbV9EaDF6bzdOdkZ3WUJXRlhNbFAwT1lMTmNkQlpkX3pUeTF4cDBCR01NenR30gGcAUFVX3lxTE9NR2xGUjJjZGRRamtNdG14UE5laEd3b195a3Y0Smo3eEJUcExFQTgyOWwxa0NhaFcyS2RjVDZPWkRJTzVVcmswOXRGSkd2N3RnNEVlZWY0ZVdMVjhaSThvb0NzZndWSThTemQzWmlBWF9IRXlwSnBCZlpLbXd6c3JQM3dQMFZHNmdGZ2tRYWxZa2dNeGNMU1REM01uYw?oc=5",
       "source": "Deccan Chronicle",
@@ -3165,6 +3399,19 @@
     },
     {
       "type": "news",
+      "title": "I am going to have a high-energy show in Mumbai, says singer Arjun Kanungo | Bollywood",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNEpCT1c5eUFhYzlIYm5OaE9XcnpBcnF1S1BSSGJ3ZmpHMXh6dEdmRE04X2ZyY3MyUFJULUtraS02bHNrZXV3ZEt0bXBSekNJUnJrbjgwd3ZrdF94cnJ0RFZOci1TcTNwY3pfcS01aENNdVhzRWQ5X2Y4cm44bWVjV0p3MDlkYkkzb2VQZnNibHNmZ0hOcUpQTVhYSFVkajRBcWFDNW01cU1lUnZJZ2doMm5zOVJJZV9SUktEc0xyRHJrTDNwMjhrbll2Vlg0UjJMOGFBSGJjdjlYNEpLZEI5dEVB0gHnAUFVX3lxTFA3SFdhMC1XNndkcXlIZC1UbmhoSjZZeDhuSk5udGRvNjZKVWc3Z28yeDJUN0I3R0JnUTVxSm1NU3NfY1dKWTRoU3NFTElSU1U3MlVJemtyM2M0d1NFY0ZuaUYzYXhuN2Zya05jSTZka2IwTnZSRVFDRW5UOV8tM2N1ckRncFBzV1BteThCb0JDeXduVGRSWEVBY0VpdmFnaTJLaDlWYlFueEFzYm5neHhJN1VmTmQ2c3p4bmJNWlBEbFRUMER2c1RuZWp3ajkxV1ZpYWFCaC1HclVWclJvajRtSnljYThzVQ?oc=5",
+      "source": "Hindustan Times",
+      "date": "2017-05-06T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "dd3e576855f1",
+      "story": "dd3e576855f1",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "The love of audiences has made me more responsible: Singer Arjun Kanungo | Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMTRfV1JhMjV2Skdkc3lUdEFyYmwyWUF2OUVrRU1yaFdGNHlpd3g5NzZtYmF0X0JOVlFxSm9hVVpMcWg0dC1XT2pTMWp3VHJJOHU3UTMwZjlfVUpkX3BRWVIwLXdpcUl5Q0stTFF4SnV6SDVHaUhRM0U5d21xSG1adzBtazNRNzYxQUp5ZG5sRDQ3d3BsSm0xTGhVNjJ1Skt5RW9sNUtRd3hGNmxzWnVtYk5YMlVKVS1KalJtbHJGRUU5c1FJSHZrNWFoa0I5SXZNNGgyNzdmMmh6QdIB3wFBVV95cUxQWWhwYnVGQlVPT2dpNlpqVnRqYnAzVTUyWmF5aFNxSHpMbW11YXV0ZlFEWEJfaWlPaHBPbWFFNGw2UnhjdUtpZ21oY2VWNi05ZnE0OHZJRktqYlNQZGtaTFhyYUtYV0RwWGVESnVtVUNyTDRBRnpDYUxvaFV2QVJHSU14WThSWEhKeENwZ0dtVjVXY0FHV0ljQW5DVnBDTlJ6NzFKWDg3M2UxRXFveFlXLVpZaEJJYU5fLXliVzVvV3NuUUxVV3N2T1FxbnZuTkpzLUF6dEJBVXRpRlpPam5z?oc=5",
       "source": "Hindustan Times",
@@ -3213,6 +3460,19 @@
       "domain": "onlykollywood.com",
       "id": "c605c71fe150",
       "story": "c605c71fe150",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo makes his Tamil debut with 'Remo'",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFY1ajFCTkgyVzJUdkxsNXBJMWVMN1pSNTlJT1VRSTU2YmpJNVRnTHRjb0twR0FvdjNHQWNWN1FHb1BjMV9fdFBWXzg5UmNIQjVOeEFIVnBpbVNMSm40QktyZkRnaDZ3VjgzWGJiOGxPUnJBbjROdTQySkwyX0NTQ3ZIbEpBbnZJZE16aXBOYWdCTUJLTk5DMmtMaXdJbXNhVk52eHFiZDEwTGJPZzhoNklwLURmT3lqVW1Ud1NMb2UxZFFXNTlCNlVVc3FrSWE20gHeAUFVX3lxTE40MFNaQ1JpLXNTeXFmQjR3U3hWYjdtZmZ5T2xMYi1oandXSWdvaTAtSHVJVElESFJYSEl2THlFd1dHM1l4bzFpMXhXVTNONGRINmRadzcxX0RaQVFzLU03dEwwaFN0a0lPNWEwcEEyTHFhWmE5WnZkS1NjQ2pNMTNHaXJLLWZDSFJmeGR3MWJRcU9tYXF1U3ZnQlowNVFMc21heExFbWt3V1QxVDNfOFpKVHI3enBSQ2lIU3l4ZGwyc0NQQzdsODBwODZob09oOFhKMjRlWTAtWEwyUVpmZw?oc=5",
+      "source": "The New Indian Express",
+      "date": "2016-07-26T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "newindianexpress.com",
+      "id": "58ca2c0f2c15",
+      "story": "58ca2c0f2c15",
       "spread": 1
     },
     {

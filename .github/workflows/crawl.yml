@@ -1,0 +1,42 @@
+name: Crawl latest news
+
+on:
+  schedule:
+    - cron: '17 * * * *'   # every hour at :17
+  workflow_dispatch:         # "Run workflow" button for an instant refresh
+  push:
+    branches: [main]
+    paths: ['data/config.json', 'data/manual.json', 'crawler/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Crawl
+        run: node crawler/crawl.mjs
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      - name: Save feed
+        run: |
+          git config user.name "latest-feed-bot"
+          git config user.email "latest-feed-bot@users.noreply.github.com"
+          git add docs/feed.json data/held.json data/state.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "feed: update $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase
+            git push
+          fi

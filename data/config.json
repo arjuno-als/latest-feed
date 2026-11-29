@@ -1,0 +1,91 @@
+{
+  "_help": "Edit this file on GitHub to tune the feed. Saving it triggers a fresh crawl.",
+  "names": [
+    "Arjun Kanungo"
+  ],
+  "hindiNames": [
+    "अर्जुन कानूनगो"
+  ],
+  "mustMention": [
+    "kanungo",
+    "कानूनगो",
+    "arjuno"
+  ],
+  "extraQueries": [
+    "Arjun Kanungo song",
+    "Arjun Kanungo concert",
+    "Arjun Kanungo interview",
+    "Arjun Kanungo Island Vision",
+    "Arjun Kanungo new single"
+  ],
+  "_songs_help": "Song titles to search on YouTube for covers, reactions and fan uploads (videos must have the song title in their title). Add or remove freely.",
+  "songs": [
+    "Baki Baatein Peene Baad",
+    "Aaya Na Tu",
+    "Ek Dafa",
+    "Gallan Kar"
+  ],
+  "historyFromYear": 2014,
+  "youtube": {
+    "handle": "@Arjuno",
+    "channelId": ""
+  },
+  "sources": {
+    "bingNews": true,
+    "googleNews": true,
+    "googleNewsHindi": true,
+    "youtube": true,
+    "reddit": true,
+    "youtubeSearch": true
+  },
+  "_moderation_help": "mode 'flagged' = everything goes live except items that hit a holdKeyword or come from a blocked domain. mode 'trusted-only' = only trustedDomains go live automatically; everything else waits in data/held.json until you approve it.",
+  "mode": "flagged",
+  "trustedDomains": [
+    "youtube.com",
+    "aninews.in",
+    "deccanherald.com",
+    "radioandmusic.com",
+    "musiculture.in",
+    "hindustantimes.com",
+    "indianexpress.com",
+    "timesofindia.indiatimes.com",
+    "ndtv.com",
+    "news18.com",
+    "rollingstoneindia.com",
+    "filmfare.com",
+    "bollywoodhungama.com",
+    "midday.com",
+    "thehindu.com",
+    "indiatoday.in",
+    "zeenews.india.com",
+    "india.com",
+    "pinkvilla.com",
+    "billboard.com"
+  ],
+  "holdKeywords": [
+    "arrest",
+    "police",
+    "fir ",
+    "lawsuit",
+    "sued",
+    "court",
+    "controversy",
+    "slams",
+    "trolled",
+    "accident",
+    "hospital",
+    "injured",
+    "divorce",
+    "fraud",
+    "scam",
+    "death",
+    "dies",
+    "rip"
+  ],
+  "blockedDomains": [],
+  "blockedUrls": [],
+  "_approve_help": "To publish a held item, copy its url from data/held.json into this list.",
+  "approvedUrls": [],
+  "maxItems": 400,
+  "enrichImages": 30
+}

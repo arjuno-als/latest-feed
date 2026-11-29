@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest — Arjun Kanungo</title>
+<base target="_blank">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --abyss:#010307; --deep:#03111a; --tide:#0a3445; --surface:#1c6b7d;
+    --silver:#dfe5ea; --silver-2:#aab6bf; --silver-3:#66757f; --glow:#a8e3ef;
+    --line:rgba(223,229,234,.14); --card:rgba(10,30,40,.55);
+    --serif:"Instrument Serif", "Times New Roman", serif;
+    --sans:"Space Grotesk", system-ui, -apple-system, Segoe UI, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--abyss);color:var(--silver);font-family:var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+  /* ---------- ocean ---------- */
+  #ocean{position:fixed;inset:0;background:radial-gradient(120% 80% at 50% -10%, var(--surface) 0%, var(--tide) 28%, var(--deep) 62%, var(--abyss) 100%);transition:filter .2s linear}
+  #shafts{position:fixed;inset:-20% -10% 0;pointer-events:none;mix-blend-mode:screen;transition:opacity .3s}
+  .shaft{position:absolute;top:-10%;width:14vw;height:130%;background:linear-gradient(180deg,rgba(190,240,250,.22),rgba(190,240,250,0) 75%);filter:blur(28px);transform-origin:top center;animation:sway 14s ease-in-out infinite alternate}
+  .shaft:nth-child(1){left:12%;transform:rotate(14deg);animation-duration:17s}
+  .shaft:nth-child(2){left:34%;width:8vw;transform:rotate(8deg);animation-duration:11s;opacity:.7}
+  .shaft:nth-child(3){left:56%;width:18vw;transform:rotate(-6deg);animation-duration:19s}
+  .shaft:nth-child(4){left:78%;width:9vw;transform:rotate(-14deg);animation-duration:13s;opacity:.6}
+  @keyframes sway{from{translate:-3vw 0;rotate:-3deg;opacity:.55}to{translate:3vw 0;rotate:3deg;opacity:1}}
+  #particles{position:fixed;inset:0;pointer-events:none}
+  #vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.65) 100%)}
+
+  /* ---------- 3D scene ---------- */
+  #scene{position:fixed;inset:0;perspective:1000px;perspective-origin:50% 46%;overflow:hidden;touch-action:none;cursor:grab}
+  #scene.dragging{cursor:grabbing}
+  #world{position:absolute;left:50%;top:50%;transform-style:preserve-3d;will-change:transform}
+  .card{position:absolute;left:0;top:0;width:340px;margin-left:-170px;margin-top:-170px;display:none;
+    border-radius:18px;padding:14px;background:linear-gradient(160deg,rgba(30,66,79,.97),rgba(5,18,25,.98));
+    border:1px solid var(--line);box-shadow:0 30px 80px -30px rgba(0,0,0,.8), inset 0 1px 0 rgba(255,255,255,.08);
+    backface-visibility:hidden;will-change:transform,opacity,filter;transition:border-color .25s, box-shadow .25s}
+  .card.video{width:420px;margin-left:-210px}
+  .card:hover,.card:focus-visible{border-color:rgba(223,229,234,.5);box-shadow:0 30px 90px -20px rgba(168,227,239,.25), inset 0 1px 0 rgba(255,255,255,.15);outline:none}
+  .media{position:relative;border-radius:11px;overflow:hidden;aspect-ratio:16/10;background:#06202b;margin-bottom:12px}
+  .video .media{aspect-ratio:16/9}
+  .media img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.9) contrast(1.05)}
+  .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(2,10,14,.55))}
+  .art{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px 14px;overflow:hidden}
+  .art b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:var(--fs,64px);white-space:nowrap;line-height:.85;color:rgba(223,229,234,.9);letter-spacing:-.02em;position:relative;z-index:1;text-shadow:0 2px 30px rgba(0,0,0,.4)}
+  .art i{position:absolute;border-radius:50%;filter:blur(18px);opacity:.75}
+  .play{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;z-index:2;
+    background:rgba(223,229,234,.16);border:1px solid rgba(223,229,234,.55);display:grid;place-items:center}
+  .play::before{content:"";margin-left:4px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent var(--silver)}
+  .meta{display:flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--silver-2);margin-bottom:8px}
+  .meta .k{color:var(--glow)}
+  .meta .sep{width:3px;height:3px;border-radius:50%;background:var(--silver-3)}
+  .card h3{font-family:var(--serif);font-weight:400;font-size:25px;line-height:1.08;letter-spacing:-.005em;color:#f2f5f7;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+  .card.talk h3{font-style:italic}
+  .card.talk h3::before{content:"“"}
+  .card.talk h3::after{content:"”"}
+  .also{margin-top:10px;font-size:11.5px;letter-spacing:.04em;color:var(--silver-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:7px}
+  .ripple{width:10px;height:10px;border-radius:50%;border:1px solid var(--glow);box-shadow:0 0 0 3px rgba(168,227,239,.15),0 0 0 6px rgba(168,227,239,.07);flex:none}
+  .badge{position:absolute;top:-11px;left:18px;z-index:3;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:5px 10px 4px;border-radius:99px;
+    background:var(--silver);color:#04141b;font-weight:600;box-shadow:0 0 0 4px rgba(223,229,234,.12),0 0 30px rgba(168,227,239,.6)}
+  .badge::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#0b7a8f;margin-right:6px;vertical-align:1px;animation:pulse 1.6s infinite}
+
+  /* ---------- HUD ---------- */
+  header{position:fixed;left:0;right:0;top:0;z-index:10;padding:22px 28px;display:flex;align-items:flex-start;justify-content:space-between;gap:20px;pointer-events:none;
+    background:linear-gradient(180deg,rgba(1,6,10,.55),transparent)}
+  header > *{pointer-events:auto}
+  .brand h1{font-family:var(--serif);font-weight:400;font-size:44px;line-height:.9;letter-spacing:-.01em}
+  .brand h1 em{color:var(--silver-2)}
+  .live{margin-top:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-2);display:flex;align-items:center;gap:8px}
+  .live i{width:7px;height:7px;border-radius:50%;background:#7fe0f0;box-shadow:0 0 12px #7fe0f0;animation:pulse 2s infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  .controls{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .chip{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 13px;border-radius:99px;border:1px solid var(--line);background:rgba(4,18,26,.5);color:var(--silver-2);transition:all .2s}
+  .chip:hover{border-color:rgba(223,229,234,.4);color:var(--silver)}
+  .chip[aria-pressed="true"]{background:var(--silver);color:#04141b;border-color:var(--silver)}
+  .chip.view{margin-left:8px}
+
+  #gauge{position:fixed;right:26px;top:50%;height:46vh;transform:translateY(-50%);width:2px;background:var(--line);z-index:9;border-radius:2px}
+  #gauge .tick{position:absolute;left:-3px;width:8px;height:1px;background:var(--silver-3)}
+  #gauge .now{position:absolute;left:-5px;width:12px;height:12px;margin-top:-6px;border-radius:50%;border:1px solid var(--silver);background:rgba(4,18,26,.9);box-shadow:0 0 14px rgba(168,227,239,.6)}
+  #gauge .read{position:absolute;right:18px;top:-8px;white-space:nowrap;text-align:right;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--silver-2)}
+  #gauge .read b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:0;text-transform:none;color:var(--silver)}
+  #gauge .lbl{position:absolute;left:50%;transform:translateX(-50%);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--silver-3);white-space:nowrap}
+
+  #hint{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);z-index:9;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--silver-2);display:flex;align-items:center;gap:10px;transition:opacity .8s}
+  #hint .m{width:18px;height:28px;border:1px solid var(--silver-3);border-radius:10px;position:relative}
+  #hint .m::after{content:"";position:absolute;left:50%;top:6px;width:2px;height:6px;margin-left:-1px;border-radius:2px;background:var(--silver);animation:wheel 1.6s infinite}
+  @keyframes wheel{to{transform:translateY(8px);opacity:0}}
+  #hint .mb{display:none}
+  #toast{position:fixed;left:50%;top:92px;transform:translate(-50%,-20px);opacity:0;z-index:11;padding:10px 16px;border-radius:99px;background:var(--silver);color:#04141b;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:all .4s;pointer-events:none}
+  #toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+  #seabed{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);text-align:center;z-index:8;opacity:0;transition:opacity .8s;pointer-events:none;max-width:420px;padding:0 24px}
+  #seabed.on{opacity:1;pointer-events:auto}
+  #seabed p{font-family:var(--serif);font-size:34px;line-height:1.05;font-style:italic}
+  #seabed small{display:block;margin:14px 0 18px;color:var(--silver-2);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+
+  /* ---------- list view ---------- */
+  #list{position:fixed;inset:0;overflow-y:auto;padding:130px 28px 60px;display:none;z-index:5}
+  #list .grid{max-width:1200px;margin:0 auto;columns:3 320px;column-gap:18px}
+  #list .card{position:relative;display:block;margin:0 0 18px;width:auto;left:auto;top:auto;break-inside:avoid;transform:none!important;filter:none!important;opacity:1!important}
+  body.flat #list{display:block}
+  body.flat #scene, body.flat #gauge, body.flat #hint, body.flat #seabed{display:none}
+  .empty{position:fixed;inset:0;display:grid;place-items:center;text-align:center;font-family:var(--serif);font-style:italic;font-size:30px;color:var(--silver-2);z-index:4}
+
+  @media (max-width:700px){
+    header{padding:16px 16px;flex-direction:column;gap:12px}
+    .brand h1{font-size:36px}
+    .controls{justify-content:flex-start}
+    .card{width:280px;margin-left:-140px}
+    .card.video{width:310px;margin-left:-155px}
+    .card h3{font-size:22px}
+    #gauge{right:12px;height:34vh}
+    #gauge .read,#gauge .lbl{display:none}
+    #hint .d{display:none} #hint .mb{display:inline}
+    #list{padding:170px 14px 40px}
+  }
+  @media (prefers-reduced-motion:reduce){ .shaft,.live i,.badge::before{animation:none} }
+</style>
+</head>
+<body>
+<div id="ocean"></div>
+<div id="shafts"><div class="shaft"></div><div class="shaft"></div><div class="shaft"></div><div class="shaft"></div></div>
+<canvas id="particles"></canvas>
+
+<div id="scene" aria-hidden="false"><div id="world"></div></div>
+<div id="list"><div class="grid"></div></div>
+<div id="vignette"></div>
+
+<header>
+  <div class="brand">
+    <h1>Latest <em>from the deep</em></h1>
+    <div class="live"><i></i><span id="updated">Live from the internet</span></div>
+  </div>
+  <nav class="controls" aria-label="Filter">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="news" aria-pressed="false">Press</button>
+    <button class="chip" data-f="video" aria-pressed="false">Video</button>
+    <button class="chip" data-f="talk" aria-pressed="false">Talk</button>
+    <button class="chip view" id="viewBtn" aria-pressed="false" title="Switch between dive and list">List</button>
+  </nav>
+</header>
+
+<div id="gauge" aria-hidden="true"><div class="read"><span>Depth</span><b id="depth">0 m</b><span id="depthDate">Surface · now</span></div><div class="now"></div></div>
+<div id="hint"><span class="m"></span><span class="d">Scroll to dive · newest at the surface</span><span class="mb">Swipe up to dive</span></div>
+<div id="toast" role="status"></div>
+<div id="seabed"><p>You've reached the seabed.</p><small>The current brings new stories every hour</small><button class="chip" id="toTop" aria-pressed="false">Swim back up</button></div>
+
+<script>
+(() => {
+const SEED = null; // replaced in preview builds
+const FEED_URL = 'feed.json';
+const REFRESH_MS = 10 * 60 * 1000;
+const GAP = innerWidth < 700 ? 560 : 640;
+const START = 260;
+
+const $ = s => document.querySelector(s);
+const world = $('#world'), scene = $('#scene'), grid = $('#list .grid');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let feed = { items: [] }, items = [], cards = [], filter = 'all';
+let cam = 0, target = 0, vel = 0, lastInput = 0, maxCam = 0;
+let tiltX = 0, tiltY = 0, ptrX = 0, ptrY = 0;
+
+// ---------- utils ----------
+const hash = s => { let h = 2166136261; for (const c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+const rnd = (seed, n) => ((Math.sin(seed * 9301 + n * 49297) * 233280) % 1 + 1) % 1;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function ago(iso) {
+  const s = (Date.now() - new Date(iso)) / 1000;
+  if (s < 90) return 'just now';
+  const m = s / 60, h = m / 60, d = h / 24;
+  if (m < 60) return Math.round(m) + 'm ago';
+  if (h < 24) return Math.round(h) + 'h ago';
+  if (d < 7) return Math.round(d) + 'd ago';
+  return new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: d > 300 ? 'numeric' : undefined });
+}
+const KIND = { news: 'Press', video: 'Video', social: 'Social', talk: 'Talk' };
+const PALETTES = [['#2b7f93', '#0c2f3b', '#c9d6dd'], ['#3a5f8a', '#0b1c33', '#b9c7d6'], ['#2f8a7a', '#082923', '#cfe0da'], ['#6a7d8c', '#141d24', '#e1e6ea'], ['#1f6f8b', '#071a26', '#9fd0de']];
+
+function artFor(it) {
+  const h = hash(it.id || it.url), p = PALETTES[h % PALETTES.length];
+  const word = (it.source || it.domain || '?').replace(/^(r\/|www\.)/, '').split(/[\s·.]/)[0];
+  const blobs = [0, 1, 2].map(n => {
+    const x = rnd(h, n) * 100, y = rnd(h, n + 7) * 100, s = 60 + rnd(h, n + 3) * 90;
+    return `<i style="left:${x - s / 2}%;top:${y - s / 2}%;width:${s}%;height:${s}%;background:${p[n % 2]}"></i>`;
+  }).join('');
+  return `<div class="art" style="background:linear-gradient(${h % 360}deg,${p[1]},${p[0]})">${blobs}<b style="--fs:${word.length > 9 ? 40 : word.length > 6 ? 52 : 64}px">${esc(word)}</b></div>`;
+}
+
+function cardHTML(it) {
+  const fresh = Date.now() - new Date(it.date) < 48 * 3600e3;
+  const media = it.image
+    ? `<img src="${esc(it.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(Object.assign(document.createElement('div'),{innerHTML:this.dataset.art}).firstChild)" data-art="${esc(artFor(it))}">`
+    : artFor(it);
+  const also = it.spread > 1
+    ? `<div class="also"><span class="ripple"></span>${it.story === it.id ? 'Broke first · ' : ''}carried by ${it.spread} sites</div>` : '';
+  return `<a class="card ${esc(it.type)}" href="${esc(it.url)}" rel="noopener" data-id="${esc(it.id)}">
+    ${fresh ? '<span class="badge">Just surfaced</span>' : ''}
+    <div class="media">${media}${it.type === 'video' ? '<span class="play"></span>' : ''}</div>
+    <div class="meta"><span class="k">${KIND[it.type] || 'Press'}</span><span class="sep"></span><span>${esc(it.source || it.domain)}</span><span class="sep"></span><time datetime="${esc(it.date)}">${ago(it.date)}</time></div>
+    <h3>${esc(it.title)}</h3>${also}</a>`;
+}
+
+// ---------- build ----------
+function build() {
+  items = feed.items.filter(it => filter === 'all' || it.type === filter);
+  world.innerHTML = ''; grid.innerHTML = ''; cards = [];
+  document.querySelector('.empty')?.remove();
+  if (!items.length) {
+    document.body.insertAdjacentHTML('beforeend', '<div class="empty">The current is quiet here right now.</div>');
+  }
+  const W = innerWidth, H = innerHeight, narrow = W < 700;
+  items.forEach((it, i) => {
+    const h = hash(it.id || it.url);
+    const side = i === 0 ? 0 : (i % 2 ? 1 : -1);
+    const x = side * (narrow ? 0.16 + rnd(h, 1) * 0.12 : 0.26 + rnd(h, 1) * 0.22) * W * (1 + i * 0.0);
+    const y = (i === 0 ? -0.04 : (rnd(h, 2) - 0.5) * (narrow ? 0.34 : 0.5)) * H;
+    const z = -(START + i * GAP + rnd(h, 3) * GAP * 0.35);
+    const wrap = document.createElement('div');
+    wrap.innerHTML = cardHTML(it);
+    const el = wrap.firstElementChild;
+    world.appendChild(el);
+    el.addEventListener('focus', () => { target = Math.max(0, -z - 520); lastInput = performance.now(); });
+    cards.push({ el, x, y, z, phase: rnd(h, 4) * 6.28, rot: (rnd(h, 5) - 0.5) * 6, blur: -1, op: -1 });
+    grid.insertAdjacentHTML('beforeend', cardHTML(it));
+  });
+  maxCam = cards.length ? -cards[cards.length - 1].z - 300 : 0;
+  target = Math.min(target, maxCam); cam = Math.min(cam, maxCam);
+  buildGauge();
+}
+
+function buildGauge() {
+  const g = $('#gauge');
+  g.querySelectorAll('.tick,.lbl').forEach(n => n.remove());
+  if (!maxCam) return;
+  cards.forEach(c => {
+    const t = document.createElement('div'); t.className = 'tick';
+    t.style.top = Math.min(100, ((-c.z - 520) / maxCam) * 100) + '%'; g.appendChild(t);
+  });
+  g.insertAdjacentHTML('beforeend', '<span class="lbl" style="top:-26px">Now</span><span class="lbl" style="bottom:-26px">Older</span>');
+}
+
+// ---------- render loop ----------
+let t0 = performance.now();
+function frame(now) {
+  const dt = Math.min(64, now - t0); t0 = now;
+  if (!reduce && now - lastInput > 3500 && target < maxCam) target += dt * 0.045; // the current carries you
+  target = Math.max(0, Math.min(maxCam, target));
+  const prev = cam;
+  cam += (target - cam) * Math.min(1, dt * 0.0045);
+  vel = (cam - prev) / Math.max(1, dt);
+  tiltX += (ptrX - tiltX) * 0.04; tiltY += (ptrY - tiltY) * 0.04;
+  world.style.transform = `translateZ(${cam}px) rotateY(${tiltX * 4}deg) rotateX(${-tiltY * 3}deg)`;
+
+  for (const c of cards) {
+    const rel = c.z + cam; // 0 = at the camera plane, negative = ahead
+    const vis = rel > -4600 && rel < 700;
+    if (!vis) { if (c.shown) { c.el.style.display = 'none'; c.shown = false; } continue; }
+    if (!c.shown) { c.el.style.display = 'block'; c.shown = true; }
+    let op = rel < -1800 ? 1 - (-rel - 1800) / 2800 : rel > 80 ? 1 - (rel - 80) / 460 : 1;
+    op = Math.max(0, Math.min(1, op));
+    let blur = rel < -1100 ? (-rel - 1100) / 520 : rel > 120 ? (rel - 120) / 90 : 0;
+    blur = Math.round(Math.min(7, blur) * 2) / 2;
+    const bob = reduce ? 0 : Math.sin(now * 0.0007 + c.phase) * 16;
+    const sway = reduce ? 0 : Math.sin(now * 0.0005 + c.phase * 2) * 10;
+    c.el.style.transform = `translate3d(${c.x + sway}px,${c.y + bob}px,${c.z}px) rotateZ(${c.rot + (reduce ? 0 : Math.sin(now * 0.0004 + c.phase) * 1.2)}deg) rotateY(${-c.x / innerWidth * 18}deg)`;
+    if (Math.abs(op - c.op) > 0.02) { c.el.style.opacity = op.toFixed(2); c.op = op; }
+    if (blur !== c.blur) { c.el.style.filter = blur ? `blur(${blur}px)` : 'none'; c.blur = blur; }
+    c.el.style.pointerEvents = op > 0.5 && blur < 2 ? 'auto' : 'none';
+  }
+
+  // the deeper you go, the darker the water
+  const depthK = maxCam ? cam / maxCam : 0;
+  $('#ocean').style.filter = `brightness(${1 - depthK * 0.55}) saturate(${1 - depthK * 0.3})`;
+  $('#shafts').style.opacity = (1 - depthK * 0.85).toFixed(2);
+  $('#gauge .now').style.top = (depthK * 100) + '%';
+  $('#gauge .read').style.top = `calc(${depthK * 100}% + 14px)`;
+  $('#depth').textContent = Math.round(cam / 8) + ' m';
+  const near = cards.reduce((b, c) => (Math.abs(c.z + cam + 520) < Math.abs((b?.z ?? 1e9) + cam + 520) ? c : b), null);
+  if (near && cam > 60) $('#depthDate').textContent = near.el.querySelector('time').textContent;
+  else $('#depthDate').textContent = 'Surface · now';
+  $('#seabed').classList.toggle('on', maxCam > 0 && cam > maxCam - 160);
+  if (cam > 40) $('#hint').style.opacity = 0;
+
+  drawParticles(dt);
+  requestAnimationFrame(frame);
+}
+
+// ---------- particles: plankton that streams past as you swim ----------
+const cv = $('#particles'), cx = cv.getContext('2d');
+let P = [];
+function sizeCanvas() {
+  const r = Math.min(2, devicePixelRatio || 1);
+  cv.width = innerWidth * r; cv.height = innerHeight * r; cx.setTransform(r, 0, 0, r, 0, 0);
+  P = Array.from({ length: innerWidth < 700 ? 110 : 220 }, () => newP(true));
+}
+function newP(any) {
+  return { x: (Math.random() - 0.5) * 2, y: (Math.random() - 0.5) * 2, z: any ? Math.random() : 1, s: Math.random() * 1.6 + 0.4, w: Math.random() * 6.28 };
+}
+function drawParticles(dt) {
+  const W = innerWidth, H = innerHeight;
+  cx.clearRect(0, 0, W, H);
+  const speed = 0.00004 * dt + Math.max(-0.02, Math.min(0.05, vel * 0.0012));
+  for (const p of P) {
+    p.z -= speed; p.w += dt * 0.001; p.y -= dt * 0.000012;
+    if (p.z <= 0.02 || p.z > 1.02) Object.assign(p, newP(false), p.z > 1.02 ? { z: 0.03 } : {});
+    const k = 1 / p.z, sx = W / 2 + (p.x + Math.sin(p.w) * 0.02) * k * W * 0.25, sy = H / 2 + p.y * k * H * 0.25;
+    if (sx < -10 || sx > W + 10 || sy < -10 || sy > H + 10) { Object.assign(p, newP(false)); continue; }
+    const a = Math.min(0.55, (1 - p.z) * 0.7);
+    cx.fillStyle = `rgba(210,240,248,${a})`;
+    cx.beginPath(); cx.arc(sx, sy, p.s * Math.min(3, k * 0.6), 0, 6.283); cx.fill();
+  }
+}
+
+// ---------- input ----------
+const nudge = d => { target += d; lastInput = performance.now(); };
+addEventListener('wheel', e => { if (document.body.classList.contains('flat')) return; e.preventDefault(); nudge(e.deltaY * (e.deltaMode === 1 ? 30 : 1.25)); }, { passive: false });
+let touchY = null, moved = 0;
+scene.addEventListener('pointerdown', e => { touchY = e.clientY; moved = 0; scene.classList.add('dragging'); });
+addEventListener('pointermove', e => {
+  ptrX = e.clientX / innerWidth - 0.5; ptrY = e.clientY / innerHeight - 0.5;
+  if (touchY !== null) { const d = touchY - e.clientY; moved += Math.abs(d); nudge(d * 2.4); touchY = e.clientY; }
+});
+addEventListener('pointerup', () => { touchY = null; scene.classList.remove('dragging'); });
+scene.addEventListener('click', e => { if (moved > 8) { e.preventDefault(); e.stopPropagation(); } }, true);
+addEventListener('keydown', e => {
+  if (document.body.classList.contains('flat')) return;
+  if (['ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); nudge(GAP); }
+  if (['ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); nudge(-GAP); }
+  if (e.key === 'Home') { target = 0; lastInput = performance.now(); }
+});
+document.querySelectorAll('.chip[data-f]').forEach(b => b.addEventListener('click', () => {
+  filter = b.dataset.f;
+  document.querySelectorAll('.chip[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  target = cam = 0; build();
+}));
+function setFlat(on) {
+  document.body.classList.toggle('flat', on);
+  $('#viewBtn').setAttribute('aria-pressed', on); $('#viewBtn').textContent = on ? 'Dive' : 'List';
+}
+$('#viewBtn').addEventListener('click', () => setFlat(!document.body.classList.contains('flat')));
+$('#toTop').addEventListener('click', () => { target = 0; lastInput = performance.now(); });
+addEventListener('resize', () => { sizeCanvas(); build(); });
+
+// ---------- data ----------
+function showUpdated() {
+  if (feed.updated) $('#updated').textContent = 'Live from the internet · updated ' + ago(feed.updated);
+}
+async function load(first) {
+  let data = null;
+  try {
+    const r = await fetch(FEED_URL + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' });
+    if (r.ok) data = await r.json();
+  } catch {}
+  if (!data) data = SEED;
+  if (!data) return;
+  const before = new Set(feed.items.map(i => i.id));
+  const added = first ? 0 : data.items.filter(i => !before.has(i.id)).length;
+  feed = data; build(); showUpdated();
+  if (added) {
+    const t = $('#toast'); t.textContent = `${added} new ${added > 1 ? 'stories' : 'story'} just surfaced ↑`;
+    t.classList.add('on'); t.onclick = () => { target = 0; t.classList.remove('on'); };
+    setTimeout(() => t.classList.remove('on'), 8000);
+  }
+}
+
+sizeCanvas();
+if (reduce) setFlat(true);
+load(true).then(() => requestAnimationFrame(frame));
+setInterval(() => load(false), REFRESH_MS);
+setInterval(showUpdated, 60000);
+})();
+</script>
+</body>
+</html>

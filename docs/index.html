@@ -208,6 +208,10 @@ function cardHTML(it) {
 
 // ---------- build ----------
 function build() {
+  // hide any tab that has nothing in it yet
+  document.querySelectorAll('.chip[data-f]').forEach(b => {
+    b.hidden = b.dataset.f !== 'all' && !feed.items.some(it => it.type === b.dataset.f);
+  });
   items = feed.items.filter(it => filter === 'all' || it.type === filter);
   world.innerHTML = ''; grid.innerHTML = ''; cards = [];
   document.querySelector('.empty')?.remove();

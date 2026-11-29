@@ -178,8 +178,21 @@ async function redditJson(q) {
   }));
 }
 
-async function ogImage(url) {
+// Anything that states Arjun's age or birth year: "32-year-old", "32 years old", "aged 32", "(32)", "turns 32", "born in 1990"…
+const AGE_RE = /\b\d{2}[\s-]*(?:year|yr)s?[\s-]*old\b|\baged?\s*:?\s*\d{2}\b|\bturns?\s+\d{2}\b|\b\d{2}(?:st|nd|rd|th)\s+birthday\b|\bborn\s+(?:on\s+)?(?:in\s+)?(?:\d{1,2}\s+\w+,?\s+)?(?:\w+\s+\d{1,2},?\s+)?(?:19|20)\d{2}\b|\bkanungo\s*\(\d{2}\)|अर्जुन कानूनगो\s*\(\d{2}\)|\d{2}\s*(?:साल|वर्ष)/i;
+const mentionsAge = text => AGE_RE.test(text || '');
+
+// Fetch an article once: grab its share image and check its text for an age mention.
+async function inspectArticle(url) {
   const html = await fetchText(url, { timeout: 8000, key: 'og-' + idOf(url) + '.html' });
+  const body = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ');
+  // only look near Arjun's name, so another person's age in a sidebar doesn't trigger it
+  const near = [...body.matchAll(/kanungo|कानूनगो/gi)].map(m => body.slice(Math.max(0, m.index - 160), m.index + 220)).join(' ');
+  return { image: await ogImage(url, html), age: mentionsAge(decode(near)) };
+}
+
+async function ogImage(url, preloaded) {
+  const html = preloaded ?? await fetchText(url, { timeout: 8000, key: 'og-' + idOf(url) + '.html' });
   const m = html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)(?::src)?["'][^>]*>/i);
   if (!m) return '';
   const c = m[0].match(/content=["']([^"']+)["']/i);
@@ -302,8 +315,11 @@ async function main() {
   const approved = new Set((cfg.approvedUrls || []).map(canonicalUrl));
   const blocked = new Set((cfg.blockedUrls || []).map(canonicalUrl));
   const live = [], held = [];
+  const minDate = cfg.minDate ? new Date(cfg.minDate).toISOString() : '';
   for (const it of clusters) {
     if (blocked.has(it.url) || domainMatches(it.domain, cfg.blockedDomains || [])) continue;
+    if (minDate && it.date < minDate && !approved.has(it.url)) continue;
+    if (cfg.hideAgeMentions && !approved.has(it.url) && (it.ageMention || mentionsAge(it.title + ' ' + (it.text || '')))) continue;
     if (approved.has(it.url) || it.own) { live.push(it); continue; }
     const flagged = holdRe.test(it.title + ' ' + (it.text || ''));
     const trusted = domainMatches(it.domain, cfg.trustedDomains || []);
@@ -312,14 +328,17 @@ async function main() {
     else live.push(it);
   }
 
-  // fetch preview images for a few new direct links per run
+  // open new articles (a batch per run): grab the share image and check the text for an age mention
   let budget = cfg.enrichImages ?? 10;
   for (const it of live) {
     if (budget <= 0) break;
-    if (it.image || it.imageTried || it.via === 'google' || it.type === 'talk') continue;
-    budget--; it.imageTried = true;
-    try { it.image = await ogImage(it.url); } catch { /* fine, the card draws its own art */ }
+    if (it.inspected || it.via === 'google' || it.type !== 'news') continue;
+    budget--; it.inspected = true; it.imageTried = true;
+    try { const r = await inspectArticle(it.url); if (!it.image) it.image = r.image; it.ageMention = r.age; } catch { /* fine */ }
   }
+  const hidden = cfg.hideAgeMentions ? live.filter(it => it.ageMention && !approved.has(it.url)) : [];
+  if (hidden.length) log(`hidden for stating an age: ${hidden.length}`);
+  for (const h of hidden) live.splice(live.indexOf(h), 1);
 
   const items = live.slice(0, cfg.maxItems).map(({ text, sourceDomain, query, channelId, ...rest }) => rest);
   await writeJSON(P('docs/feed.json'), { updated: NOW.toISOString(), count: items.length, sources: report, items });

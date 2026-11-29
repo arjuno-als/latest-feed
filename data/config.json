@@ -86,6 +86,10 @@
   "blockedUrls": [],
   "_approve_help": "To publish a held item, copy its url from data/held.json into this list.",
   "approvedUrls": [],
+  "_minDate_help": "Nothing published before this date appears in the feed.",
+  "minDate": "2019-01-01",
+  "_hideAgeMentions_help": "Hide any article whose headline or text states Arjun's age or birth year. To show one anyway, add its url to approvedUrls.",
+  "hideAgeMentions": true,
   "maxItems": 400,
-  "enrichImages": 30
+  "enrichImages": 60
 }

@@ -181,6 +181,9 @@ async function redditJson(q) {
 // Anything that states Arjun's age or birth year: "32-year-old", "32 years old", "aged 32", "(32)", "turns 32", "born in 1990"…
 const AGE_RE = /\b\d{2}[\s-]*(?:year|yr)s?[\s-]*old\b|\baged?\s*:?\s*\d{2}\b|\bturns?\s+\d{2}\b|\b\d{2}(?:st|nd|rd|th)\s+birthday\b|\bborn\s+(?:on\s+)?(?:in\s+)?(?:\d{1,2}\s+\w+,?\s+)?(?:\w+\s+\d{1,2},?\s+)?(?:19|20)\d{2}\b|\bkanungo\s*\(\d{2}\)|अर्जुन कानूनगो\s*\(\d{2}\)|\d{2}\s*(?:साल|वर्ष)/i;
 const mentionsAge = text => AGE_RE.test(text || '');
+const RELEASE_RE = /\b(song|single|video|collab\w*|unite|join hands|debut|records?|audio|release[sd]?|duet|feat\.?|ft\.?|sung by|shoot|remo|track|hit)\b/i;
+const INTERVIEW_RE = /(?<!In Video):|\bsays\b|interview|\bon (his|performing)\b|\b(I|my|me)\b|knows his|closet|style|mantra|qualms|unlucky|patiently/i;
+const isReleaseNews = title => RELEASE_RE.test(title) && !INTERVIEW_RE.test(title);
 
 // Fetch an article once: grab its share image and check its text for an age mention.
 async function inspectArticle(url) {
@@ -319,6 +322,8 @@ async function main() {
   for (const it of clusters) {
     if (blocked.has(it.url) || domainMatches(it.domain, cfg.blockedDomains || [])) continue;
     if (minDate && it.date < minDate && !approved.has(it.url)) continue;
+    // older coverage: only release / collab news, never interviews or profiles (those are where wrong ages turn up)
+    if (cfg.releasesOnlyBefore && it.date < new Date(cfg.releasesOnlyBefore).toISOString() && !approved.has(it.url) && !it.own && !isReleaseNews(it.title)) continue;
     if (cfg.hideAgeMentions && !approved.has(it.url) && (it.ageMention || mentionsAge(it.title + ' ' + (it.text || '')))) continue;
     if (approved.has(it.url) || it.own) { live.push(it); continue; }
     const flagged = holdRe.test(it.title + ' ' + (it.text || ''));

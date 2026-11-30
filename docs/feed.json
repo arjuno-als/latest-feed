@@ -1,16 +1,16 @@
 {
-  "updated": "2026-11-29T20:36:08.717Z",
-  "count": 255,
+  "updated": "2026-11-30T02:44:18.575Z",
+  "count": 256,
   "sources": {
-    "bing": 10,
-    "google": 100,
+    "bing": 11,
+    "google": 52,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 27,
-    "google+Arjun Kanungo interview": 45,
+    "google+Arjun Kanungo song": 97,
+    "google+Arjun Kanungo concert": 12,
+    "google+Arjun Kanungo interview": 46,
     "google+Arjun Kanungo Island Vision": 5,
     "google+Arjun Kanungo new single": 48,
-    "google-hi": 23,
+    "google-hi": 22,
     "youtube": 15
   },
   "items": [
@@ -1519,6 +1519,19 @@
       "id": "2a8eceb1ecda",
       "story": "a9357d4a0885",
       "spread": 17
+    },
+    {
+      "type": "news",
+      "title": "अर्जुन कानूनगो और गर्लफ्रेंड कार्ला डेनिस की शादी के खूबसूरत फोटोज़",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbE1ZQTBUX1RlS3d0OEprOU5OZnV6N2poMkg0cW9sbGI4eHRPWHh6bFNuelNNUVVDM0JPbG15MDVGSC1vbVFKck0xZlU0YVkyOXgySHZUUTV2bVZGTk1kd3dwdV9xLTlMT3g3U0E0bnM1bmVITnRaR2ZnZ0pCcEh5SHFzZEI3REc4Y3k5X2Y2Q1l2RGRJdTRsQnBfbXg5RDNxdmR6V3QzUFUzUFMzMHg5N2F2NGlwOENMVFQ0V0JFMF9TSXQ5a3NBWEZES0NGVHBrVmFvZktlV0stQdIB2gFBVV95cUxNbE1ZQTBUX1RlS3d0OEprOU5OZnV6N2poMkg0cW9sbGI4eHRPWHh6bFNuelNNUVVDM0JPbG15MDVGSC1vbVFKck0xZlU0YVkyOXgySHZUUTV2bVZGTk1kd3dwdV9xLTlMT3g3U0E0bnM1bmVITnRaR2ZnZ0pCcEh5SHFzZEI3REc4Y3k5X2Y2Q1l2RGRJdTRsQnBfbXg5RDNxdmR6V3QzUFUzUFMzMHg5N2F2NGlwOENMVFQ0V0JFMF9TSXQ5a3NBWEZES0NGVHBrVmFvZktlV0stQQ?oc=5",
+      "source": "iDiva",
+      "date": "2022-08-11T12:51:43.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "idiva.com",
+      "id": "91003d80d35b",
+      "story": "91003d80d35b",
+      "spread": 1
     },
     {
       "type": "news",

@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01T04:44:49.677Z",
-  "count": 263,
+  "updated": "2026-12-01T23:56:59.106Z",
+  "count": 264,
   "sources": {
     "bing": 11,
-    "google": 100,
+    "google": 54,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 92,
-    "google+Arjun Kanungo concert": 48,
+    "google+Arjun Kanungo song": 52,
+    "google+Arjun Kanungo concert": 47,
     "google+Arjun Kanungo interview": 46,
     "google+Arjun Kanungo Island Vision": 5,
-    "google+Arjun Kanungo new single": 49,
+    "google+Arjun Kanungo new single": 47,
     "google-hi": 22,
     "youtube": 15
   },
@@ -1746,6 +1746,19 @@
       "id": "38fed130db30",
       "story": "a9357d4a0885",
       "spread": 17
+    },
+    {
+      "type": "news",
+      "title": "गर्लफ्रेंड कार्ला के साथ शादी के बंधन में बंधे अर्जुन कानूनगो, सब्यसाची के लाल",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWS1IcWxRYTh5Rm5vbVhaZXVpc2tfTmlyZ2JzaE4tenhEVGtjWm1WX0N1RXc5T2FlQVo5bjBwSE1rd1pONGhRT1h0Z0dNeTRQdXZ2a2FoWnBRUXZyMXJxQU44MWVZVW9RZ0pUSndTeTYzQndEWkwwU0pyWG9kQ2VLSkdZRTh0VXpIUzI4LUFKZElVdEhORC1aSlAzd25VRkNnclNVWVlhRzVwOTVtM3Z3QzF6dGQySXV0VUw5cE1YMlRfVi03bGFScTF0Q0nSAdIBQVVfeXFMTnNZTlJFaTdLaXVWcGlPd2ZVY2NjS0Y2QXhQaTJNWktlUlJpZUg2Y3g5Z280cnFBVWw1MmtWWTdLZDlyelZ2aWFvOWNLSFhBcDBwRWpNQ2tjdWVaNWJ5SEZQNzZEZWZSc1ZJZXI3ZXE3NzRjTm81UHIyY1l5QXFfdzVNWWhZQUkwMGdxaExMU0N1ejR0UWdjMzhYSlNUYWttd3dBY25FWm9KTTlBRmhNaDFNVTJFMVAxa3l0OHBKNG13Z3h1bzFXQktXVEhxN0ljaTFn?oc=5",
+      "source": "ABP News",
+      "date": "2022-08-11T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "abplive.com",
+      "id": "ea0ffae4f9d8",
+      "story": "ea0ffae4f9d8",
+      "spread": 1
     },
     {
       "type": "news",

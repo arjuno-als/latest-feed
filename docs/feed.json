@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30T13:47:16.192Z",
-  "count": 261,
+  "updated": "2026-12-01T04:44:49.677Z",
+  "count": 263,
   "sources": {
-    "bing": 10,
-    "google": 54,
+    "bing": 11,
+    "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 54,
-    "google+Arjun Kanungo concert": 39,
-    "google+Arjun Kanungo interview": 10,
+    "google+Arjun Kanungo song": 92,
+    "google+Arjun Kanungo concert": 48,
+    "google+Arjun Kanungo interview": 46,
     "google+Arjun Kanungo Island Vision": 5,
-    "google+Arjun Kanungo new single": 52,
+    "google+Arjun Kanungo new single": 49,
     "google-hi": 22,
     "youtube": 15
   },
@@ -2542,6 +2542,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo is SUPER excited as his debut film Radhe is releasing tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZGJyazdTMUlXVEtROHhYbThTQkdwZnRDNmlDMTdZV3BVLUJRc2EySV9PM0IwREZOVTNhNWc4eWxTdmZTQjQ1ekxTZ3RxZ3g2aWxXSlZJZlFEa2FFR0QzTFlVNG1HT28yam02YkQtMV9aM0E5UUxCMFY5ajZUdGs1RmVJelZvaVA1TFNFbDR3aXVpUUZOQ29STjhEeXljT2did3lDMzM2b0hCY1hYZFJZUw?oc=5",
+      "source": "Bollywood Bubble",
+      "date": "2021-05-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "bollywoodbubble.com",
+      "id": "2772a8b248fa",
+      "story": "2772a8b248fa",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo 'was nervous about' first scene in Radhe with Salman Khan",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTnFOaHZVM2VMYTlQQl9SRmxyc3dNZFF3NU9EUjNsMjZhLXdONmFCSFI2NmIwcjJ1cWpmU0N1NGtWazFjWlRrc3V2Y2pIMGxBeTBja3J3SmJjNmZfcmgwdHdUVUV1QWVhNWRvdVAza2FjZUxjVmVieGxyekxpZ3I4TDdUU0swbDVHVjJRRTU2M3R3bVJqUDJENVlPX2NkMXc5UkdCUWpYU0R5bmw0aGU5RnhsN0JfcWpsODBsOTBOTkhOM3FBbVROZU5Pem1vQlNVYVo3YVlNckplcFZqU3B2ZnliSzYwcHA0LURSUG5HX0VaS29uRFVVSdIB_gFBVV95cUxNd0l3emVJZy11bWJCbG9VSm5nMkRaeDhkX0FFWEFYU0Npbi05ODk5dnBjcm5QdVkycG9IVHh1cUtCV3lPQ3llTUJvMllTZ2ZoVThHUGo0OVpkaUZoQjBFYnRHcDFaMUZ4bHNhMXBGMjB6RHVlNy03ZlhKQUxmNm5CM2FTdFBXYVM4NHdiRlhMUUE1eXBBRVhaMmJzX2ZfOWtNWGNwV3lMZUQyQlplMmRnMlJRbDJZOE4xQ0kzdVEyVVhlUTljc0ZsZlpkX2pyZzM3SWhqQ29hTjNabnZzMUI0RkdVUWhOeW1uVEt3WkZUd1o3SHRRS2FpdS1mODVjQQ?oc=5",
       "source": "The Times of India",
@@ -3136,6 +3149,19 @@
       "domain": "mensxp.com",
       "id": "124064e8fc0a",
       "story": "124064e8fc0a",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Jonita Gandhi with Arjun Kanungo: TikTok haters are living in denial",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbHNiRndEUVBTbjdZZncxakx1dWc0eHpLbUtsUmdqWUQ5eXJ5RGYxRzMwY2t1NS1yRWN5U1RKY0NXN19GZWU1bWFmeWxpYXZNTGdqdzNmeUhNdzYzWHhhNWM1UWZybHZlZkhqN1o4c2FvczJxRFZndWxJYnBxcVBublpFSjZGY2IzNGwxcy05TUdTTmpKc2I4UVM2MmhTX3RqWVBIbTZYR2tsWE5rUkExOEpGYVJJYUZwNklLc3B4NG41ekdZWUpqc0c0ZmZhdVlGMEdJ?oc=5",
+      "source": "Mid-Day",
+      "date": "2019-10-28T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mid-day.com",
+      "id": "5d8acba8b000",
+      "story": "5d8acba8b000",
       "spread": 1
     },
     {

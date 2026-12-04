@@ -1,19 +1,44 @@
 {
-  "updated": "2026-12-04T11:04:35.030Z",
-  "count": 281,
+  "updated": "2026-12-04T19:43:57.536Z",
+  "count": 285,
   "sources": {
-    "bing": 11,
-    "google": 58,
+    "bing": 10,
+    "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 54,
+    "google+Arjun Kanungo song": 92,
     "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 50,
+    "google+Arjun Kanungo interview": 10,
     "google+Arjun Kanungo Island Vision": 6,
-    "google+Arjun Kanungo new single": 51,
+    "google+Arjun Kanungo new single": 53,
     "google-hi": 23,
     "youtube": 15
   },
   "items": [
+    {
+      "type": "video",
+      "title": "Trouble looks good on us 😈 with my one and only naughty gyal ♥️",
+      "url": "https://www.youtube.com/watch?v=2R9FN_qT5Gk",
+      "source": "YouTube · Arjun Kanungo",
+      "date": "2026-12-04T16:03:54.000Z",
+      "image": "https://i.ytimg.com/vi/2R9FN_qT5Gk/hqdefault.jpg",
+      "via": "youtube",
+      "own": true,
+      "domain": "youtube.com",
+      "id": "86f1650b0526"
+    },
+    {
+      "type": "news",
+      "title": "Arslan Nizami, Arjun Kanungo, Voxy Lady and All The Songs To Know This Week",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUFXZk51dHNmbjAwbDFEdnkwWUNteWtRWFNxN1pNdzVMdnRqcTZ0T1d3cUxlcF9DdWZ0RDN4TTk5VFFwTVBUcndDU3ZWYXgzM2RMMmZHa1hJNUx1X25tVTdOMXJWa2FVdUlJcTNCb19ldXFRTlZYNkMwMmt2RERZc0kycHhLc2fSAYcBQVVfeXFMT21BV2ZOdXRzZm4wMGwxRHZ5MFlDbXlrUVhTcTdaTXc1THZ0anE2dE9Xd3FMZXBfQ3VmdEQzeE05OVRRcE1QVHJ3Q1N2VmF4MzNkTDJmR2tYSTVMdV9ubVU3TjFyVmthVXVJSXEzQm9fZXVxUU5WWDZDMDJrdkREWXNJMnB4S3Nn?oc=5",
+      "source": "Rolling Stone India",
+      "date": "2026-12-04T14:46:50.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "rollingstoneindia.com",
+      "id": "9f2ce016fce9",
+      "story": "9f2ce016fce9",
+      "spread": 1
+    },
     {
       "type": "news",
       "title": "Mumbai This Weekend: The Lil Flea, Indian Racing Festival, Arjun Kanungo Live And Major Events To Attend",
@@ -2819,6 +2844,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo opens up on acting in Salman Khan's 'Radhe'",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMmZGbnJ0dVk3aHMyOThNeVlZLXY4X0lnemxjUnRIbEZiOFdBNnlnMHdZRm9BVmJ1dVZHQXRURFUwYzJ5Mk9yWUNTbnFmV19jcDFlUXh4U2JNUWZGOGVoYTdzU1pzRlN4MFNXalBWZWd6TVREZ01WZlBwLXI4X0pLd1UwR1hWQ3lrR3RvVDJYMHdENWVQUmg4MVV1SDNMQ0lhNGQ3cnJRUFZfc0J4R2R1Sg?oc=5",
+      "source": "Awaz The Voice",
+      "date": "2021-03-16T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "awazthevoice.in",
+      "id": "052480eb5653",
+      "story": "052480eb5653",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Check Out New Hindi Trending Song Music Video - 'Mere Dil Vich' Sung By Arjun Kanungo, Tanzeel Khan",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWWt3WUxKVVpkYjBFTHFYR1V3TThaS2VNM1VzcEpONE93R3J2UWVrLUgxMjRkN2FPRXlZbEZmV1VuOFVSb01RQjJINDBZY0hYWmNTdXpibHo1UVl0WG9HQVk2NEdJdURoTjE1WG1fcnNDZ09nVC14THRMQmN2VXFpYmlNY2dxbTVVMjRHOWQ1MFVLTjNMSkFaa1NndmZfTjlqOHY5emhZenozbkhhOWtTQ20zZkc3bDN2bnhRUzBFTzJYZWxBSmV1SGc4SWhpekZrTTd5NHpvenJ4Z09lWkNDUHBabW04eUJ5RTJpVkdpbWQ1RlByQjhBUVRreC1FOFlacE5VWVBoMDRFdHhIdkZmcDZoQ00?oc=5",
       "source": "The Times of India",
@@ -3673,6 +3711,19 @@
       "domain": "india.com",
       "id": "06353030ef91",
       "story": "06353030ef91",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Khoon Choos Le singer Arjun Kanungo releases his first original single",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3dYSEdPYjRmbjBLR3B3cU9scTVaNURWM2xOQjVHcHBDT3lqZ2VHd0x0TUNXcktyM0x3MTl0d25ubVlwbmh4dGVNWHBpQjJoS3QyOXlIVnphcU96T3Rmd2Noa3lLRWpYNUNBSFoyc2pqc1ItZ0RLaWVtSkxJeFVWMDZ6emJxLVZUdTdxUFdHTjI3eUdSNGVyN201MWk3Q2l3TG85eVF6UWZ2Y2NMbjF5NUV3TjVpcHJtcE5WdjdIam1fbEtiUktn?oc=5",
+      "source": "India Today",
+      "date": "2015-10-01T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiatoday.in",
+      "id": "9280f3e4195a",
+      "story": "9280f3e4195a",
       "spread": 1
     },
     {

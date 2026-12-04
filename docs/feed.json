@@ -1,19 +1,35 @@
 {
-  "updated": "2026-12-03T21:35:12.271Z",
-  "count": 280,
+  "updated": "2026-12-04T11:04:35.030Z",
+  "count": 281,
   "sources": {
     "bing": 11,
     "google": 58,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 57,
-    "google+Arjun Kanungo concert": 10,
-    "google+Arjun Kanungo interview": 10,
+    "google+Arjun Kanungo song": 54,
+    "google+Arjun Kanungo concert": 48,
+    "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 6,
-    "google+Arjun Kanungo new single": 52,
-    "google-hi": 22,
+    "google+Arjun Kanungo new single": 51,
+    "google-hi": 23,
     "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "Mumbai This Weekend: The Lil Flea, Indian Racing Festival, Arjun Kanungo Live And Major Events To Attend",
+      "url": "https://www.freepressjournal.in/lifestyle/mumbai-this-weekend-the-lil-flea-indian-racing-festival-arjun-kanungo-live-and-major-events-to-attend",
+      "source": "Free Press Journal",
+      "date": "2026-12-03T21:57:00.000Z",
+      "image": "http://www.bing.com/th?id=ONUT.3WvTw2iKVsvEIol5h0MHrA&pid=News&w=640&h=360&c=7",
+      "via": "bing",
+      "domain": "freepressjournal.in",
+      "id": "7b597d2d4e20",
+      "story": "7b597d2d4e20",
+      "spread": 1,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
+    },
     {
       "type": "news",
       "title": "Arjun Kanungo Returns With ‘Naughty Gyal’, Starring Dhanashree Verma, Announces ISLAND VISION India Tour",

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-04T19:43:57.536Z",
-  "count": 285,
+  "updated": "2026-12-05T02:28:29.235Z",
+  "count": 290,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 92,
-    "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 10,
+    "google+Arjun Kanungo concert": 46,
+    "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 6,
     "google+Arjun Kanungo new single": 53,
-    "google-hi": 23,
+    "google-hi": 24,
     "youtube": 15
   },
   "items": [
@@ -29,15 +29,18 @@
     {
       "type": "news",
       "title": "Arslan Nizami, Arjun Kanungo, Voxy Lady and All The Songs To Know This Week",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbUFXZk51dHNmbjAwbDFEdnkwWUNteWtRWFNxN1pNdzVMdnRqcTZ0T1d3cUxlcF9DdWZ0RDN4TTk5VFFwTVBUcndDU3ZWYXgzM2RMMmZHa1hJNUx1X25tVTdOMXJWa2FVdUlJcTNCb19ldXFRTlZYNkMwMmt2RERZc0kycHhLc2fSAYcBQVVfeXFMT21BV2ZOdXRzZm4wMGwxRHZ5MFlDbXlrUVhTcTdaTXc1THZ0anE2dE9Xd3FMZXBfQ3VmdEQzeE05OVRRcE1QVHJ3Q1N2VmF4MzNkTDJmR2tYSTVMdV9ubVU3TjFyVmthVXVJSXEzQm9fZXVxUU5WWDZDMDJrdkREWXNJMnB4S3Nn?oc=5",
+      "url": "https://rollingstoneindia.com/danish-sood-arjun-kanungo-arslan-nizami-new-songs",
       "source": "Rolling Stone India",
-      "date": "2026-12-04T14:46:50.000Z",
-      "image": "",
-      "via": "google",
+      "date": "2026-12-04T06:45:00.000Z",
+      "image": "https://rollingstoneindia.com/wp-content/uploads/2026/12/Arjun-Kanungo-Voxy-Lady-Danish-Sood-new-music.jpg",
+      "via": "bing",
       "domain": "rollingstoneindia.com",
-      "id": "9f2ce016fce9",
-      "story": "9f2ce016fce9",
-      "spread": 1
+      "id": "ea7bb2b8a26c",
+      "story": "ea7bb2b8a26c",
+      "spread": 1,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -1119,6 +1122,19 @@
     },
     {
       "type": "news",
+      "title": "Tera Tha Tera Hoon | Arjun Kanungo & Iulia Vantur | Kunaal Vermaa | Haider Khan | Lyrical",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTm9IajlDMi0xMmhselZIUGFSUUd3MXpwWnE2bEhqS0M1bXFuZ2hXN2VFNlJoT3prVFZhcDU1anRoblFEN1Y3V1cxOFV5eFY0dndYSzZsOXQxbmJGMHVHSFdSNnNBVkMwTEtuaHFvb1hhLXRxZTV0by1EcUJMc01vQXRkV0pkMGFuZElHLV9jYUtITVZEemU1ZllB?oc=5",
+      "source": "IBC24",
+      "date": "2024-06-29T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "ibc24.in",
+      "id": "b5ada0ccd660",
+      "story": "b5ada0ccd660",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Jubin Nautiyal, Arjun Kanungo, Palak Muchhal Are Under New Management",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2JOM1RGcG0yVlQwb3phdlVhbDBjdXV3UFpIcV9wWGstVndjc2dxb0hsaXJKNTlQa1hSZFdzR2djU1ZEX044SllXX2RQQy1mSnVtRVh1T0xRZnVDMzhiZ1hQSmdtRlc3blg3MnlJR2k4bkp0NzJEaTNCX2hlTGlmZ2Vad1J5TmRQRWlIa1duMjNKazg3aXRiUDNSOWowVGvSAaQBQVVfeXFMTi1YZmE0cDFBaUx1d1JrbG1MX0pWRmdVMURxSjhRenk3TjNBMTFkR1NzbnBwUkVNMzFZRndiWnE5TXNWY29fSmJuWDJSVkk5RmotTE92eWdKb0ZnazdMcXprS3pHUnA2WTVyOG16X0tmQlhTOHZFV3RRNHdEWlF1TFRlUzltUDZmTE5objk0OEVsUktYc1dUcFpDNlVqQXlocVVYUUI?oc=5",
       "source": "Rolling Stone India",
@@ -1641,7 +1657,7 @@
       "domain": "hindustantimes.com",
       "id": "40a4987268a7",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1654,7 +1670,7 @@
       "domain": "newindianexpress.com",
       "id": "6f3e0a9f7fbc",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1667,7 +1683,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "bbdbb50f6179",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1680,7 +1696,7 @@
       "domain": "ndtv.com",
       "id": "7f1440e46663",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1693,7 +1709,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "d4264366fff5",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1706,7 +1722,7 @@
       "domain": "indianexpress.com",
       "id": "27f89978e259",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1719,7 +1735,7 @@
       "domain": "ndtv.com",
       "id": "17c22ccbb252",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1732,7 +1748,7 @@
       "domain": "indiatoday.in",
       "id": "5560ee00c01e",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1745,7 +1761,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "9d6047702fa0",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1758,7 +1774,7 @@
       "domain": "abplive.com",
       "id": "32f55b9e60e7",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1771,7 +1787,7 @@
       "domain": "indiatoday.in",
       "id": "311dda8113e1",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1784,7 +1800,7 @@
       "domain": "hindustantimes.com",
       "id": "49324f104285",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1797,7 +1813,7 @@
       "domain": "hindustantimes.com",
       "id": "2a8eceb1ecda",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1810,7 +1826,7 @@
       "domain": "india.com",
       "id": "9768946b3bca",
       "story": "a9357d4a0885",
-      "spread": 18,
+      "spread": 19,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -1839,7 +1855,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "60ca8621a981",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1852,7 +1868,7 @@
       "domain": "indianexpress.com",
       "id": "33d624abe1ee",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1865,7 +1881,7 @@
       "domain": "theprint.in",
       "id": "6787e33a5eb5",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1878,7 +1894,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "4944fe6de8b4",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1891,7 +1907,7 @@
       "domain": "aninews.in",
       "id": "ed598cc26205",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1904,7 +1920,7 @@
       "domain": "indiatoday.in",
       "id": "1576e03164b9",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1917,7 +1933,7 @@
       "domain": "lifestyleasia.com",
       "id": "cbd58e7664f9",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1930,7 +1946,7 @@
       "domain": "navbharattimes.indiatimes.com",
       "id": "9c40dce16480",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1943,7 +1959,7 @@
       "domain": "bollywoodbubble.com",
       "id": "018efb2511aa",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1956,7 +1972,7 @@
       "domain": "ptcpunjabi.co.in",
       "id": "14cd9b707a2d",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1969,7 +1985,7 @@
       "domain": "hindustantimes.com",
       "id": "38fed130db30",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -1986,6 +2002,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo Shares a Passionate Kiss With Wife Carla Dennis; Check Their Wedding Pics Here",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMzNoODlXMW0yZnkxbURBVDRoa1hMVnZKenh3ODBYWVlHdjh3b29KWHUwcC1jQjNVbWdUTHZrWXpmSkVGdE41bTdoTm95OHpPUkF6Z1k4SUU3Mm84YnZuWWZ0Ym1INjN5M0YxQm9yalI0ZnJ1bkEyVUJId2VUSXNRLUVRN3lUUnFHX0FjVlhfVjJobnd4Z0cyandFNUF5dTBmcUwyNi1hckhicVB1RzRfYlI3MDRVaFdzUzRIT2ZGcWk4cnk4anFUVEVVRnVhT1hZWENnbEx30gHbAUFVX3lxTFBJQ014N0UyaHRaVE15MXNuYXpINjhEU3V2LWNJZEwyV3JUNnBoS2JDU0tQSTVZQ2lTWXNPSlVVdUx1WWF1X1NxU185OXBGTldhV1lHTHFVck9YVnliNTJySDVTbzhVRWx6eU9LSmhkOWlYRkxFVUMtTGgySUUwcktQaG9MYUJKTE04UnR3Qkk4Q19JZUZwTTdrX0d2RGJRN0xkdF9OZGc2NnVpWkZWbF9Jb0l1NWY2eEF0TXJ0emNXT1dXeEhlYlVhM1VYRkp2Q3k4aWF3UDNxazJtZw?oc=5",
+      "source": "News18",
+      "date": "2022-08-11T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "64135edde265",
+      "story": "a9357d4a0885",
+      "spread": 19
+    },
+    {
+      "type": "news",
       "title": "Viral Pics From Singer Arjun Kanungo And Carla Dennis' Mehendi",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjVlQ2FRdTJfclBnSWwycHl1bHFFanFPMzFtNm1CY0hFZ2RWMk5FdkFsaE5qUkF4d3NUT1dnb3pxS2hDTl9rQko2d05Dei1XTzN0LUpHV2JocjVwMFg3NUpLWmpZWU1oNnJLdUhkWTBOclpZdHdZZVp1eWI0SDNaWW1ZZE1md081dUZSTldLNHFuSXhYTHBoVXNBSjdSVGMzUC1TXzV3QQ?oc=5",
       "source": "NDTV",
@@ -1995,7 +2024,7 @@
       "domain": "ndtv.com",
       "id": "f9103430b9a7",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2008,7 +2037,7 @@
       "domain": "indianexpress.com",
       "id": "c8c0884ca257",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2021,7 +2050,7 @@
       "domain": "indianexpress.com",
       "id": "8315ea4f8f57",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2034,7 +2063,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "cd49fa1c17a8",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2047,7 +2076,7 @@
       "domain": "indiatoday.in",
       "id": "3747679c6a61",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2060,7 +2089,7 @@
       "domain": "indiatoday.in",
       "id": "22da72742f9c",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2073,7 +2102,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "6e70c045bb41",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2099,7 +2128,7 @@
       "domain": "wionews.com",
       "id": "74715395593f",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2112,7 +2141,7 @@
       "domain": "jagran.com",
       "id": "8803881e46d1",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2138,7 +2167,20 @@
       "domain": "hindustantimes.com",
       "id": "fa1eaeeefbd1",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
+    },
+    {
+      "type": "news",
+      "title": "Singer Arjun Kanungo, Carla Dennis Are Married: First Video From Intimate Ceremony Show Their Pheras",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzM4RzFSQ2IxQmo0V195LTltZ3U1REVtVXI0VzJ0bk4yUEVnWExYLTVHdTlWTUJlVkEwb1k1WkFkWkFRYVBYcnNDUEdxaGpoc0RrVG9ydjNUVmxMVmNqa0Z5dkt2elZGUFJXZktxWTJfa2RSeEU3MzIyTFhTUC1abWFlbUhITkVDcGVySmxrX2RJRE1ESlEyak5uRzJKTHZNZ2J2STRJOE91V3g3eVJoRlRCeXNKa3NTNlFRZ2hmMkg4dGE1eHRRM08teHBoc2RCakV6cHNmXzNzY3Y3QkxR0gHkAUFVX3lxTE83RGhrZFZ4UVluLUtXQlRSRERzeWFJQjhPTXBpTktEX0xMb3pCbUV3enBiU182el91X1FUSWJ2Wm95bVMwTks1STVORmFHakhBNUlsNkV5ZTVpUERPY1NfRENYVFFyZk5KbFNzblVjbWZjRm0wZW9VaVY2MFVjTDRzQmVnamQ5Tmc3dnVHeXpWamRrVFo0TEtNOXVFZWw0ZE9kNkY5M0JfVTI2NW1yT0JNaUdVMUFUcjlGZ2dtUkh3WTlPQjg2eEEzQnBiVlJIdW51VnhTN0pJVXBQNkNzT1Q2WDZVSA?oc=5",
+      "source": "News18",
+      "date": "2022-08-10T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "057c30b67caf",
+      "story": "a9357d4a0885",
+      "spread": 19
     },
     {
       "type": "news",
@@ -2151,7 +2193,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "35caefb75457",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2164,7 +2206,7 @@
       "domain": "urbanasian.com",
       "id": "47eb82a1bfca",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2177,7 +2219,7 @@
       "domain": "hindustantimes.com",
       "id": "916242fc25f7",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2190,7 +2232,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "a9357d4a0885",
       "story": "a9357d4a0885",
-      "spread": 18
+      "spread": 19
     },
     {
       "type": "news",
@@ -2324,6 +2366,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo ranks at 181 on leading music platform’s charts",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRDI0QWxiUTNHYlBvdkR4cFNHbHFSOXY5ci1RbmVpbExiTW1iSWNfVDRJb0NsNWZManVoOHdBbHlTR0hmSG1hRjdMc0prMGtaR1ZydG9PdW1ZMjZhOTFMTzU3R29YU0pnV1lJSVR0YzZYMGZwMGhFYTJyMzBmeFE5RE9SNGlQTVdUdXpiTTlrUTJsUXo30gGaAUFVX3lxTE1fWVYzWUlGVUNYZUlUSFFBVFNiVGFONjBrdmhMcTJLRTY2TzVHQUpuUkF6NjFwNnpHdW9ocmV0RjNjREtiOGNXM3doSjZ5akY1Z2tvUzBIbm1va01hempDdVpERjNtd3daSDZfclRfeUlYVGN4NWZxaVFzQ3p5SDdFNG1qdzRVSDdYMERSUVVZdG4teC16eVdYRVE?oc=5",
+      "source": "The Statesman",
+      "date": "2022-07-09T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "thestatesman.com",
+      "id": "f2583f9944c6",
+      "story": "f2583f9944c6",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "गायक अर्जुन कानूनगो बोले, हमारे पास धन्यवाद देने के लिए सोशल मीडिया है",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRTRuSmRBXzg0VUI2NE5XeWtoRVlMVHFCbG13bU1QMFMxWG8tMlIzdVB3cHVBV1BzbWd4enoyR0M3c0txUjduQUlZaFNWQkxoSWRDLXdxMEFPZzBURW1VWUpNaGRqTjNnYzROeGtRSWlmYVlsNnJMYlFXZnMtMXdqdlRkNEljVWdwMWIyNk1VclJRNWRUeGdHNmtYUFRwSktRaC1rbTdBOWg?oc=5",
       "source": "bhaskarhindi.com",
@@ -2437,7 +2492,7 @@
       "domain": "musiculture.in",
       "id": "170623823892",
       "story": "170623823892",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",
@@ -2450,7 +2505,7 @@
       "domain": "thestatesman.com",
       "id": "6a66ebad8889",
       "story": "170623823892",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",
@@ -2463,7 +2518,20 @@
       "domain": "urbanasian.com",
       "id": "7379a58a5421",
       "story": "170623823892",
-      "spread": 3
+      "spread": 4
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo puts himself on the global map with the Indian rendition of Everything Sucks",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWmVuVkV4QXpoeldvS1M0T1FUSzlUWjdCRFh3NlItZDhRcFRNMHVnT3kwRjJaeXBmZnRsZnpTdzRuU1FBZEp5dHVUTUptbFpRTGkwQXFzRmNtVHRpNHBrWUlRdFhXeGtvLXh1ejJfRjc4cE1zbndHa2lTVU01ZjZJOVF3LVRkY0FsUnVmUzhmWWo2U3ZHLUJzYkFiaEE0NnBPR3hhdzh1ejdQby0tZHBENkhrSXhRa2ZWLThKSzRyRHN3UGg4VzQtM1BIdlA3c2tUNTlfSk5qajl4MnFt?oc=5",
+      "source": "Firstpost",
+      "date": "2022-06-14T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "firstpost.com",
+      "id": "a1d6d5f4744e",
+      "story": "170623823892",
+      "spread": 4
     },
     {
       "type": "news",

@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-05T12:02:25.112Z",
+  "updated": "2026-12-05T20:34:07.156Z",
   "count": 290,
   "sources": {
-    "bing": 10,
+    "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 93,
-    "google+Arjun Kanungo concert": 49,
+    "google+Arjun Kanungo concert": 48,
     "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 6,
-    "google+Arjun Kanungo new single": 53,
+    "google+Arjun Kanungo new single": 55,
     "google-hi": 24,
     "youtube": 15
   },
@@ -73,6 +73,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo rediscovered his intent of making music during recovery from injury",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeDBKQW90V3JWMkdvX1UxQ2c5NWhXVm5uOUgzLTRfaEUxeW9Sd25FQ2ZyYTgzSVNZb3Z4d0xWV3FUckdlRjZPbUR3VV9tTzd1bDZiN2hGbUxaM29vOGdZWEhIMndRS3cxQWpvREVib3dlcjY5VnZvN2ZUUXUzVTQxc09qcGkxRDhOVWxST1hvSlRnMV8yTXRKVWc3YzQzRW1QVjVDaGM1U05UNVNHenFPd1VWZURvSUViZUpGZtIBvAFBVV95cUxOeDBKQW90V3JWMkdvX1UxQ2c5NWhXVm5uOUgzLTRfaEUxeW9Sd25FQ2ZyYTgzSVNZb3Z4d0xWV3FUckdlRjZPbUR3VV9tTzd1bDZiN2hGbUxaM29vOGdZWEhIMndRS3cxQWpvREVib3dlcjY5VnZvN2ZUUXUzVTQxc09qcGkxRDhOVWxST1hvSlRnMV8yTXRKVWc3YzQzRW1QVjVDaGM1U05UNVNHenFPd1VWZURvSUViZUpGZg?oc=5",
+      "source": "Social News XYZ",
+      "date": "2026-12-03T00:34:55.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "socialnews.xyz",
+      "id": "446cd161e1d2",
+      "story": "5c47294e616e",
+      "spread": 4
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo returns with another hit: Releases his new song featuring Dhanashree Verma",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeWtPYUVQMWxMZjRUckRYMTh0RDFHZG4wNGotcXZPNUlNenpEWkdWQ0l6OGNKcFFLQ1NPdEtESGNJOTJLMlhfZVBRRmhaNlFzdGJlaE41Nms5NTBWUE45U2RQaTdnbVlPRF9tMjJpRDlmTVljemI4MFBWRTdhSDFqOGFSVXpUYzNOM0dnRldjcUtSVWlaSlBMakFqa0VlNXY0Z0plVHFlaWNkM0RndW9xMmtHZGN4MFB0Z1pxOFZSVGJCWUltdDdTQVdkVWw3T3UxMTZ5NW53RmwyMk1fS3VMMFFqUWLSAfIBQVVfeXFMTjFMSy04RDVkRG9LdWpQOURtQmFOWUhRMVZGaEVfRFJYT3h6YUZDMEh2UDk1SGNGR0VWU0NVOWZsRUdJV2l4eHBhNGtnTHFuam82eTlwREZIV3VCTlRySlM5UmJmRnJQRTZmUVVYZWlzQWJNOEpVUXE0dTBSUUFLWUxNX0M2Vm9nZjNOWV94TW53dnltUU5Da0JXeDFiQjJQRE9oVmNNNHBYVy1Ua0xZbl85SXI5NUJORlZsQ2JWMGt0SVo1QmpXQVpnNl9mS0ZpX0QyTF94ZzF3d0hKTWdDMUtxWkJRT2NHUGxvRDFoWEtXd2c?oc=5",
       "source": "IndulgExpress",
@@ -120,19 +133,6 @@
       "via": "google",
       "domain": "ianslive.in",
       "id": "0fa51a22631b",
-      "story": "5c47294e616e",
-      "spread": 4
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo rediscovered his intent of making music during recovery from injury",
-      "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNZC01ZHRWVE1YT05mZzhGMGJBYnRFMkVzcnozdHk0TmZ6TXpKcGo5RTAwamZKR0lCQ05QS3dTVFUzcWlQTEx3Z1hTVmtuTTBsODRFS1hvTFJ1WG1aTFNOMjIwUTdGdXE4NVVBYl9QMzBSZnItQU1ydy1CZlZxVzJWUzRuWmd4ZXBXOUx3OWJWZXZuQnlieXZ6aS05bW5Ud3FqUjlmZXdITmxLYjhvbWJFWFE0SVg3YUlCSURuRGNnZU0tTkNGbGR0dmY5WEcxLVVndkNPUUI4a3lSSlNHdGJBV2pQN0cyb3pJb3c0ZVkyci15SXdQejdtS0xSTHBSMVRTMXlXTnU1SWVGcDB5d2JBZWVJUXFROWZEaWVNT1ZiNW1Sb2pxYnR6S0F1T2VQbWluaEJydExtdmdsbXF4VmxiXzBuWGZaM25IOXlka0hwZ2lNblZHeTRlaUR5QVlfdzhITng00gHjAkFVX3lxTE1kLTVkdFZUTVhPTmZnOEYwYkFidEUyRXNyejN0eTROZnpNekpwajlFMDBqZkpHSUJDTlBLd1NUVTNxaVBMTHdnWFNWa25NMGw4NEVLWG9MUnVYbVpMU04yMjBRN0Z1cTg1VUFiX1AzMFJmci1BTXJ3LUJmVnFXMlZTNG5aZ3hlcFc5THc5YlZldm5CeWJ5dnppLTltblR3cWpSOWZld0hObEtiOG9tYkVYUTRJWDdhSUJJRG5EY2dlTS1OQ0ZsZHR2ZjlYRzEtVWd2Q09RQjhreVJKU0d0YkFXalA3RzJveklvdzRlWTJyLXlJd1B6N21LTFJMcFIxVFMxeVdOdTVJZUZwMHl3YkFlZUlRcVE5ZkRpZU1PVmI1bVJvanFidHpLQXVPZVBtaW5oQnJ0TG12Z2xtcXhWbGJfMG5YZlozbkg5eWRrSHBnaU1uVkd5NGVpRHlBWV93OEhOeDQ?oc=5",
-      "source": "Social News XYZ",
-      "date": "2026-12-02T12:33:55.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "socialnews.xyz",
-      "id": "db31493a8e49",
       "story": "5c47294e616e",
       "spread": 4
     },

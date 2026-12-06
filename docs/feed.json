@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-06T11:59:39.672Z",
-  "count": 291,
+  "updated": "2026-12-06T20:35:37.305Z",
+  "count": 293,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 98,
-    "google+Arjun Kanungo concert": 47,
+    "google+Arjun Kanungo song": 100,
+    "google+Arjun Kanungo concert": 44,
     "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 7,
     "google+Arjun Kanungo new single": 55,
-    "google-hi": 24,
+    "google-hi": 23,
     "youtube": 15
   },
   "items": [
@@ -1213,6 +1213,19 @@
     },
     {
       "type": "news",
+      "title": "Katrina Kaif loves to dance Juhi Bhatt in a new music video, Destiny, with singer Arjun Kanungo",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVFVWTzg3dUl6aTM2R0ZpYXN6bndGYjktRnhqWWlpYnpJMHFOLTNDdXRVLTlIcFRFYnh2TVJibkN4RXJYQVUyQVlMVVNMNWtDQ0psdmNXYjFxeURVdUd4M05hVGVaT3hCMTRRc2hoYnhta3JzQzFRVmRTVlJfdWx0bmE0d2VvUTItT3hRdlhGYkRIeWdockpobHpVZ2Jha1I1YWg0MkRNVFdmQTkzcW94R2tBaWlxZmNCR2NGVkczZVplS0FkRjI0U1ZVNUZwQlZUT0Vwd1ZyYU1heml0czhNOGttMNIB5wFBVV95cUxQdDVnMjhXMndyT0sxZ0ZjeXNCanpkU1pkMFNodHhhejVDb1BodTFaa2kwOFhUc3ZaX0tXcDNFQWdTSjVJVFNMSUdJTnV5dE5Jd3lQOHNudEVuaEVQZy1GU29jSGlvNWRWUU1KV1BUaDFpaUdHLTlNYjNERmluV29kQUtpNXdVRXo3RmprVnlHcWdzd0o0RWFKeWMwMWU2b2VBUnlodW1UN0JVc0QyRGVKQkF4MUszQTF1elF1TmYzUDY5S25uNWlsNHJrNjJPdkh6OTdPcjUyN1ZiaEg1NVJTbFFodGNuR00?oc=5",
+      "source": "The Tribune",
+      "date": "2023-10-27T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "tribuneindia.com",
+      "id": "91d46b911d8f",
+      "story": "91d46b911d8f",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Happy Birthday Arjun Kanungo: 6 Soul-Enriching Songs to Honor Arjun Kanungo",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRzBSbXB4cktiNFhpNDNLQnRzRHRFZy11anBReVNSTXpVNG13eDloV2dacmdLYkxtdXFWUVotR1BwT3NiQlJQa2RJWkhuZlZkdzRBQ1I3NGlsTXJDSnBNSEc1d2pOZXVGbHBXQlFPc0trRXFQY3J5TEozd3hENVdFcThoZTVNbHhodUFpX0hWamhqWkhVb0EyNXZtdW5OTWJtN0FORi1YSFJpa21yRUt1Y1VZWXBPcnhEeEl5eGZaLVFvczh4?oc=5",
       "source": "Filmibeat",
@@ -2376,6 +2389,19 @@
       "id": "2b66999d14c9",
       "story": "ffaf9d13448e",
       "spread": 5
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo's latest track 'Rangrez' is about boundless passion of unconditional love",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTXpKU1lmMUJuMUtzbEluN0JGN1VmQU1kOU00RzdSS29mSG50c3BQTVdXYVNlQXNneXByeHE2V1k3U3pPX0dBMXhLUGk1elY1LVJwZjlMUTRpaU52dzR3bTFLdWNGZVNBYmhmN3I0UzNuQ0xJLTZFcnBoUDRYRWRxSHRsOXpFLXQwUHkzVm9GVWV4QXpIWmM0bnJqazhfUmVIRndOaV9ISWViY29mcWdEMFdQN2NVNWtIdXVwTWNSV3l0d3hBYkVIclE4UlByWnlmQ1FyT2V6cnNmcVdiQW9VMjBjX0t3N1HSAfQBQVVfeXFMUGRhOUx5UkdGY2ladXpoRzM0TVVmZUpOWDJJd2Z5TGpLYV95eHB5d0xqS280WHFudW5LWjR3cWQ0RmluX0tWSGV4Tm1BSERRX3ZITUU1Rk5USHQtdGx6ejRlYVdIRkY4RmNUMEsyak1Qdk13Y2hlREV0cEF5cE85NWRjdVBEY2FILVR2RlcxcnZlYW12NUhuQUVFemVJRkR0dWgwOUNRRzMxa0gxWHdfcmlrbmgzSUxpOEdJTmlrV0lCOEF5aWNfdGpFNFAxVUY5VmVNMGpyUGlRSVdhWHEydHRIM0FlMW1YbVJwWE03MnZZVkpJWg?oc=5",
+      "source": "IndulgExpress",
+      "date": "2022-07-27T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indulgexpress.com",
+      "id": "92648e194f40",
+      "story": "92648e194f40",
+      "spread": 1
     },
     {
       "type": "news",

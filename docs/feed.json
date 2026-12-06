@@ -1,19 +1,32 @@
 {
-  "updated": "2026-12-05T20:34:07.156Z",
-  "count": 290,
+  "updated": "2026-12-06T02:22:43.841Z",
+  "count": 291,
   "sources": {
-    "bing": 11,
+    "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 93,
-    "google+Arjun Kanungo concert": 48,
+    "google+Arjun Kanungo song": 96,
+    "google+Arjun Kanungo concert": 45,
     "google+Arjun Kanungo interview": 50,
-    "google+Arjun Kanungo Island Vision": 6,
-    "google+Arjun Kanungo new single": 55,
-    "google-hi": 24,
+    "google+Arjun Kanungo Island Vision": 7,
+    "google+Arjun Kanungo new single": 54,
+    "google-hi": 23,
     "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Drops ‘Naughty Gyal’ Ahead of India Tour",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNckozeF9sX2Y2ZFNCOW9aYkpjNUF6czI0TnNyVDBNT1gzTFFYTFJ1SnA1Y1ZOMGIwU1EzQXFZRlp2UXN6Z1ZKMlFVaVNBanFBVlJOalFNZHl0bmpoOHBOS2VhdEU1ZjA3aXg2UHY1V1JaQnRxeGdwbTRrdi14NkxUeVN1eTVFdC1pNGpPcEN0Qm5wQjBpWjg0LQ?oc=5",
+      "source": "Urban Asian",
+      "date": "2026-12-05T20:42:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "urbanasian.com",
+      "id": "e426c73a20e1",
+      "story": "625daf058f4c",
+      "spread": 2
+    },
     {
       "type": "video",
       "title": "Trouble looks good on us 😈 with my one and only naughty gyal ♥️",
@@ -69,7 +82,7 @@
       "domain": "musiculture.in",
       "id": "625daf058f4c",
       "story": "625daf058f4c",
-      "spread": 1
+      "spread": 2
     },
     {
       "type": "news",

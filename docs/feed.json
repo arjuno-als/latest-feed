@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-07T02:35:43.247Z",
-  "count": 293,
+  "updated": "2026-12-07T13:35:16.652Z",
+  "count": 294,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
     "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 50,
+    "google+Arjun Kanungo interview": 51,
     "google+Arjun Kanungo Island Vision": 7,
-    "google+Arjun Kanungo new single": 56,
-    "google-hi": 23,
+    "google+Arjun Kanungo new single": 57,
+    "google-hi": 22,
     "youtube": 15
   },
   "items": [
@@ -1838,6 +1838,19 @@
       "via": "google",
       "domain": "hindustantimes.com",
       "id": "2a8eceb1ecda",
+      "story": "a9357d4a0885",
+      "spread": 19
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo and Carla Dennis Slayed the Looks as They Host Wedding Reception",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSjlMUS1QWDk0a3dLUWEtOTloczlGMDdXZTBqcVVGcVRpOTJPUzBleDdNRC0zMldBTkZ0SC16eXNsRlQzakpXVUJNdW52LUVoel9qUnJ5UzBUdjRwMi1INlY2aGpWMFhydkhQejVNM3FUUUhYTVFhaGdHM0Z1ZG9UZTFIaXRFTDY0UVBxSGVoR2ZRV2MxSVE0ejJ2WDZMZTVIZGs0YlNYUkZYcEFXZmlheFp1anRMYzB1Y0NHQXhmV2VxRFl0VmF5bdIBzgFBVV95cUxQcHF4Rk5xNXprODBvRWxLZ2lseEM3NGpDVHRGeE5TMXBvMnJUMWhVdGxjczVwN3BwR0F0SFB6LUM0R2s3Z05BMzIxUlRCbVA3N0pIWTZGdUJhUGF2U3ZYSlhpdldoR2dKNHowMkFXQUVMd0t5bVNfUUdOUGVvX0NzZklHYUF2c002YXdxN2ltQVhTbHRYQlJ1cmRITmNWYU5MSzB0aHNaZ19uRjJkRGhHRGdjQjBPTnlYdWtiZGFyeWtJNkdENWFxdnZkQjZNZw?oc=5",
+      "source": "News18",
+      "date": "2022-08-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "7abf0e06c00c",
       "story": "a9357d4a0885",
       "spread": 19
     },

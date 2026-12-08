@@ -1,19 +1,35 @@
 {
-  "updated": "2026-12-08T03:33:44.088Z",
-  "count": 294,
+  "updated": "2026-12-08T15:33:32.568Z",
+  "count": 295,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 51,
+    "google+Arjun Kanungo concert": 47,
+    "google+Arjun Kanungo interview": 53,
     "google+Arjun Kanungo Island Vision": 7,
-    "google+Arjun Kanungo new single": 56,
+    "google+Arjun Kanungo new single": 58,
     "google-hi": 22,
     "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "EXCLUSIVE: Elnaaz Norouzi on her first live performance in Mumbai with Arjun Kanungo, “I’ve lived in Mumbai for so long that it’s funny to think I’d never sung live here”",
+      "url": "https://www.bollywoodhungama.com/news/features/exclusive-elnaaz-norouzi-on-her-first-live-performance-in-mumbai-with-arjun-kanungo-ive-lived-in-mumbai-for-so-long-that-its-funny-to-think-id-never-sung-live-here",
+      "source": "Bollywood Hungama",
+      "date": "2026-12-07T20:41:00.000Z",
+      "image": "http://www.bing.com/th?id=ONUT.-1-Y0s6gV5SPf8DHSyLOYw&pid=News&w=640&h=360&c=7",
+      "via": "bing",
+      "domain": "bollywoodhungama.com",
+      "id": "d48401983cd5",
+      "story": "d48401983cd5",
+      "spread": 1,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
+    },
     {
       "type": "news",
       "title": "Arjun Kanungo Drops ‘Naughty Gyal’ Ahead of India Tour",

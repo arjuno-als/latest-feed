@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-09T14:56:37.508Z",
-  "count": 295,
+  "updated": "2026-12-10T05:45:15.899Z",
+  "count": 296,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 93,
-    "google+Arjun Kanungo concert": 50,
-    "google+Arjun Kanungo interview": 52,
+    "google+Arjun Kanungo song": 90,
+    "google+Arjun Kanungo concert": 48,
+    "google+Arjun Kanungo interview": 51,
     "google+Arjun Kanungo Island Vision": 7,
     "google+Arjun Kanungo new single": 53,
     "google-hi": 23,
@@ -3626,6 +3626,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "ef31b786c3b8",
       "story": "ef31b786c3b8",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "'It has taken me years to accept that I'm successful': Arjun Kanungo",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONUpQZ0RxbDJXU3gxVDIwX2hhUW05RWlBbkxGT3cyb3pUcmNyblBGczdlenZJMkx3bnQwaTJEWUhXMTdSeVBWMjA3Vk5GTHBZZVpRY1l4UnNTd3NZWGhkaFl1UmRKM2ZtaUlnWlhDbU4xVVowWGJaRU5pY2FXa3NoWVJhRFU4cHdtUW1hS09nVllfcEFkSkZQaWoweGN6VFo2N1ZsVXVGTDY4WUlHTTRITHR6WlNqd9IBuwFBVV95cUxORm5SdWJDSkhrS3RlTVlBUjl3eUFTRWhYbVltWnFJSnBobGtaUWpkbGlKelBCd3YyQlIxMDM5MmxhQWhlYUlaQ0h0QTNaODNndU4tVGFrVmhsQWhHdGhoeFUxUlpWUWtFT2tvdU9UU0VrWklFbTVzM2ZGOEtFZ2FDUHY1eU9oY1p3eWczQUpBeE44MGlCZkR3Mjh1SndaZDVEaFQxQXYtU0dkN256ZHJHR1NpZ21oLUJtd1pz?oc=5",
+      "source": "DNA India",
+      "date": "2019-06-22T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "dnaindia.com",
+      "id": "da290e507d31",
+      "story": "da290e507d31",
       "spread": 1
     },
     {

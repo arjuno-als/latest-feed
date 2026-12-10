@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T05:45:15.899Z",
-  "count": 296,
+  "updated": "2026-12-10T22:52:50.818Z",
+  "count": 299,
   "sources": {
     "bing": 10,
     "google": 100,
@@ -9,7 +9,7 @@
     "google+Arjun Kanungo concert": 48,
     "google+Arjun Kanungo interview": 51,
     "google+Arjun Kanungo Island Vision": 7,
-    "google+Arjun Kanungo new single": 53,
+    "google+Arjun Kanungo new single": 52,
     "google-hi": 23,
     "youtube": 15
   },
@@ -1323,6 +1323,19 @@
     },
     {
       "type": "news",
+      "title": "Salim Merchant Sonu Nigam Arjun Kanungo Friendship Day Special: 2 AM friend!",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa1d0NkxWUzFEdXRpM3p1Rm9fZWd6VkRhZW5vem5xY3A4LXJ1NldUcnBsa2NKanNNaURPd2oyMEduRGdISUhhOGR4RG1IQmFRUGFFNjgxeVJ5LTlEVDhldEtSbERSY21CNFFSanpNNC1GMlBXaHA1NzdiQ2VqRHBHTlk0eVlmNXA2TkNfeEt2ZEFmNEdheFJIeFhwMDd3cFJjQnVSMFgzRmMxTlVzSWNoOWdQWDhIM0FtYWFTWmY2ekgzWURQQXo5V1F6S216ZVlrdzMtSDYwc3Q1VGt3?oc=5",
+      "source": "Mid-Day",
+      "date": "2023-07-31T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mid-day.com",
+      "id": "b710efbbcb0d",
+      "story": "b710efbbcb0d",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Watch The Popular Hindi Video Song Sach Bata Mujhe Sung By Arjun Kanungo And Shirley Setia",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWU12QnN5amdRZldNSUNqVVE2c09DcVpENF9fMjNjT3RJNGo0bWNySjlFWDZtVGthZVpseXJKb1FwMjBPTDM2cWVUcGFHcjVHVHg4V3JRUnJrRnBqTnk4Zmh0Q21PRjlHUDM4U2hnVERmM3U5MVpGWkxxd2NHZHFZdzJpeFRva3N6ZkJaQnVkQ0FLTGpPTmtxOHk4ZThNOHRkenJwM2w5d0RRU2tJcGFpM2I1NjB6UEZBM2h1aUVBZDEzRm5udGxTUENDQnFhTG11Z25CS2hLX3dIUlBHcFlMa1JXQk5DUnJLbEM2Tjl1NklpRXZVWjgwZFZXLXl4Y2xEX3hhMWNaQTZmeFNUVlhYTw?oc=5",
       "source": "The Times of India",
@@ -2299,8 +2312,8 @@
       "via": "google",
       "domain": "mid-day.com",
       "id": "065d9c1a841b",
-      "story": "b0a909088fd6",
-      "spread": 2
+      "story": "ffaf9d13448e",
+      "spread": 8
     },
     {
       "type": "news",
@@ -2313,7 +2326,7 @@
       "domain": "indianexpress.com",
       "id": "70f302e93ba2",
       "story": "ffaf9d13448e",
-      "spread": 5
+      "spread": 8
     },
     {
       "type": "news",
@@ -2352,7 +2365,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "ffaf9d13448e",
       "story": "ffaf9d13448e",
-      "spread": 5
+      "spread": 8
     },
     {
       "type": "news",
@@ -2378,7 +2391,7 @@
       "domain": "jagran.com",
       "id": "69dcd1bd29b3",
       "story": "ffaf9d13448e",
-      "spread": 5
+      "spread": 8
     },
     {
       "type": "news",
@@ -2390,8 +2403,8 @@
       "via": "google",
       "domain": "thestatesman.com",
       "id": "b0a909088fd6",
-      "story": "b0a909088fd6",
-      "spread": 2
+      "story": "ffaf9d13448e",
+      "spread": 8
     },
     {
       "type": "news",
@@ -2404,7 +2417,7 @@
       "domain": "ptcpunjabi.co.in",
       "id": "54f19b1d1cb8",
       "story": "ffaf9d13448e",
-      "spread": 5
+      "spread": 8
     },
     {
       "type": "news",
@@ -2417,7 +2430,20 @@
       "domain": "desiblitz.com",
       "id": "2b66999d14c9",
       "story": "ffaf9d13448e",
-      "spread": 5
+      "spread": 8
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Wedding: हिंदू रीति रिवाज से होगी अर्जुन कानूनगो-कार्ला डेनिस की शादी, इस दिन सात फेरे लेगा कपल",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0VXU1hfY3JmRGN0ZllMM25MQ0JFSVVHRFpLNjhnZW81OUV0NUdqbnQ2TG9VTHNLaDFaMUJXTWpIeW9xTmVRQzZwUDAzZkxIM0dfZ1ZrM0dYXzM3RG1OTXprTDdjVlJqdnBKckg0VGd1d1ZjQ19hMVVXVXpxS3JyNGo4RUZPYVlpNVRHckx3cjlHTy11YVRadG8tM0tQUG1JN2lIUnFrQ3o2RTdENFZ1NU03UWcyTmRIdWdJM0tDbWowQ2I5SXo1aWpHNU5BbnotTkI5akxGRENxd9IB3wFBVV95cUxOZWgtcjN3Vkp4cC1WdXlnZi1jM2MxemN5OU82NVRQdWUtTXJPVldQS29faTJPRTBUZ1NDcllwTWlHZlFQeW00bW1RR2hfRXZJOUFXdVNqVDN6X080MXBDeEJZazVDY1AzUUNJeXJidU9BNWcySDZvSnpkSlgzU2lRTkFmVGJJU0I0cDVBUldYQkMyRm1reGczaHhMLTVBb3FtRWtneUg0RnJNakFuVzZxaGExS2w3LWNrZThtTWpqeTEtMTctQ0FIZ2ZsLU5GRW5aeGhqV2xTNF92QTRaTmc4?oc=5",
+      "source": "Amar Ujala",
+      "date": "2022-07-30T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "amarujala.com",
+      "id": "468e849fdc27",
+      "story": "ffaf9d13448e",
+      "spread": 8
     },
     {
       "type": "news",
@@ -2924,6 +2950,19 @@
       "domain": "bollywoodbubble.com",
       "id": "2772a8b248fa",
       "story": "2772a8b248fa",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Exclusive! Arjun Kanungo On Reuniting With Shehnaaz Gill After Waada Hai: \"Maybe In The Future, Who Knows\"",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUTljVnlpd0pwd01aV3NnbXlMNlV5Q2NCTFREeFg1bHJUSi1uaGNKWmRyWWNYVFFMNC1GRTNWT0pBelBKeWxWVENJTnNxYmJ2MmFzU3Z1M0JncEhMd0sxcHMyS1VMTkhJOExLZU8xTjhTVHhQUHdIY1pXdTRfTTJHZlVFdk9ZM2FqUlBOdHk3Y0UwNDN6VFUtVTJNempLUVZJZ2huY1luQVc1YzVmUHYydnRvRjNzSk4zc3A3MFdtWkxCV1hjTWprQ3ktdFd6T055LVE?oc=5",
+      "source": "Koimoi",
+      "date": "2021-05-07T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "koimoi.com",
+      "id": "c48336e5a7a1",
+      "story": "c48336e5a7a1",
       "spread": 1
     },
     {

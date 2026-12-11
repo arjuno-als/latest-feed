@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10T22:52:50.818Z",
-  "count": 299,
+  "updated": "2026-12-11T12:04:14.514Z",
+  "count": 304,
   "sources": {
-    "bing": 10,
+    "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 90,
+    "google+Arjun Kanungo song": 88,
     "google+Arjun Kanungo concert": 48,
     "google+Arjun Kanungo interview": 51,
-    "google+Arjun Kanungo Island Vision": 7,
-    "google+Arjun Kanungo new single": 52,
+    "google+Arjun Kanungo Island Vision": 8,
+    "google+Arjun Kanungo new single": 50,
     "google-hi": 23,
     "youtube": 15
   },
@@ -335,8 +335,8 @@
       "via": "bing",
       "domain": "deccanherald.com",
       "id": "1282ed28b36f",
-      "story": "4d79ba02fd4f",
-      "spread": 11,
+      "story": "c8d5878cfc71",
+      "spread": 12,
       "imageTried": true,
       "inspected": true,
       "ageMention": false
@@ -351,8 +351,8 @@
       "via": "google",
       "domain": "hindustantimes.com",
       "id": "cf16a9a34213",
-      "story": "4d79ba02fd4f",
-      "spread": 11
+      "story": "c8d5878cfc71",
+      "spread": 12
     },
     {
       "type": "news",
@@ -364,8 +364,8 @@
       "via": "bing",
       "domain": "musiculture.in",
       "id": "c22160935f77",
-      "story": "4d79ba02fd4f",
-      "spread": 11,
+      "story": "c8d5878cfc71",
+      "spread": 12,
       "imageTried": true,
       "inspected": true,
       "ageMention": false
@@ -380,8 +380,8 @@
       "via": "google",
       "domain": "mirchi.in",
       "id": "285ddbcdf1d6",
-      "story": "4d79ba02fd4f",
-      "spread": 11
+      "story": "c8d5878cfc71",
+      "spread": 12
     },
     {
       "type": "news",
@@ -393,8 +393,8 @@
       "via": "bing",
       "domain": "radioandmusic.com",
       "id": "663134f85d25",
-      "story": "4d79ba02fd4f",
-      "spread": 11,
+      "story": "c8d5878cfc71",
+      "spread": 12,
       "imageTried": true,
       "inspected": true,
       "ageMention": false
@@ -409,8 +409,8 @@
       "via": "google",
       "domain": "bignewsnetwork.com",
       "id": "9480a4f3e9c7",
-      "story": "4d79ba02fd4f",
-      "spread": 11
+      "story": "c8d5878cfc71",
+      "spread": 12
     },
     {
       "type": "news",
@@ -422,8 +422,8 @@
       "via": "bing",
       "domain": "dailyprabhat.com",
       "id": "1db7c8d6b2f3",
-      "story": "4d79ba02fd4f",
-      "spread": 11,
+      "story": "c8d5878cfc71",
+      "spread": 12,
       "imageTried": true,
       "inspected": true,
       "ageMention": false
@@ -438,8 +438,8 @@
       "via": "bing",
       "domain": "news.webindia123.com",
       "id": "a2884aad0509",
-      "story": "4d79ba02fd4f",
-      "spread": 11,
+      "story": "c8d5878cfc71",
+      "spread": 12,
       "imageTried": true,
       "inspected": true,
       "ageMention": false
@@ -454,8 +454,8 @@
       "via": "google",
       "domain": "lokmattimes.com",
       "id": "661d54694ad1",
-      "story": "4d79ba02fd4f",
-      "spread": 11
+      "story": "c8d5878cfc71",
+      "spread": 12
     },
     {
       "type": "news",
@@ -467,8 +467,8 @@
       "via": "bing",
       "domain": "aninews.in",
       "id": "292854d1048f",
-      "story": "4d79ba02fd4f",
-      "spread": 11,
+      "story": "c8d5878cfc71",
+      "spread": 12,
       "imageTried": true,
       "inspected": true,
       "ageMention": false
@@ -496,11 +496,24 @@
       "via": "bing",
       "domain": "msn.com",
       "id": "4d79ba02fd4f",
-      "story": "4d79ba02fd4f",
-      "spread": 11,
+      "story": "c8d5878cfc71",
+      "spread": 12,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Teams Up With Charlie Jeer and Simone Ashley for SO GOOD",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYWtUVlJVeW1iQUNBbkpKdlJIRzRDZW0ybGZwOU5CMVZNR28xT19Gei1LbWpMZGRhb3U4TXdzQjBSaXhkM25hVU9peHNyTGxycjhvOVVyNkFuUElEWGI3NzJzTVVGVXQxV3BNLW81NEMtSzB2c3h5d1RrLXR4Si04b0lGX1BtVk50WHVmOEp3NnN6WER5bThYaUhyTnM0VW1reEFiVzJSeFJGU0Q4VFF1Vl9QbnpFRDdybldHRDgyREYtMFl0Q3BmWWdwa3RVbXZia0E00gHYAUFVX3lxTE80YkhpVW5iYUcyM1BzNkphaXZobkpjTGNtX1F6RS1pcUN3TVQzLTUzUXV2d0MxNGZqc3R4SFh3MjA2UElBZEI0MUlDbkZ5SDVKTG5VNVFxTG9pUG5wRHBtdk5yWnR3YVhoYUZYTnBhR0wxSVd1WUN2LVVnd1ZRUGhGcnRCNXM0YmtqV09nb3RuR0lsWUx4UE5tNU85ZElyaHF6dEVVUjNXWThjRklWa1lITFBycmxEdVpwSTc3VlhCRWVPWUt3UWZLNmJ0XzVkRk9MZEhWRTFmZQ?oc=5",
+      "source": "Asianet Newsable",
+      "date": "2026-11-19T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "newsable.asianetnews.com",
+      "id": "c8d5878cfc71",
+      "story": "c8d5878cfc71",
+      "spread": 12
     },
     {
       "type": "news",
@@ -1060,6 +1073,19 @@
     },
     {
       "type": "news",
+      "title": "I lost all my confidence: Arjun Kanungo after gaining 30kg post hip injury | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUdycjFVMmNONHNnVl9xZG5WTGhZVkk4Tm1tWFlCT1VINzRIcVpKSWhJOFNpM1pvSERHaHpPMV81WlY5SG1sZUNmaWY4MjJPWEhrQnJkQUNtSHA2bkpZUExkVjdxU2JMRnpYbUVWZF91NVRHRFEtV2I3ZG5hRWltWkZQZE83UmVRR3RyaUpVYXBfYzBQMWFwajZLZVpkWmxLZ09hT0JLZUVJZ3JiRnlFSGg1by13UnM1clA1TE5PR0xHdGxxVWctVEVfUmp2TUNDZ1dmTV9B0gHbAUFVX3lxTE5XTHJIaDhPbDR5X29MeDJocnFZU2JKbHNQRC1ZSkxzZUU0ckRYQkF4WWVtdUVhdml5ZGRZTV9hVHBBNXBlcHJDVmlUdFZIdnhPOEdfZk4wMDRvR3VPN3hseTd4b1dZMU5UTmJoTl9Ic2VQMTU0NU5wa1RQQWRsR256OVVUWFVhLXJLblJfanBvR0FxbGRmb1lidGM0bjc1YV94bU1zY085d1QyZ0NVMC04d2p5YUk4Vi1JVUhMZzcwUWNTYlFqbUZEd2dsUUNzOGVsWnRMc3hVVlNGWQ?oc=5",
+      "source": "Hindustan Times",
+      "date": "2024-11-17T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "3b21169e114b",
+      "story": "3b21169e114b",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "It's family time for me: Singer Arjun Kanungo on Diwali | Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRWgyTUJIaXRjU2pnZVJ0ZkRpWEFOTENlajJEdV9JaEd0clo0a0NrRkcwSTYtci0wS2NUS09fSGk5WWVpdXhqMUxTc0FiUkttUE1aVDVMVmVIaTZYb3piNUkyTkI3Y2hpZ3RyYUV4cGpMOHlQTFFxdVoxWm9qQVp4OVdoMXNpOUlmNHBmZUdIX3RYN1ZYS29MT2tTRk5PaG42Smd6ZjBqbkZ2dUhCeWh6Ym1n0gG3AUFVX3lxTE5XeGJvbTY1dWt5bkgxcndIU25aN0syQXBIQ2FTOXVVVGpqd3cydWJ0X2FMSWQ0TEZGSjhtSTA5cmZaTzVGTk9lZElQWXJFc1V1R1B6WExTUUZKNXd2alk4UXhBaHhORFRSUDRLSTZGc0JTVFVRbUl4WmFmV29hM3lTN3lsUFBhX3pnUGRPLXVBaDJfTE1jN2FtS2dlQkZ0cDVrVl9XNHBjdkxMamhLOWZBVlZfT2xScw?oc=5",
       "source": "Hindustan Times",
@@ -1416,6 +1442,19 @@
       "domain": "aninews.in",
       "id": "e180c4fceaa8",
       "story": "e180c4fceaa8",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo: We are going to have a global star in the next five years | Bollywood",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPMHNaR2ZEbkljZFE2Y1RROUJ1a0FQMDBnUl9IbXRvUGRIdlFfQUpYMTJlWGpKU216NTNCc1dHYllSOV9qM1d4OWpxS3dMajZ1bUhBcHM3c0poQ05laUJVbkpma1ZJRUdTQVVjNF92QzZXQnZlbXNKMUdKZU92Nk9Ta0hxc3I1YmxoVml3LTBOcmsySXlHOVdoSlhuckpFczZPaExMMnRZRlZNeUp0dURuWWtfRzY4Rl9ELWhYaGV6SG9ab2VPX0VVWFJtOEtpcENsX2dGUHFPR1hqQU9sV3FETGw5V05aMDZVMlZCQjB3dW9lN1E4ZXRXSE9zNkkxcHdVell6btIBigJBVV95cUxOZHg0VFFYT1NsODZ4aThBd3dQNEY4V19YTzRQdTJubTNmd1dFUGt5d2JlcUptWUpsb0ZOZ3hmQWp5YmZadmdETktsNFJQeV9LRnZnakVYblBfQ3BBT0hKV2J6LVpvU0JOQmdqTXZhUXgtSlo1dHJzLUc0Z2QxWHpPUjE4aHZrMC0zdDh0SHhvVmsxX0VFUVpUeVMwRF9zNTNwUktJMDZubXhjT3hpOEtOeVUxMElRRVR1SFV6STJwYm1kbHVScDh3MFRHMTQwX1ppUFM4UkxkU2k3bElpaEx0cnQ3MUZvbEFZeG5wb19ieU9rYVhxSGRrbnIyUWp3aDlPZURib01HVDlXQQ?oc=5",
+      "source": "Hindustan Times",
+      "date": "2023-06-05T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "b3c1cc987709",
+      "story": "b3c1cc987709",
       "spread": 1
     },
     {
@@ -3097,6 +3136,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo opens up on convincing mother about opening his studio at the age of 18",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTEUxOEhtb1dJMVVYNEcwcnluZ3hJeEYzSnFHN2EyT1BLZWVmaUk4Q05BWHhNdjY0bGc0U0s2WnRmZ2tDa0hyRVN4Ni1lRDhnX0QtQmxfdkQ4WDltSjBVMWVYWnlSMWNIVnlsUjZMN01zSHFPaGU3cER5dDhDTjhWbnFPS2dBUGlKNHRJd3lmeHBodEpLUnVWei1CSjRIMFhLRDFkVF9NWS1xMUp0ZjRfTzVYQlhnT1NDdEtOMUVWVEhEc2lwemJicNIBzgFBVV95cUxOZ1NGOHRrODFfSERLdUVSTld1RUpfdkJtVVZ2WWV3aGhPejl4TDM5NWhRdk0xRzFfY1N1ZnczR1BlazdZbTdpSFZfZHI1WmhYOXBUc1Y1cEV3bnQwMldOSHFoN01XWHlWV1dHSnVXZE9wcmJyT3ZDckNuTDBlOWlFN0QydWFONzFwcTJka3hrMnZrTHlHQWE4LWhkdDl5RmlEX2oxN2RsNjBBRFRGNnNjN2o2UG5XQm9FU2kyUkRIREhOeG1mV21XUVhfTVg3dw?oc=5",
+      "source": "Republic World",
+      "date": "2020-12-08T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "republicworld.com",
+      "id": "afabb2250d14",
+      "story": "afabb2250d14",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo says he had no idea who Shehnaaz Gill was before 'Waada Hai'",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDNyU2dnTGFuanVaVF8ycGFKNi1ZMkEwV2NyWUFTZWdyVFFUTW1mZkZpZC1uMWFpcFJpNEZ5ajBIX192Vm5Ock9zcDRsVjljNW5rODF0YjhMRUJMam9DQjU3OXFpVWtqcE1aQ0RwWG1kNGItR0l5cUJlbWZRS3YwRjBnaEhoWFpMaW5PMS1keVdmUGpGR1FkUUR1a2ozNmw0WF9ueDlBRFB6Umt6akxfQUJ5VVhBS0HSAbwBQVVfeXFMTzMwVUJFdUlRRW1mNlI3Y3VGU3h0b2F2YTFzanQxVlBFQnJXMW5LRUZGNTZwY05ycWRPRUdmNmVpSmxpWDFUQUpaR1pKa2QwaGYtQ2FBTWRtY2NveGZwSVlodEZvWGg4dEV3TU9SUThZUmd3OTBqVGthOEFCUlVrTEtlNGpCUGhYRGdVaDVLMnl0S0IwUUdJTzZuTkNucnhPSGVGd3FpLUNaSi0xcFh0elo5b1VkdHJ4MnRvbmo?oc=5",
       "source": "Republic World",
@@ -3847,6 +3899,19 @@
       "domain": "bollynewsuk.com",
       "id": "245e5312926e",
       "story": "245e5312926e",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Ek Dafaa by pop star, Arjun Kanungo, has all ingredients to becoming a hit",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlh3Z2xvUFRtMkVCZFBYdW5aQllyZ2FNVnhWUkxpY0FzRjBrZmdtSEk3RkFOS25wMjh0ZnFqdVdYdV96dDFTc3ZrU3NKSGFfOEFBX055SHpiVzlpYWhZRFBYVGZVeDMxOFM1OEhqcVFOWk9URG1MYXV5enVpeGo1LTFlU0FfY0xqQzM1bURBNF80SHVhLUxUOEcxX2EzQjdIcS1NTDhCYl9lUzRhOTRB?oc=5",
+      "source": "Urban Asian",
+      "date": "2017-01-14T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "urbanasian.com",
+      "id": "5eb4e95baf12",
+      "story": "5eb4e95baf12",
       "spread": 1
     },
     {

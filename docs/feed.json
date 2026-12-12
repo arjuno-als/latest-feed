@@ -1,19 +1,47 @@
 {
-  "updated": "2026-12-12T05:54:12.941Z",
-  "count": 304,
+  "updated": "2026-12-12T22:17:13.954Z",
+  "count": 309,
   "sources": {
-    "bing": 11,
+    "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 90,
-    "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 50,
+    "google+Arjun Kanungo concert": 50,
+    "google+Arjun Kanungo interview": 51,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 51,
-    "google-hi": 22,
-    "youtube": "failed: HTTP 503"
+    "google+Arjun Kanungo new single": 53,
+    "google-hi": 21,
+    "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Reveals He Was Bedridden For 8 Months After Fracturing His Hip, Gained 30 Kg: 'I Was Miserabl",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUVBEbmpnYWJJNXlZZXQwdzc4anA1cmhnOElSeWJqTG1rLU5uNGlIV0R4WXpPdldYLXo0NVBPT0dLNjctUmlEQ1NjOFQ3czNKLTlqRG5RbGt3X2VpdXh6Y0hFTEJqRjNkeXZ0MkZZa0x3WUlKLWNnWEhUN3NpUDJNYmtKc1JBa2JiS3JLN0c4NGdmUUdrdnBPWVRpZWtEcHRNaFdkSEVsNlNiNWR2NHpjaVdGV1pCZS1xakY4OWNraERTTi1NZnFHOVVXUl9fb0VldkFudjV2Q1U1Nms5V0Y0UTBsaWJrcDZ1dlM1bmtvd0hnN29BUHNib9IB_gFBVV95cUxPZk1tdFg0cGZEcTN5LVBBYXQ4VTJOZ1FZQWJOZmFORG5oTTBQY3BQM1QtMnpJdEk0Z0pLRVMzaXpEeW1IejZjM0lLR2ktajkzdjJNQmdING5xWmgwWW9BQlhfWXFaMWM1ZXlBY09VdXBSM2JDMk42ZjVqQ2oycXU3U1NRLUwzZU4wb0RJaDlYQVhmRE1zRW43b0RVQzV1Y2pVd0RCVTF6V2diNzMwMWJEa3FkMlhzQzJmcHBTVXZ4a2tWOHljS1dqUU04WXFyamxQQ0FHM09sX3FwZ08xMnRpNjdQUGVJZElfV1JoSW9IbjllWk5ScFQzRmFzMld2Zw?oc=5",
+      "source": "News18",
+      "date": "2026-12-12T14:45:35.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "bfad7f3983d5",
+      "story": "bfad7f3983d5",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo recalls being bedridden for 8 months, gaining 30 kg after injury: ‘I was miserable’",
+      "url": "https://indianexpress.com/article/entertainment/music/arjun-kanungo-recalls-being-bedridden-for-8-months-gaining-30-kg-after-injury-i-was-miserable-11002771",
+      "source": "The Indian Express",
+      "date": "2026-12-12T04:30:00.000Z",
+      "image": "http://www.bing.com/th?id=ONUT.7o0OFpUFVcRKcm2fJF7X-g&pid=News&w=640&h=360&c=7",
+      "via": "bing",
+      "domain": "indianexpress.com",
+      "id": "bf931101f289",
+      "story": "bf931101f289",
+      "spread": 1,
+      "inspected": true,
+      "imageTried": true
+    },
     {
       "type": "news",
       "title": "EXCLUSIVE: Elnaaz Norouzi on her first live performance in Mumbai with Arjun Kanungo, “I’ve lived in Mumbai for so long that it’s funny to think I’d never sung live here”",
@@ -1070,19 +1098,6 @@
       "imageTried": true,
       "inspected": true,
       "ageMention": false
-    },
-    {
-      "type": "news",
-      "title": "I lost all my confidence: Arjun Kanungo after gaining 30kg post hip injury | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUdycjFVMmNONHNnVl9xZG5WTGhZVkk4Tm1tWFlCT1VINzRIcVpKSWhJOFNpM1pvSERHaHpPMV81WlY5SG1sZUNmaWY4MjJPWEhrQnJkQUNtSHA2bkpZUExkVjdxU2JMRnpYbUVWZF91NVRHRFEtV2I3ZG5hRWltWkZQZE83UmVRR3RyaUpVYXBfYzBQMWFwajZLZVpkWmxLZ09hT0JLZUVJZ3JiRnlFSGg1by13UnM1clA1TE5PR0xHdGxxVWctVEVfUmp2TUNDZ1dmTV9B0gHbAUFVX3lxTE5XTHJIaDhPbDR5X29MeDJocnFZU2JKbHNQRC1ZSkxzZUU0ckRYQkF4WWVtdUVhdml5ZGRZTV9hVHBBNXBlcHJDVmlUdFZIdnhPOEdfZk4wMDRvR3VPN3hseTd4b1dZMU5UTmJoTl9Ic2VQMTU0NU5wa1RQQWRsR256OVVUWFVhLXJLblJfanBvR0FxbGRmb1lidGM0bjc1YV94bU1zY085d1QyZ0NVMC04d2p5YUk4Vi1JVUhMZzcwUWNTYlFqbUZEd2dsUUNzOGVsWnRMc3hVVlNGWQ?oc=5",
-      "source": "Hindustan Times",
-      "date": "2024-11-17T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "3b21169e114b",
-      "story": "3b21169e114b",
-      "spread": 1
     },
     {
       "type": "news",
@@ -2352,7 +2367,7 @@
       "domain": "mid-day.com",
       "id": "065d9c1a841b",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
     },
     {
       "type": "news",
@@ -2365,7 +2380,7 @@
       "domain": "indianexpress.com",
       "id": "70f302e93ba2",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
     },
     {
       "type": "news",
@@ -2404,7 +2419,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "ffaf9d13448e",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
     },
     {
       "type": "news",
@@ -2430,7 +2445,7 @@
       "domain": "jagran.com",
       "id": "69dcd1bd29b3",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
     },
     {
       "type": "news",
@@ -2443,7 +2458,7 @@
       "domain": "thestatesman.com",
       "id": "b0a909088fd6",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
     },
     {
       "type": "news",
@@ -2456,7 +2471,7 @@
       "domain": "ptcpunjabi.co.in",
       "id": "54f19b1d1cb8",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
     },
     {
       "type": "news",
@@ -2469,7 +2484,7 @@
       "domain": "desiblitz.com",
       "id": "2b66999d14c9",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
     },
     {
       "type": "news",
@@ -2482,7 +2497,20 @@
       "domain": "amarujala.com",
       "id": "468e849fdc27",
       "story": "ffaf9d13448e",
-      "spread": 8
+      "spread": 9
+    },
+    {
+      "type": "news",
+      "title": "Singer Arjun Kanungo to marry long-time girlfriend Carla Dennis on August 10",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSkNXTV9EeW9MRmxVVGZrUk01YWRwMXo2QXZmSGd0Qkh1amlMcUxYTHN0NGF0cHVuVzZCNlg4WDFQMEN3VWZmWkwtbGYtdUVFajM3WENDakhYMGNlcWR5MGZHbXRDYXJGdnhNOHZ4a1NIMXZjaWZYMkQxQXQtUHBVZGEwbjkyQ19XNnF2QmVZalFyX0wyOWdtNE4yXzBWbVBFSTljQ2g5TWo5amVRUVg1M2U5cjFMZVBlLUN1X0hrc21tLUUzX1RkdzhzTmTSAdIBQVVfeXFMUGpZWWNmLXlDUmEtOXMxWklnSUpRVWpzTGFQaXYwQU9YbkdRbmRzaGZLb0hGdmxXTWNmYVlUbHp3LW0ybmFYeGd6MkRUSDNHaC11V3duX21NeFVWVUl5MUNTNkhvcnNvLUNmUVRNUkdQT0hXdm1EQ1NYQnlObkl2ZjU2SlJ4eXFWYzlyRmQwVkVhV2YwM1J4MXhHaVpOYVVhOTgwMnlVdUJWVGRaaXRtZ1o5MUdad3pCaEF0VlF0ODBwcmtwbUloX05OMTNHV2FqNnJ3?oc=5",
+      "source": "Free Press Journal",
+      "date": "2022-07-30T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "freepressjournal.in",
+      "id": "9697e3988fe4",
+      "story": "ffaf9d13448e",
+      "spread": 9
     },
     {
       "type": "news",
@@ -2495,6 +2523,19 @@
       "domain": "indulgexpress.com",
       "id": "92648e194f40",
       "story": "92648e194f40",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Rangrez Song: Arjun Kanungo’s Latest Track Takes You on an Emotional Journey With Passion of",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNanFYU2ItbzlzWkJmRzhiYktZNnFFMGpqUmdTcWJYdkhjSVVNek1sV3BfWXlMMGhWdldDMjFTT24zV3djRjlDajVlU2xXMG84ZlpBSlJyelVFemtKcEllME55VnplNDdzUElYUjVZM256XzktTjMwdUxUQWdfZWltQ0x5ZUxSQlIwSk1GWld4ZnlIVGktYTZ6UE1NOXV4U21Fc3oyWDlQU3Q5T09GcS1fUEVIRXNWTVY5YXhhZHBfYWx2UTBXc0RwYTg2b184cXlBRFFKTVF4WFF1N19UVkw4bTQtTFhOWnNRVWZuTTNZU3l0allwYXJOQTBCRG9RbWtOUjFF0gGIAkFVX3lxTE9lUEtKUlZKVXJvNWFqMklvNkF3YmpLblNfbjdzU0s2LVI1YUtZX0hGS2EwYTlTdzdRd21pSmFNazdsbXJLRC1vZDZKQ1pIWXhNd2FOS25QemR2cl9mWWd4Q2lpNUdqakFuX0hady1Ja1BNeXhsbXNEYkd5WWRsTlJCWjZYa3JrMGF5b1RWZHhSNUlDMGwtR0RjN1ZTVlBGOEw1Z2g0TU8wbHgyNlk4Wnh1TmRKMmZxQW9Md1l0cy1sdXRzWFBiRlVIb0xXbHNFLWNpdV9NVDZnYVo1TW1OdnZfSFZIdkFVQjQ4WnV1R0ZmcEs2QVNsRGtTR2YxWTdidjc0SjZ6OU1mSQ?oc=5",
+      "source": "LatestLY",
+      "date": "2022-07-26T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "latestly.com",
+      "id": "676d185463ae",
+      "story": "676d185463ae",
       "spread": 1
     },
     {
@@ -3067,7 +3108,7 @@
       "domain": "awazthevoice.in",
       "id": "052480eb5653",
       "story": "052480eb5653",
-      "spread": 1
+      "spread": 2
     },
     {
       "type": "news",
@@ -3184,6 +3225,19 @@
       "domain": "hindustantimes.com",
       "id": "78e1155286f3",
       "story": "78e1155286f3",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Exclusive! Arjun Kanungo on his wedding with Carla: Once Covid gets over, we will start planning",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQenVVZnowV0xyeXliNDJsYWprNDg3LW5ENDZUaTloZm9OcDYxQVUtM21ZODI3dzM3c19MU2pRTnpvTVBqX2tPeTRMVkQwSjZNVmNxaUFXNU5NR0syN01rQ1U1VFJ1MFFxQ180NlUyWl81ZFFfdzlyR0VlZm9DeE9RVGJaUzVIYUhyNDVobzNqd2l3WWhDVjBuT21Rdlh0TWRHYnJWbEhva2hRMHF0bnBkMjB2bGdJeWpyN1p2S2tkdS1STGVFeUhwUGp1T3NoU1lEc0xaY2hOT2Q2WFlMOVQ2MWVyeHVGbTlGb18tMm05Z0pQX2hvQlB3YmZGMzZpQnd5UFVGZWN2SVJxNzNQRTdRcGtXUdIBmAJBVV95cUxQcGl5aldfOEtJREVWRjhpNjdxS0ZaRV9pRmJfTXRZcTNVcU1Ba1B4MF80bVJ4OGpmUEtJZ3NQeUZKdEl2U1BTMEw3REZoRmU4cEo4bVZQdWR6aGx0dV9wS1phZFN1bVRCT3ZHdVhLV05RX0VjRTM2bERabDFTRmk1SGVzb3RvNmRrY0JZSE1XbWNEWmxBbkNrNE0tU1hRX281aDJZN3JvUG5JSnBMS2liYWdjYjF0VDNGMGhyZWtNNTFhLTJ3OWNIUkhXZ3hrUFR6a2ttdnl5YlVRQWx2RHhTb1l2c0ZYVmF5cmh2WmpibTRIUGM1WkZQQTZwb1l6WUthdUU5eDVYS1o4QUlrajkxc3hsM2tRZmxo?oc=5",
+      "source": "The Times of India",
+      "date": "2020-11-18T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "e33962dfb919",
+      "story": "e33962dfb919",
       "spread": 1
     },
     {
@@ -3327,7 +3381,20 @@
       "domain": "spotboye.com",
       "id": "bff5ce990d41",
       "story": "064839a8b57b",
-      "spread": 2
+      "spread": 3
+    },
+    {
+      "type": "news",
+      "title": "Watch: Shehnaaz Gill And Arjun Kanungo Tuning In For 'Dil Diyan Gallan' Song",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVRpTk9GMS1UWVJPSHFXemRYbG1TekkyUUtFSDBDdWl1bmxVM2FGSEZ0NnFvQ1lNdU14Wms4Nl9ZdE56eTJkbWwySk9jdzN2MmJ4UXI4S0ZPR3lxSnRvOTBROG4zREZyODAzbkhMN1BtZnZha25TRnRuRHo1VFBtODBPN3pkWlNXVkVZTTNPMUo3SmUyNWY3RGhQXzV3dktzN3RZTA?oc=5",
+      "source": "Sacnilk",
+      "date": "2020-10-20T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "sacnilk.com",
+      "id": "40a3476cc305",
+      "story": "064839a8b57b",
+      "spread": 3
     },
     {
       "type": "news",
@@ -3340,7 +3407,7 @@
       "domain": "dailypioneer.com",
       "id": "064839a8b57b",
       "story": "064839a8b57b",
-      "spread": 2
+      "spread": 3
     },
     {
       "type": "news",

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-12T22:17:13.954Z",
-  "count": 309,
+  "updated": "2026-12-13T09:59:57.921Z",
+  "count": 312,
   "sources": {
-    "bing": 10,
+    "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 90,
-    "google+Arjun Kanungo concert": 50,
+    "google+Arjun Kanungo song": 88,
+    "google+Arjun Kanungo concert": 48,
     "google+Arjun Kanungo interview": 51,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 53,
-    "google-hi": 21,
+    "google+Arjun Kanungo new single": 52,
+    "google-hi": 20,
     "youtube": 15
   },
   "items": [
@@ -2605,6 +2605,19 @@
     },
     {
       "type": "news",
+      "title": "World Music Day: Arjun Kanungo takes up a rapid fire on all things music!",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNjJrVm1Pc2FxbXM0M1NoTEswbklxdEszNm1aaDRLVnllNVhBUDNwT1k3WjRJc0Ntazd5U1pwWmgzT2tWek9fWE1JR3hGbEJZbEdYTzJyMmM2dHNoTmF4SnM4c0NFZkVjYkl6ZV81Tl91Y2o4T2JQMDZvcW5PR0lKMGN4QkhIdjZvX3JOM1Y4bHAyRVV5VzlwV2xZWDU1M05OUmQ1MHRaTWlXOFJlR0ZVcXZCaG9vRjQ4VU5leDhfdGV6OE0wYzRfU2hmYndMWHFRd1Q4S2ExRHdNei1VOTFBaVRFOFNZMjMwQ01ySXpQY1FmVzFFdFluTGYxZ9IBgAJBVV95cUxOQzhTMnV5NktXczBrY0NScHRWd09WdkFadFRGV01kbFRDNDBXZGpkVFFZNUd5eFFZRGMta0Y0OGdNZFl3NWFxTFdLenV5LTh2aDNuSXpwMkZIM0hVdmFBQ2lYU2JzQ0gzMU0xTnlUVFVNOV9ka1pQNHotYVRKdkhkMVdZbllPdFpSMUhKYXhURzd3a2lSdTlXV3FZM3dJNk9iSi13TW5GV29tME9YMDBGS1ZoMThJTkZfWWVzYnRwc3MzcURwdjA3cmdDLTZwWGJMdy1rRC1MaDZhS2NuX0xCbnJHRlBuZUFUTWxOdExsNktDWjFrRVc2SWJVc3Y4cE5E?oc=5",
+      "source": "The Times of India",
+      "date": "2022-06-21T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "4501cf5f1fbd",
+      "story": "4501cf5f1fbd",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo releases 3 tracks from debut studio album 'Industry'",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUDRTU0tsaHZ1Y1ZyOXhqY0cxNWZNdm5WMjJ4NEZ4eGlLT2tBZkxWQS1FLWRrZEUyRThtU1NPM2VzMExzdG1vVkY4X2lQRWhpUU9KZWdaM1lSblVBZlY2VHJUdUxWU3c4ZGNsX2huODlZaGxsOFduQmlONzFPZk9kcHhqQnp2bUd0TDRzYlVlamVoRWV0bHpNRzc5SnhsX0pWaEtVZVcyV0pvcWdVLTBOZ1F1UExqcncwdGV1N2F2TXlnWXRKbThncjQyQW9hM1A2Z1UyaDVmOFp3QUR2NTBpVm9RczAxUDRsUGJSWNIB8gFBVV95cUxNdi1ub0hoT3F4NWRWeENQMjAxRWxMM1VsdUxDbnNZbUFvMFI1di1PNzNhdjRiVXFTMlgzdjBwVG1iNDdyeVBTc1J5blFIdlBjRk9yZl9VenlBdE9KWmVYQ1NRSlBNUmZ6bFFRTVZlT3lIVVhuTXNsZnBBYnd3ZEM5Z0l4aUcxTndBTDlUdXUzMUZIRlJUODQ1aHFZSzZtTEVRTV9OLU53ejFza3dLRHMwNU03QkFmc1RxeG9kT3U3U3VzRnZIYWRteXRKVmhJbmEzVENrQm4tMmFmdHVmVE9RNUViZ1FmcW9jMURSVXdzXzRZZw?oc=5",
       "source": "The Times of India",
@@ -3463,6 +3476,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo Shares Experience of Filming ‘Fursat Hai Aaj Bhi’ Video Song with Sonal Chauhan Which Is",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOT1NzaXBHUEk2NERmWGljMUhJZ0pNcjk4UHJ5UnRFYTByYnQ0VFU0RzVpeW5uSzBUN0RoU0MtSlRtVE9YbWdKQUY3cWEzZTVKVWxhZmM0c21WenFXVDgwelFjLS0xSDRDNWpQb2RVQXZZUUkwVW9QUUhoMWNvLVdxd295UnFrbmozMmxLWThVd25jTEFrSjU0Yi15SHB2clFmd2ZuWE5zeGdteXN0N1dvWnZaVGlib1NIRVdudFNCamNNSGIzYW5TbFVMbmVXX1VOSzUwSk5nRGVFNzhFY2hVcnRhWXFVNWxOTnUyeVFQaUdYTi1VQ3VyUHpvNi1YVmZja25MU3lrd9IBjAJBVV95cUxNdWZCVENXYjEwTThOVktFbWNFQTE4cW10YW90bUlFLXh4LWU4dGpmUjZKeE5OOHdCZmZKX0pXRkFRaTEtbDdJT0J0dklFZ1dQb2Zwcmw4OVdZb0E3WVRzVXlLbm9USDlXR0FXTFc4dm5xbVRSampMaU9qR3dZV0gyanRsdEZabHBTWV9ySTQxT1dqUEs2amFfRTV4c3pXc2YyYlI4NUNkUnF0UHkxVkJBRmNKdjkwUGQ0dTFNNEk3eF9RVVotZzhwczd3MVJBV3l5VlhjMER4cS1wbmZsMnFVNFBfRU9qX0o1SFZuYkdoclktTkN3WWt0cjNLNnE5MzJzZFlnZDJLSVNWUy1H?oc=5",
+      "source": "LatestLY",
+      "date": "2020-06-26T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "latestly.com",
+      "id": "3ac58cc1b077",
+      "story": "3ac58cc1b077",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo and Sonal Chauhan team up for new music video, ‘Fursat hai aaj bhi’",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczFIb3FvZzRucGpLNFFCZ0p6OUYxVG1TRTNzSlM0WWQ4U2VjQ0lFX2J3WWpVNTFPZkhKN0haTE03bmpEZHR6NXhTVDE2anpvX0ZyMkxBQmFZZ0FUUXFzQmdoOFBtN0FpbTZ0QnpsOXU3U1dfUnM1R1d2UlRsZzBoZ1pyV294d0JMUW9MWG1zVkxLZnpnYXVldTFiMnJsNUZleThXODhLWS1uUEZIVzdJaWdsNjlITUhiem1CcmRJa1hXRkg3OGl4ZlY4SzVBeTI0enktZ0xianRQUGPSAeIBQVVfeXFMT2hFNERUTjZwcFBXNDg5SzRqbEwtd3hpWjg2ZmhRYTRDX1d6NVNYR2Zua1QxS2h4akEyZlhXcVFZQkw5M211T0szUFN4cjhnZlVuTDBOczMxeVN6T0RheHBibjNRNXpnazlET0xxdTZUaUJBS195cnBQdUd3LWl2TGU4YnNiYVl5Mk4wWXNPck9KVGxHUW9OLTVuNTRjbkNyeERQNTVfVkpxQ1B6aldWamw3Z3ZKQlFSUnl3MWVSWDdKcHUzSFhVV1ZnQ0x0M3ZqQk1ZcVkycWh2eVotQmJDX1RVdw?oc=5",
       "source": "The Hindu",
@@ -3641,7 +3667,7 @@
       "domain": "indiatoday.in",
       "id": "c8b7975a5f8d",
       "story": "c8b7975a5f8d",
-      "spread": 1
+      "spread": 3
     },
     {
       "type": "news",
@@ -3653,8 +3679,21 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "1bedaf9e3f95",
-      "story": "1bedaf9e3f95",
-      "spread": 1
+      "story": "c8b7975a5f8d",
+      "spread": 3
+    },
+    {
+      "type": "news",
+      "title": "Singer Arjun Kanungo to make his Bollywood debut with Salman Khan’s Radhe | Bollywood",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbXJvSFBCV0ZfWk9Cd1FQaDZlUm9hYWlnNzUxSTJ4cVlPdlZwX2czbE5uM0ZJeTdYR0MtblNTY2hSeGQ4Qjlia01xMUVVRVZYSF90SVpGZ0lRSlpIUHlpOElSNHpQdzRPQ1gyU2R2cUFfSDdTM2ZpTC0ybkFGQ21vblJnSUx4dDFHVl9yNUVPbjg0dDlVR1IzOUpCVEpyYnB1OW9VcmVhR1paNnJLNGZncHZrcnRqVlRFVllJdnZWaEprakVPUVFHTWhkR1NCcmlWRFJhUDI2UDdSQnpoVDllX2dR0gHnAUFVX3lxTE9ZMlN6LTBmLTY4dXI2Y3A4THc4SG5YOEhUS3I2MmZzbWJLTkQ1UEF4NHNteUZZcXZNWlJhVkhTeHlOWlRucS1rRURuRm5OR0llbmJHX1lBT19TMTFGaDhfRkJLQWUteXBMcGYxUzVlVHp2T3VabktzelN3bms1Y1hNNjZXd2JlRnZoUzRRcmxQSU51SkNrM2pBOERpX1RjMHltc0hGSERlX0dTc3ZkWE1KTE5GcFdNZjYybVpWZFVQWGlSd3NLNFh5VVVHQ0hkQ0lvbDB3MHk2Vk5xMF84TXpzNXlVNWFsdw?oc=5",
+      "source": "Hindustan Times",
+      "date": "2020-01-16T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "c117db240af0",
+      "story": "c8b7975a5f8d",
+      "spread": 3
     },
     {
       "type": "news",

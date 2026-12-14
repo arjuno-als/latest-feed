@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-13T09:59:57.921Z",
-  "count": 312,
+  "updated": "2026-12-14T01:58:10.391Z",
+  "count": 313,
   "sources": {
     "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 88,
+    "google+Arjun Kanungo song": 91,
     "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 51,
+    "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 52,
-    "google-hi": 20,
+    "google+Arjun Kanungo new single": 51,
+    "google-hi": 21,
     "youtube": 15
   },
   "items": [
@@ -2761,6 +2761,19 @@
     },
     {
       "type": "news",
+      "title": "Zee Live brings musical celebration with Supermoon#NowTrending ft. Arjun Kanungo",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUG14a19nUWUyOHdtUFNZQnNKV2V5VHNUNGpFUWtNbjlUejVrWGlGNDJpNU9LX1BiaUQ2N1c3V01VYlRRZUdNSXlOVlBRbDZsQmZhRFZqMXBsNE5UWjdDRXVXS3ZkZXhvYTNIWV9Ycm1BOF93UUE5VXRPTnp2ZFQ3dVRXdW05QTQwOVJJSjFYbXZBMnBjSHVtODRxaHFFQ3QzTzQ2eXFwUlFPUEtBSVNj?oc=5",
+      "source": "afaqs!",
+      "date": "2022-05-18T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "afaqs.com",
+      "id": "de868a86b1c9",
+      "story": "de868a86b1c9",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Watch New Hindi Song 'Voodoo' Sung By Arjun Kanungo And Iulia Vantur",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZHI0MUtGb2xhcFZxcXcyeFNxX21rY2c1WGhkWDJLOFlEXzA5MmFaU1RodDhzZlRQWjdmbjRZSmFvaHlCdzdYaDRIVGVIU0xIT3ZsSXVxVHB6OW5zeUs3S3NFWHhSa0N4Ylo1U2piMlR5UVZjZ2tSS1R1bkN1Q0JEcFRJeTJqTTVIT20xU3EtaG5MTTNxa004djcwZG16c3ZtYVhiR1B6SWw0d2xwQnlseUJLcmh2ODF4TU1qZXNjZ0dsMzVpLThFbW5TVWVuZ3ktdWRDWTh5VFozQlBwbG1GUE1Lak4xak4wTGNvUXhUOA?oc=5",
       "source": "The Times of India",
@@ -3121,7 +3134,7 @@
       "domain": "awazthevoice.in",
       "id": "052480eb5653",
       "story": "052480eb5653",
-      "spread": 2
+      "spread": 1
     },
     {
       "type": "news",

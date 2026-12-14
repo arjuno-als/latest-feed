@@ -1,19 +1,48 @@
 {
-  "updated": "2026-12-14T01:58:10.391Z",
-  "count": 313,
+  "updated": "2026-12-14T17:30:59.251Z",
+  "count": 315,
   "sources": {
     "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 91,
+    "google+Arjun Kanungo song": 89,
     "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 50,
+    "google+Arjun Kanungo interview": 51,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 51,
+    "google+Arjun Kanungo new single": 53,
     "google-hi": 21,
     "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "Arjun Kanungo says hip injury left him bedridden for 8 months and forced him to take a break from music, reveals gaining 30 kg | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQZkdLNldJOGhsZDVwWkVyRzlsM0lfMThIdy03VUpGX0Z2Zy1BQnNjS2ZMR0cyTi0xMHpDQ1o4ZHUyZ040RG9vbmN2dTBDSm1PbDVZRm5KNGtUdTdWcmlhSUlGcU1pbUNJTFhnTGxSY1ZvM3hxd0luQzhweVJUakl4emEyUlZPU3RxVzFEVXNLMVliV0F2Q0Q2SzRNc084V2dYWGVrZ2VHTGtXZGdlY2VTS1dRUVpkOTFrNXlTZlF0eGdkRzZiSk9Va2paR2dGX0x6M3JDbUMyWXkwUUVqWDVSa0ZzUU1HMXZwMEgzdWZ5SU03STJsN2phMm9pMWNNQkRvNTcwOXFsWTE2bzhEMDExdmRFRUpWWkJfZUxLSk8zRmZQenfSAagCQVVfeXFMT0dHeFhueFVBWEJGVGgteGZuRkZLTXlxUzMyZ1hVWHQ4TzQ4VWpRMkczQzMxcG82eHR2LXZxWGZvTm9OWi1ReV9aVnVHRHRfZ05TSkszRlZyWk5XOEFUcVVoM2NROGF0Mnoxa28tSVRmcm1kVndITUM3WHFaSjdtQ0RzRXhwTlJHaEsyS2tNUm9oN0UtVXMteU0xZl9pQmo5bGwyUGF4bzBTNWVwbjRpaHl5TWtnb0tOeHd3azAzVzRhUzVpa2hQMHNTU0NDS0hOV1g0TTBQU3VpQnNpTjlQWWFTc1JKRHFfMUxwNlB4MjNVdlpoLWhFazV2S0tDSVpyS1hxRnZBUUMzZzhRZnBva3Q4ZU4wY0d3Z1VPQ0NiLXdMOExlX0lRN2M?oc=5",
+      "source": "Hindustan Times",
+      "date": "2026-12-14T13:41:25.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "96dea109596a",
+      "story": "ac22a5a0f91d",
+      "spread": 2
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo says hip injury left him bedridden for 8 months and forced him to take a break from music, reveals gaining 30 kg",
+      "url": "https://www.msn.com/en-in/news/other/arjun-kanungo-says-hip-injury-left-him-bedridden-for-8-months-and-forced-him-to-take-a-break-from-music-reveals-gaining-30-kg/ar-AA2jwolQ",
+      "source": "Hindustan Times on MSN",
+      "date": "2026-12-14T05:41:25.000Z",
+      "image": "",
+      "via": "bing",
+      "domain": "msn.com",
+      "id": "ac22a5a0f91d",
+      "story": "ac22a5a0f91d",
+      "spread": 2,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
+    },
     {
       "type": "news",
       "title": "Arjun Kanungo Reveals He Was Bedridden For 8 Months After Fracturing His Hip, Gained 30 Kg: 'I Was Miserabl",

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-14T17:30:59.251Z",
-  "count": 315,
+  "updated": "2026-12-15T13:59:09.696Z",
+  "count": 319,
   "sources": {
-    "bing": 11,
+    "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 89,
-    "google+Arjun Kanungo concert": 48,
+    "google+Arjun Kanungo song": 91,
+    "google+Arjun Kanungo concert": 47,
     "google+Arjun Kanungo interview": 51,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 53,
-    "google-hi": 21,
+    "google+Arjun Kanungo new single": 51,
+    "google-hi": 22,
     "youtube": 15
   },
   "items": [
@@ -1338,6 +1338,19 @@
     },
     {
       "type": "news",
+      "title": "5 MOST LOVED TRACKS OF ARJUN KANUNGO",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVduc0VrT3hYU2lNNzBxRDlrTmd5c3dWTG5XMmRmM1lzXzBnUXIyNnVRTDljYnNSUXFHXy15aDBveDBzSWVtY2sxQlN2X3luaFBuMEdMUWJsUU11azgtazB6M3M4OFVHcW5OMV8yYnFMSUd6MW9hbV91czVaeXloeThydjRhZENLWEpPdDhWNU94aklFNnZFQdIBmAFBVV95cUxOVVduc0VrT3hYU2lNNzBxRDlrTmd5c3dWTG5XMmRmM1lzXzBnUXIyNnVRTDljYnNSUXFHXy15aDBveDBzSWVtY2sxQlN2X3luaFBuMEdMUWJsUU11azgtazB6M3M4OFVHcW5OMV8yYnFMSUd6MW9hbV91czVaeXloeThydjRhZENLWEpPdDhWNU94aklFNnZFQQ?oc=5",
+      "source": "News 18",
+      "date": "2023-09-06T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "3502d4e0acb6",
+      "story": "3502d4e0acb6",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Happy Birthday Arjun Kanungo: Celebrating the musical sensation with 6 soul-soothing songs",
       "url": "https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/happy-birthday-arjun-kanungo-celebrating-the-musical-sensation-with-6-soul-soothing-songs/photostory/103406282.cms",
       "source": "Indiatimes",
@@ -1474,6 +1487,19 @@
       "imageTried": true,
       "inspected": true,
       "ageMention": false
+    },
+    {
+      "type": "news",
+      "title": "Shirley Setia collaborates with Arjun Kanungo for ‘Industry 2’",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS3dwTERFVmhIU19rMXdIRUJGb0Z3cElTTVhMT1F4NC1Zd25XU0tuc3BIdzNxeFVzenQ4dXhaRUVGSFlXX0M3MDBRSVdndXFBVE9OalJyX1lMTTVzQzktUXpqRzF5djRkMnZROU5fUXk0alF3NXpjTFA4LVczT3ZNVkt1RGluNHkwaE1wNndYS1dxdEVfckJncmUzcUZFcnJsQVg0?oc=5",
+      "source": "Urban Asian",
+      "date": "2023-06-29T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "urbanasian.com",
+      "id": "6efcd93369b7",
+      "story": "6efcd93369b7",
+      "spread": 1
     },
     {
       "type": "news",
@@ -2595,6 +2621,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo: Pune has the best crowd when it comes to music lovers: Arjun Kanungo | Hindi Movie News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNV2RtUnpsSzU3Z0ZQM0s2VFc2NFNFc2FGVm5uUWpuUTY3Y2NwRU52QXpqSG1mTm1HV0w5ODFiZVp6bF9YeHk2MkdKSmdoSlZpRUszR1VLX0pIX3ZFSi1yV09vM2dqS1J4SUU4bFJ1NDJOeTJzRjdhR21BQWVONlFpRUQ0VmItMUlweXpQNExxUzhPUE52VjdTZGx4RzZ5U2VMS3ZmM1g0QU9RNUQ5YXJoMVhiamlmVGRPSU0zVVM2eDE4NERIU2hrUUhrem02RmplLXp0YW1sTFRUbHVqTjBMbDljWEtzR29BSWVtRHF3eE4?oc=5",
+      "source": "The Times of India",
+      "date": "2022-07-08T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "14357cf9c962",
+      "story": "14357cf9c962",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "‘Can’t separate art from the artiste,’ says singer Arjun Kanungo",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPLWRhZnd4VEsxTUMzeldkSmJNQ0FUNzgyNWo4WjZ2THBsYlBtXzBZa2s2enhwMDIyenNNbVRFVXpxenNfdjZsZGhDbFJwWGlPWDZYMm1VZXNwWDBQQUFOUjM1T2JseWpJVVhHeWt0VE14MkdFN09jUjRBOHZJWngzbDlFUC1rb0dmUkVhVURabW1sM3U0WExJRFJVcmk2R1pLLVN2ZWVpUFFIXy10aUdIZU9Gb1dFTE9j0gHGAUFVX3lxTE1xQmt3N1RLX1JIRFZfRWk0SmhBRW9yNlJScHBZLVR3MUFQTlUydmNhcHJ2eHQtWW13QU13dWEzSmtRN01hZnplOFk5VEo5U3gzMUlyVW1CTk1YT1Iwd0dZU01lTkgxS2RMWHFwVjVYcGd6YmxhQjRkN1ZKdVEzVmtaWFRaRWZHZkZXMm9xbDVFUFNkcUxCNXRlY1JuRW5kVHk0cU5BNmo4d3hiMGNkX3RmWUxPaDJYN01jQWdXWWJXdHA1NktwQQ?oc=5",
       "source": "IndulgExpress",
@@ -3163,7 +3202,7 @@
       "domain": "awazthevoice.in",
       "id": "052480eb5653",
       "story": "052480eb5653",
-      "spread": 1
+      "spread": 2
     },
     {
       "type": "news",
@@ -3436,7 +3475,7 @@
       "domain": "spotboye.com",
       "id": "bff5ce990d41",
       "story": "064839a8b57b",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",
@@ -3449,7 +3488,20 @@
       "domain": "sacnilk.com",
       "id": "40a3476cc305",
       "story": "064839a8b57b",
-      "spread": 3
+      "spread": 4
+    },
+    {
+      "type": "news",
+      "title": "Shehnaaz Gill and Arjun Kanungo nail Dil Diyan Gallan cover",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaWIxYVNCYkpUSFJQQnF1UUlPdUI5NlFmbmZRS3JrZ25VbGZsRWxONUNBN25ReF81VTh1WnRHbGJxQXpER21hZmYxZHJXZ2dxdERMTHI5NW5rd3NCaE9aMGhINzRkZ3RHdjNzRldHVFE0ZkdlY2N1X19IV1lXWmZ1b2MyWUFYVlJPM1l1ZzVodWMyOU5MUTM4Q1pJOG1maFJxOXNpQ2VkRDRoZlY1aWs0T0xMd21YYmRlaTMzMWM5cDkzcGxLRXBuWXdGRmXSAdMBQVVfeXFMTzNYcTN5WVNVVHg1UlI0QUxnQnBySTh4ZUhFUUFBd1gtcENqc09Ocnl0N3VPS3hUc0pyYnFZdkhrZGtFVTFxb2h6MDFPSWk4dzdocF9GYTltcVM3Z1FRRzJNYlF4bG5adUQyRkR6Q0x4OTBzcTNZYjQtUjAtclBmeGhsWUYwdEdjOFRlenZ3c1JwSmdkdmV3MmdKZkZxTmkzODFsVWF6bVd0dzlSY21Cd1ZfYXdOQnk5OUE5MXVUWmdJY2VKNlhzYmgyY2YzWnQ1UHRHTQ?oc=5",
+      "source": "The Indian Express",
+      "date": "2020-10-20T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indianexpress.com",
+      "id": "06c9cee1abd2",
+      "story": "064839a8b57b",
+      "spread": 4
     },
     {
       "type": "news",
@@ -3462,7 +3514,7 @@
       "domain": "dailypioneer.com",
       "id": "064839a8b57b",
       "story": "064839a8b57b",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",

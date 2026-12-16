@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T06:58:58.231Z",
+  "updated": "2026-12-16T17:59:13.381Z",
   "items": [
     {
       "type": "news",
@@ -28,6 +28,21 @@
       "domain": "jagran.com",
       "id": "d57fc5cc6a84",
       "story": "d57fc5cc6a84",
+      "spread": 1,
+      "heldBecause": "keyword"
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo to marry Carla soon, even if it means opting for court marriage | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWmQ1SUJiSHVSUG5TeDg3VXlvVThhcGJTYmZtTHNGbWdqR1VMalVQNVllM0NQX0ZOTDNsUXJuLXRLbFo0WXV2djZWYzJGUkJxaG9CZEZQSjV1c3hVOEthaE8xOTRVcFRpOVNrUnpmMHlPV0o3YmdlaTd5dEs4eGdaTmhaellaSlZyS0tWZGdJNkZ6Y3ZQU3haRjZxSTBaNzViN1BOMnl5NG83THNqQ1huZDFsU2ZfY1lRbi1BbEhmS0UwZ0tLd1VVdlg2SUpabEh0azlVcXRsSDdsQklyUmw3ckJB0gHnAUFVX3lxTFBMRUpVRFdrelhXNDhBU3ZVdkY3VUdxSG1sdlNiODVBamtKYWo3NEhRS2VWRUtzV3lkc1ZxS0NhZVVkYml2V1FUaDMwQ3g5UE9zMTJDUTNoZTdiMDJ4cTBNRHU5MjJPa3R4MjRHNjlsbGJ5Sk4wSDlxa2g2RUxhSjhoaW9OTUZQVU9Na2xBYzJjem5FRlZ0NDQwN1kwUkpxZFhqZ042SHA4TE9uNkl1MDJudVhDcm5JRnA0N3E3cnhtVGwtcWF5YzNrTTVEUGduY3J6U1h4ZVlmY3dPcWFWSlpMdjZneVplTQ?oc=5",
+      "source": "Hindustan Times",
+      "sourceDomain": "hindustantimes.com",
+      "date": "2022-04-25T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "d861efb3d12e",
+      "story": "d861efb3d12e",
       "spread": 1,
       "heldBecause": "keyword"
     },

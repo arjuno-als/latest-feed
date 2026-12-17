@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16T17:59:13.381Z",
+  "updated": "2026-12-17T00:09:30.852Z",
   "count": 323,
   "sources": {
-    "bing": 11,
+    "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 90,
+    "google+Arjun Kanungo song": 91,
     "google+Arjun Kanungo concert": 48,
-    "google+Arjun Kanungo interview": 50,
+    "google+Arjun Kanungo interview": 48,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 50,
+    "google+Arjun Kanungo new single": 49,
     "google-hi": 22,
     "youtube": 15
   },
@@ -146,6 +146,19 @@
     },
     {
       "type": "news",
+      "title": "Singer Arjun Kanungo returns with a Bang, bringing the Year-End Party Anthem ‘Naughty Gyal’ with actress Dhanashree Verma",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxON1V0X3E4aDB0NFAzb2htdkRldDN5aTV5Z1lCNnk5SC1Vb2g3UzY1cnc1U0d2ZXljaWEwbFpUcHpILVFTV2tZZ3FmaWNnSjJsb2tpQVctNzMybzh1dVVUanplOWVDZ1FfaTlVcFpjOFVwemJqc3pvajRXMlhMbHM1bXlRdE9FWmtwWFJiMHBOeXFKN3VMNGQwbXUxMDd2QlRQeWdycEVBdlFFRzRfWW1mZDJuWERHX0lSVEt1YjZCVklDck9kaTFUb1hTcWYxaElqQUdGVm43RUZYVzdEaVNPTkJEQU9tUzV2ZW42bkI5ZjR4b2l3alJZ?oc=5",
+      "source": "Radio and Music",
+      "date": "2026-12-03T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "radioandmusic.com",
+      "id": "5ca85184bd9a",
+      "story": "2d739c4f6a91",
+      "spread": 3
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo Returns With ‘Naughty Gyal’, Starring Dhanashree Verma, Announces ISLAND VISION India Tour",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNODZHNHpaSUdrUXVpYkoxdTdneERvanBvVlp4YnBKMTdLZ29GMnNBR0VBR2tnTE01NS1EQ202YkFKb2pkeXN4SFpCcEF6Yk1PYVN4dS00UmpzcTMxRVlMU2ZwVkJoeWFVMmRZTVRBaDdFTFRSb2RLTWJBVERaTmlNdVdfTzRIZm5pSWxFcDNRNGlOYWVQcHBEbGQ0YUs?oc=5",
       "source": "MusiCulture",
@@ -233,7 +246,7 @@
       "domain": "peepingmoon.com",
       "id": "37ab8561b827",
       "story": "2d739c4f6a91",
-      "spread": 2
+      "spread": 3
     },
     {
       "type": "news",
@@ -246,7 +259,7 @@
       "domain": "msn.com",
       "id": "2d739c4f6a91",
       "story": "2d739c4f6a91",
-      "spread": 2,
+      "spread": 3,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -1127,19 +1140,6 @@
       "imageTried": true,
       "inspected": true,
       "ageMention": false
-    },
-    {
-      "type": "news",
-      "title": "I lost all my confidence: Arjun Kanungo after gaining 30kg post hip injury | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUdycjFVMmNONHNnVl9xZG5WTGhZVkk4Tm1tWFlCT1VINzRIcVpKSWhJOFNpM1pvSERHaHpPMV81WlY5SG1sZUNmaWY4MjJPWEhrQnJkQUNtSHA2bkpZUExkVjdxU2JMRnpYbUVWZF91NVRHRFEtV2I3ZG5hRWltWkZQZE83UmVRR3RyaUpVYXBfYzBQMWFwajZLZVpkWmxLZ09hT0JLZUVJZ3JiRnlFSGg1by13UnM1clA1TE5PR0xHdGxxVWctVEVfUmp2TUNDZ1dmTV9B0gHbAUFVX3lxTE5XTHJIaDhPbDR5X29MeDJocnFZU2JKbHNQRC1ZSkxzZUU0ckRYQkF4WWVtdUVhdml5ZGRZTV9hVHBBNXBlcHJDVmlUdFZIdnhPOEdfZk4wMDRvR3VPN3hseTd4b1dZMU5UTmJoTl9Ic2VQMTU0NU5wa1RQQWRsR256OVVUWFVhLXJLblJfanBvR0FxbGRmb1lidGM0bjc1YV94bU1zY085d1QyZ0NVMC04d2p5YUk4Vi1JVUhMZzcwUWNTYlFqbUZEd2dsUUNzOGVsWnRMc3hVVlNGWQ?oc=5",
-      "source": "Hindustan Times",
-      "date": "2024-11-17T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "3b21169e114b",
-      "story": "3b21169e114b",
-      "spread": 1
     },
     {
       "type": "news",

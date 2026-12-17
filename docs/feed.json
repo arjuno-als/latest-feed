@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-17T13:12:47.292Z",
-  "count": 323,
+  "updated": "2026-12-17T18:28:49.398Z",
+  "count": 325,
   "sources": {
     "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 90,
-    "google+Arjun Kanungo concert": 47,
-    "google+Arjun Kanungo interview": 50,
+    "google+Arjun Kanungo song": 92,
+    "google+Arjun Kanungo concert": 48,
+    "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 49,
-    "google-hi": 22,
+    "google+Arjun Kanungo new single": 50,
+    "google-hi": 21,
     "youtube": 15
   },
   "items": [
@@ -1140,6 +1140,19 @@
       "imageTried": true,
       "inspected": true,
       "ageMention": false
+    },
+    {
+      "type": "news",
+      "title": "I lost all my confidence: Arjun Kanungo after gaining 30kg post hip injury | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUdycjFVMmNONHNnVl9xZG5WTGhZVkk4Tm1tWFlCT1VINzRIcVpKSWhJOFNpM1pvSERHaHpPMV81WlY5SG1sZUNmaWY4MjJPWEhrQnJkQUNtSHA2bkpZUExkVjdxU2JMRnpYbUVWZF91NVRHRFEtV2I3ZG5hRWltWkZQZE83UmVRR3RyaUpVYXBfYzBQMWFwajZLZVpkWmxLZ09hT0JLZUVJZ3JiRnlFSGg1by13UnM1clA1TE5PR0xHdGxxVWctVEVfUmp2TUNDZ1dmTV9B0gHbAUFVX3lxTE5XTHJIaDhPbDR5X29MeDJocnFZU2JKbHNQRC1ZSkxzZUU0ckRYQkF4WWVtdUVhdml5ZGRZTV9hVHBBNXBlcHJDVmlUdFZIdnhPOEdfZk4wMDRvR3VPN3hseTd4b1dZMU5UTmJoTl9Ic2VQMTU0NU5wa1RQQWRsR256OVVUWFVhLXJLblJfanBvR0FxbGRmb1lidGM0bjc1YV94bU1zY085d1QyZ0NVMC04d2p5YUk4Vi1JVUhMZzcwUWNTYlFqbUZEd2dsUUNzOGVsWnRMc3hVVlNGWQ?oc=5",
+      "source": "Hindustan Times",
+      "date": "2024-11-17T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "3b21169e114b",
+      "story": "3b21169e114b",
+      "spread": 1
     },
     {
       "type": "news",
@@ -3215,6 +3228,19 @@
       "domain": "spotboye.com",
       "id": "d08759c922c2",
       "story": "d08759c922c2",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Wants OTT Platforms To Give Credit To Musicians While Using Songs",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX0gtOGc4Tzc1Z1F2Z2VwWkhnZEJYa3I4ZzB0SEhhbmNQTXJXTWpwTUlUV2hJVmp0UmRtQ3ltWjBlWm5acWQxTE9iM1h5SVNNMjMzYUtXa0NrU2ZnbENaTmlReWJZSEZsak9LYi1DVVN6d1hwV0pFSFZoWjUyS01rTEVyT3ZINGJzRHVjR3dpbzJ5ZEJzOTZudjRWb1BmM3k1LWZrOE1BUl83Q0Jo?oc=5",
+      "source": "Sacnilk",
+      "date": "2021-04-20T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "sacnilk.com",
+      "id": "41cfaaa2873e",
+      "story": "41cfaaa2873e",
       "spread": 1
     },
     {

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-18T16:17:02.256Z",
-  "count": 327,
+  "updated": "2026-12-18T20:37:57.821Z",
+  "count": 328,
   "sources": {
-    "bing": 10,
+    "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 90,
-    "google+Arjun Kanungo concert": 44,
+    "google+Arjun Kanungo song": 89,
+    "google+Arjun Kanungo concert": 43,
     "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 8,
     "google+Arjun Kanungo new single": 48,
-    "google-hi": 22,
+    "google-hi": 21,
     "youtube": 15
   },
   "items": [
@@ -33,7 +33,7 @@
       "url": "https://www.msn.com/en-in/news/other/arjun-kanungo-says-hip-injury-left-him-bedridden-for-8-months-and-forced-him-to-take-a-break-from-music-reveals-gaining-30-kg/ar-AA2jwolQ",
       "source": "Hindustan Times on MSN",
       "date": "2026-12-14T05:41:25.000Z",
-      "image": "",
+      "image": "http://www.bing.com/th?id=ONUT.W8HnRqQ5T82W_WREjdP1PA&pid=News&w=640&h=360&c=7",
       "via": "bing",
       "domain": "msn.com",
       "id": "ac22a5a0f91d",
@@ -3296,7 +3296,7 @@
       "domain": "awazthevoice.in",
       "id": "052480eb5653",
       "story": "052480eb5653",
-      "spread": 1
+      "spread": 2
     },
     {
       "type": "news",
@@ -3621,6 +3621,19 @@
       "domain": "archive.siasat.com",
       "id": "ed4da461ca4e",
       "story": "ed4da461ca4e",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo on ‘Radhe’: One can learn a lot from Salman Khan",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeGU4bkpoRnpUWFB2cFFOUDhVMGw0c3o5MXhVLTB2ZUV2SnJWLWV1Wm1aUVZNbWNZOHQ2SklOTEtaMldmUW90VlAtcHl1SDZLODhJRGdzaXN4bkI2MlpVLV9Tem5ZOWw2Q04zX1lvMnlTLXhLclZFek8wdW90cEx2MUZReXZhcXh2RFdLYTEzdkFXTG1KUEJKNjVKZk9KVFFtY3l0ZlVONjhaOE5SSWpBMU82VjA?oc=5",
+      "source": "Deccan Herald",
+      "date": "2020-07-13T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "deccanherald.com",
+      "id": "0f1447d6afbe",
+      "story": "0f1447d6afbe",
       "spread": 1
     },
     {

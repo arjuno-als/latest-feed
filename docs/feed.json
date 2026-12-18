@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T22:50:05.051Z",
-  "count": 325,
+  "updated": "2026-12-18T02:23:18.097Z",
+  "count": 326,
   "sources": {
     "bing": 11,
     "google": 100,
@@ -10,7 +10,7 @@
     "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 8,
     "google+Arjun Kanungo new single": 49,
-    "google-hi": 21,
+    "google-hi": 22,
     "youtube": 15
   },
   "items": [
@@ -1373,6 +1373,19 @@
       "domain": "news18.com",
       "id": "3502d4e0acb6",
       "story": "3502d4e0acb6",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Bollywood Roundup: Mohammed Zeeshan Ayyub, Arjun Kanungo, Anupam Kher, and more...",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnJCUldsQmVmQl9FakdEMUxUMTNVWGFkdGFwSm16cW92RzJaQzJmaTJIdE41RnFubmN5Qm5keDRWRGYzby12T1FHakxtazQ1c2JJVE1SOW1ZaE93OVl0WnU2VUxTMk82VVpxMVh5M1VGdVJJTVZuREdVeDc3S3IxQTg0eWdpcllpZi1Pb3M5ZzdVMGRUOHBYY2x5VUVPRDl2OVB2cURvbw?oc=5",
+      "source": "INDIA New England News",
+      "date": "2023-09-06T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indianewengland.com",
+      "id": "09d65eaad487",
+      "story": "09d65eaad487",
       "spread": 1
     },
     {

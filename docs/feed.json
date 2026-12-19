@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-19T00:33:05.781Z",
-  "count": 328,
+  "updated": "2026-12-19T06:17:05.693Z",
+  "count": 330,
   "sources": {
     "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 89,
-    "google+Arjun Kanungo concert": 42,
-    "google+Arjun Kanungo interview": 48,
+    "google+Arjun Kanungo song": 92,
+    "google+Arjun Kanungo concert": 41,
+    "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 8,
     "google+Arjun Kanungo new single": 48,
-    "google-hi": 22,
-    "youtube": 15
+    "google-hi": 21,
+    "youtube": "failed: HTTP 503"
   },
   "items": [
     {
@@ -935,6 +935,19 @@
       "domain": "indianexpress.com",
       "id": "f5634c205034",
       "story": "f5634c205034",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo leaves a weird comment on Ashish Chanchlani-Elli AvrRam’s pic; fans ask him to hesitate | Bollywood",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOdTFsaTNoZVVya2JOajNIMUh4VjlLZHQ5QUFRaFRSbl8wb1dFNWFRa3duYTJET0VsOGM1MlVXb2hOc0pxOHVMX1FqdzZRcEZROER0T2xvb0otSmFWMjY2SWIwWU4yMGpvWUw4T2J6MlVUMHVEQ2phcXJWbHdndVJGNEdOVWtwQzN2a0xzNl9IMEZ1MUsyQkJpaG1YTldWVGFrSDh6OTJFWTdUeTNpYmx1TVFrNmN5YjhDY2pRa29xZTdFTTlZZzdRNWYyRThvbXYtU1ZDXzNKY3JXUjFBb1lTTDBlNXEydlNWZnFGQmV1YnV2VmxRU1hQQ2UwTmVZQzlMRWlsclpTd2Q1TTBJMDBuLWhSVm1seW9XRjR4QUlB0gGjAkFVX3lxTFAwNVNpbGhWcmxSOEdmT25xdDUxN19MM3QxazhCclViSG0tSzdScVFKUTNTd05LWUxpVGhyTUUxc05XLXVXcWtlOFZaQmh3SmNWdjgtTzRuSmhCcW5RSXA1RnJ2Ql8tNE5pUGhkby1TRlJUNXlfNUJLMmJYZlRmaC1ON1BBSVRmYnowVDE2bzBtVnZmTVZKOGdINl9Xa1NCc1pSeVdTa1lhMUxpbGl1V3ZSc1lPSUhJX2U3bUxtLWpSU2RlbFdTUjRXS3pKVHIwcW1Ba3ZDTGQybFVuOTUxVHZ3QjNveFl4c25MSjM4ZlBjaUV6WWtaNllGdEYzUlM0cVVFa1NhdnhFckRMNldlMmc2eFNteUI2bkRJVVlOZ19yaFpGMA?oc=5",
+      "source": "Hindustan Times",
+      "date": "2025-07-13T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "fd4d54584d56",
+      "story": "fd4d54584d56",
       "spread": 1
     },
     {
@@ -3101,6 +3114,19 @@
       "domain": "tribuneindia.com",
       "id": "aef24f03cb3a",
       "story": "aef24f03cb3a",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Zing ropes in Arjun Kanungo for a special Indian-Korean music cover video for World Music Day",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS2ExblZqcmlYS2xoR3pHTzVTVTVOS0VRb2tTcmpHUHBpRWo2cHRlempWc3dMZnUzV3VSYjV4X1g4dkNOdTZIYTdkcWtZak1zUjlJR3BTYUllNmM4Y3JFVi16UVJhOGM4ZUwtaHFldUcxa2lsRjVhMjlBcDgzTHhyY1oyZFN1NlpKWUZ4NjZOemhXWHN4SXlJN2V0UHdaUGZxZ3UyWE9QLWpXNm1QWDVLeVRYT1REbFFQOWRzOXBsaHFabnM?oc=5",
+      "source": "afaqs!",
+      "date": "2021-06-21T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "afaqs.com",
+      "id": "3d2cf1ef943e",
+      "story": "3d2cf1ef943e",
       "spread": 1
     },
     {

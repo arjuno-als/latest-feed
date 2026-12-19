@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-19T12:32:36.490Z",
-  "count": 330,
+  "updated": "2026-12-19T17:39:58.548Z",
+  "count": 329,
   "sources": {
     "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 92,
-    "google+Arjun Kanungo concert": 40,
+    "google+Arjun Kanungo song": 93,
+    "google+Arjun Kanungo concert": 39,
     "google+Arjun Kanungo interview": 50,
-    "google+Arjun Kanungo Island Vision": 8,
+    "google+Arjun Kanungo Island Vision": 7,
     "google+Arjun Kanungo new single": 48,
     "google-hi": 21,
     "youtube": 15
@@ -1153,19 +1153,6 @@
       "imageTried": true,
       "inspected": true,
       "ageMention": false
-    },
-    {
-      "type": "news",
-      "title": "I lost all my confidence: Arjun Kanungo after gaining 30kg post hip injury | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUdycjFVMmNONHNnVl9xZG5WTGhZVkk4Tm1tWFlCT1VINzRIcVpKSWhJOFNpM1pvSERHaHpPMV81WlY5SG1sZUNmaWY4MjJPWEhrQnJkQUNtSHA2bkpZUExkVjdxU2JMRnpYbUVWZF91NVRHRFEtV2I3ZG5hRWltWkZQZE83UmVRR3RyaUpVYXBfYzBQMWFwajZLZVpkWmxLZ09hT0JLZUVJZ3JiRnlFSGg1by13UnM1clA1TE5PR0xHdGxxVWctVEVfUmp2TUNDZ1dmTV9B0gHbAUFVX3lxTE5XTHJIaDhPbDR5X29MeDJocnFZU2JKbHNQRC1ZSkxzZUU0ckRYQkF4WWVtdUVhdml5ZGRZTV9hVHBBNXBlcHJDVmlUdFZIdnhPOEdfZk4wMDRvR3VPN3hseTd4b1dZMU5UTmJoTl9Ic2VQMTU0NU5wa1RQQWRsR256OVVUWFVhLXJLblJfanBvR0FxbGRmb1lidGM0bjc1YV94bU1zY085d1QyZ0NVMC04d2p5YUk4Vi1JVUhMZzcwUWNTYlFqbUZEd2dsUUNzOGVsWnRMc3hVVlNGWQ?oc=5",
-      "source": "Hindustan Times",
-      "date": "2024-11-17T08:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "3b21169e114b",
-      "story": "3b21169e114b",
-      "spread": 1
     },
     {
       "type": "news",

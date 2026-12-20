@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-20T18:28:41.538Z",
-  "count": 329,
+  "updated": "2026-12-20T22:27:39.851Z",
+  "count": 330,
   "sources": {
-    "bing": 11,
+    "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 92,
-    "google+Arjun Kanungo concert": 36,
+    "google+Arjun Kanungo concert": 35,
     "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 8,
     "google+Arjun Kanungo new single": 47,
-    "google-hi": 21,
+    "google-hi": 22,
     "youtube": 15
   },
   "items": [
@@ -3478,6 +3478,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "4b70500cba6b",
       "story": "4b70500cba6b",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "शहनाज गिल का नया गाना 'वादा है' हुआ रिलीज, अर्जुन कानूनगो संग खूब जमी जोड़ी- देखें Video",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWG40VGJLU2tjcFZWZ2liX2wxSVdTa243WVVlcUVfX1lxVmtleVRrRjVOSVhLQ0s3ZEVyRlVxY09YNnZkaE5YWFRoU1NYcmZMemhGbDJIYkhhUGl3MGNoa2MwajVfR0laa01TVHk3SFhyd05KdUh2cE4xWnlRdzU5OHhxam1mSnlLUkMtQXhNMUhHbTMwU3oxVEItMDh6dHkxMERkcEQ0UzhqRXVnUFMwMlYxWVU0Nk0yX0VLdGdR?oc=5",
+      "source": "ndtv.in",
+      "date": "2020-11-08T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "ndtv.in",
+      "id": "28cc1c327af0",
+      "story": "28cc1c327af0",
       "spread": 1
     },
     {

@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21T08:59:15.617Z",
-  "count": 330,
+  "updated": "2026-12-21T19:02:08.092Z",
+  "count": 332,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 94,
+    "google+Arjun Kanungo song": 95,
     "google+Arjun Kanungo concert": 35,
     "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 8,
@@ -1059,6 +1059,19 @@
       "own": true,
       "domain": "youtube.com",
       "id": "b093d44ae92f"
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo's debut studio album 'Industry' features Indian version of Vaultboy's 'Everything Sucks'",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYnFKc0hXdXFaNmJpY2tnYnhINWRhdkRHOU16NW82SDBuUlRxc2t0ZkFaWXFheUxzVkNQTWxNeUtpUWt6MmcycjhvTXRWTHczRUEwMnVULXhLc1lnZF9tVU14RUppTGszeHJKZ0p2TEQ0ZGVYSDFDcHZiWVJKRnRiMG9xMk8yZ244T2ZnZFVhNTZVWXZOVS1aYjZKdmxscUNFOG5Qbi1STS1BYXl4UE5PamNnVVJzVWNYNVl2Tk83SXNxdEFZTXFUR3Fobl9Vdw?oc=5",
+      "source": "Kalinga TV",
+      "date": "2025-02-24T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "kalingatv.com",
+      "id": "0ed9d70a7661",
+      "story": "0ed9d70a7661",
+      "spread": 1
     },
     {
       "type": "news",
@@ -3309,7 +3322,7 @@
       "domain": "awazthevoice.in",
       "id": "052480eb5653",
       "story": "052480eb5653",
-      "spread": 2
+      "spread": 1
     },
     {
       "type": "news",
@@ -3673,6 +3686,19 @@
       "domain": "indianewengland.com",
       "id": "6ec786c81761",
       "story": "6ec786c81761",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo's views on remixes, his new single & role in Radhe: Exclusive",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORVpGUERCekhmVVhhN3FXTk1tTzk3Q0FaT21ORmY5bVFEUEc2M3laRW1pNEtQUEluMUhlZTNMZndxX2NSYlRPYnduRFRQR2xaRS1RVmY1R3pzZE1qLTZjNnYxTXRjNXNQT3pvQ2ZmQjRwNXNRZGlRcEp1b1h5S2VpQW5TR1VYR2VGTDdoa3laUVlMWXFmNjByTGhQeER0UQ?oc=5",
+      "source": "IBTimes India",
+      "date": "2020-06-27T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "ibtimes.co.in",
+      "id": "c7f88454beee",
+      "story": "c7f88454beee",
       "spread": 1
     },
     {

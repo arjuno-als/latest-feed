@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-22T01:29:18.732Z",
-  "count": 334,
+  "updated": "2026-12-22T08:58:35.710Z",
+  "count": 335,
   "sources": {
-    "bing": 11,
+    "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 97,
-    "google+Arjun Kanungo concert": 34,
+    "google+Arjun Kanungo song": 99,
+    "google+Arjun Kanungo concert": 33,
     "google+Arjun Kanungo interview": 49,
-    "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 48,
+    "google+Arjun Kanungo Island Vision": 7,
+    "google+Arjun Kanungo new single": 47,
     "google-hi": 23,
     "youtube": 15
   },
@@ -1524,8 +1524,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "87307c1bf1f2",
-      "story": "90e2dbfd04c0",
-      "spread": 2
+      "story": "36cbd629a0bd",
+      "spread": 3
     },
     {
       "type": "news",
@@ -1537,10 +1537,26 @@
       "via": "bing",
       "domain": "aninews.in",
       "id": "90e2dbfd04c0",
-      "story": "90e2dbfd04c0",
-      "spread": 2,
+      "story": "36cbd629a0bd",
+      "spread": 3,
       "imageTried": true,
       "inspected": true,
+      "ageMention": false
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo unveils first single 'Danger' from his highly anticipated album 'Industry 2'",
+      "url": "https://news.webindia123.com/news/Articles/Entertainment/20230705/4096066.html",
+      "source": "Webindia 123",
+      "date": "2023-07-05T00:40:00.000Z",
+      "image": "",
+      "via": "bing",
+      "domain": "news.webindia123.com",
+      "id": "36cbd629a0bd",
+      "story": "36cbd629a0bd",
+      "spread": 3,
+      "inspected": true,
+      "imageTried": true,
       "ageMention": false
     },
     {

@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-21T19:02:08.092Z",
-  "count": 332,
+  "updated": "2026-12-22T01:29:18.732Z",
+  "count": 334,
   "sources": {
-    "bing": 10,
+    "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 95,
-    "google+Arjun Kanungo concert": 35,
+    "google+Arjun Kanungo song": 97,
+    "google+Arjun Kanungo concert": 34,
     "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 47,
-    "google-hi": 22,
+    "google+Arjun Kanungo new single": 48,
+    "google-hi": 23,
     "youtube": 15
   },
   "items": [
@@ -3040,6 +3040,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo, Nikki Tamboli's song 'Dil Kisi Se' is all about love, loss and heartbreak",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVp4cDl0QkVYbFk0bnduX0JRbnRsQ3B0Um9pZTBBcXcyTGtTeHNJeHNfeG1hU0h5VnpwejlfNk04RmpTQnBvLTI5SklvdFlMcTNaZGRFMVZKbE82T2h4ZUlUMldoMEFqUVdFSUJrYnVVVkgzWThJLVQyeW1XX0NIejRVTEVBWkNqSmowdEw3Y3ZueDRTWWprZVdoS00yZ2FZdUlGd01VYTVzd1A2Vjk0VlVPUVBZUmdJYVI2WWZwR1QtQXRxQ2E0aENlOC0tUWsxMHhsMUpn0gHbAUFVX3lxTE9wSF9XOF9idGVJc0ZwUGtzOUFPVTBOSmFnUFlrRUpMNW93bkl6VmlsajFlNWlNc2d0cEI2VndxcG9FRXlJNGpKcFFEX0J4YlhsWERhOXpIY21GSGhjbEtPbzZJQVFWYTdjR2lVeU9oSC1ZaU1zLXZYWWdYZDRuMDRlTlVkWTByNi1hSDIweGNZZ1BhbmtmWVNzNlRqdnpIZElDWWp4VWFOc1R3WVJiTjJkMEpQcUdLMTRXUmZfdmVPOEo5VnRtcnNkZEV3d3VFZEpKZzJSeFhlc1M1bw?oc=5",
+      "source": "India TV News",
+      "date": "2021-09-09T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiatvnews.com",
+      "id": "93a7c77be61e",
+      "story": "93a7c77be61e",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Singer Arjun Kanungo demands better monetisation for virtual gigs amid the pandemic | Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQaWNDZGtXM3lwVElWTktaQ0w3dUlrR3dOd08tTjh1ZmNWVWxSRG1HUmNrWUxqNGZoSG0xWjVseERJTzlJWi1wVVZIQkFGV25CODJ4RkVpTEJWWkN5ZGctbmtMc0pwMm0wMTdIMDBjSkVSVzVoUV9BWVNLTDJ6ZzRkd0Y2c256NWVGMlFWTEdsb185T0xXRnpTOGF6ekpsUXMzUDZKdFZra2RRVnJFallBMTNGemVESWdhZFR1Wk81NWhLM2dGZENmRmNweTR0alV5UVdxdW0xVUxBTGpfT3pueUwzR1RLaU8tVTRB0gHwAUFVX3lxTE93bmdVRExNbXByTGc3RnBENWtpb0lqaExaOHFNcXJ4alpkZHdjZTdPOUJwWWlmcnZBVG10bFFBeTZWNGoyOWVaMGVmc1dPa0RZWTVqWkZOZFlzOUNjd1JENVBnWDB5bmRuNWM3SHA4alV2NDB3Qm9INjZocFhnLUZKZ1JGX0I4RHF4cVg5WnR1UFJ5c29FX1ZJRjA0Uko4VjVYOGFGMXkwQWFKdEhTcmZoNC1jMzlUMEJadlZyOTE4bzllN3VnODNPNW5CRGVuQWY4MVg3MDAxUjRwRWNNem1TS1RvNkdneW8wU09OUEktcA?oc=5",
       "source": "Hindustan Times",
@@ -3418,15 +3431,18 @@
     {
       "type": "news",
       "title": "Arjun Kanungo, Carla Dennis gave their relationship timer and space",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWxiX2RaZ1JlcUlQSzdPQWtBbzFIYWU5ZlVRRWtHOVBjbnpiV0xDVkpmN0RNdGJJdzRkRmQxakhERXRGSWp5ZjBhN3JEZzRLc3JJMU9hbmJtTmE4SzBqSzlBUFdPYjdpeVBwcFNXeHlpSVp5R2hJQW1vN1FFcFBWWVM1SjVTeDZzbUFmSFB2MER0aFcwYVNhYnBBS2tJM0lfMjd0aTZMS014RGFMd01lT0Vmbk0?oc=5",
-      "source": "Mid-Day",
-      "date": "2020-11-29T08:00:00.000Z",
-      "image": "",
-      "via": "google",
+      "url": "https://www.mid-day.com/sunday-mid-day/article/arjun-kanungo-carla-dennis-relationship-marriage-interview-23115201",
+      "source": "Mid Day",
+      "date": "2020-11-28T23:48:00.000Z",
+      "image": "https://images.mid-day.com/images/images/2020/nov/Love-comes-to-those-a_l.jpg",
+      "via": "bing",
       "domain": "mid-day.com",
-      "id": "895bbf5bb937",
-      "story": "895bbf5bb937",
-      "spread": 1
+      "id": "adad109f14f1",
+      "story": "adad109f14f1",
+      "spread": 1,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -3648,6 +3664,19 @@
       "id": "064839a8b57b",
       "story": "064839a8b57b",
       "spread": 4
+    },
+    {
+      "type": "news",
+      "title": "La La La | Reprise Version ft. Arjun Kanungo | Ak As Khurana | Neha Kakkar",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE02cFRWNjN5cS13ZlB6ZEhyazBZQkVXRkdEenlQYjBxNG45bGZSU3EtWXB3bGtGMEMyUE9tRTdBcFVyQQ?oc=5",
+      "source": "YouTube",
+      "date": "2020-10-11T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "youtu.be",
+      "id": "94be5ddbe84a",
+      "story": "94be5ddbe84a",
+      "spread": 1
     },
     {
       "type": "news",

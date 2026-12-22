@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-22T08:58:35.710Z",
+  "updated": "2026-12-22T16:50:51.001Z",
   "count": 335,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 99,
+    "google+Arjun Kanungo song": 100,
     "google+Arjun Kanungo concert": 33,
     "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 7,
-    "google+Arjun Kanungo new single": 47,
-    "google-hi": 23,
+    "google+Arjun Kanungo new single": 48,
+    "google-hi": 24,
     "youtube": 15
   },
   "items": [
@@ -1596,19 +1596,6 @@
       "domain": "hindustantimes.com",
       "id": "b3c1cc987709",
       "story": "b3c1cc987709",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: After a songs becomes a hit, music labels tell us replicate it, which is insulting | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZFpkanQ0NFFadEp0Yk1HeWdjWHd3MTV6cTVxRVUza0tVb2NqNkFJMzdRNDFkUGJxa2tsLWlTV3d6TC1LYTRfeEt1ZnZZbFcxNWdUMWpnVnltYmJzR1FCXzlFemowc3h0cE10ODdVbFl4a0JSWVk1MEpWZGx5OVRGd1p2akxuNV91TmVYNzZRaEdUeW1JaWN4SVpBV0tnaTVZcjlTc2NXcVFiTWFENUtXZGhWV1BRZmtlMDBmMTIzYlhSRlVQM251bU9nWk9JaEFlcFdOMjRPOWNJc2FpckJMRGhLTk5vMzBHZDFfbHVOS2JqZWlicEMySjFFWDBjSlJRXy1uTExQa9IBjAJBVV95cUxNaV9oRDNkRjN6NVFQQUNtc1BjcHI3eEdhX0hkUUNuQ2Y0Ni1EWklzei1wLXBqSndibWVvYTdUVTZVLUlKNHMyV3BkcVkwRU95eUx6QmVKRDNjdmpJNmczNzFaN29XUVdqM25wSzhYaWhqN0xwaG96eWl2QlBocm5Fdi1SdW5FeGVHUHFHbndja2NjbnNZQzZQcGdoNjRRLVItM2k4dFVNWFc0Vmx6djNoTkxlSzlOLU5HZHJGX0U4SzZoR05PUkJFUld0V1h2cFpNY2lwcTh4a3ZZN2JkMEJ2Zmt3MGZabDQ1TTB5cHUzS3E2SmtkbzVlWFNxMnlHY2JWb3VuV2dRRXBYYjJl?oc=5",
-      "source": "Hindustan Times",
-      "date": "2023-04-10T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "73efff0f9cec",
-      "story": "73efff0f9cec",
       "spread": 1
     },
     {
@@ -3208,6 +3195,19 @@
       "domain": "indiatvnews.com",
       "id": "b4e5f37e3d7d",
       "story": "b4e5f37e3d7d",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Ankur Tewari, KrSna, DIVINE, Arjun Kanungo and others come together for an online music festival",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMWNpbTNpV2hmRlRRN0NEYmVlWUhqT3Y2dlFyU3U3ZWJyVVgwVTZKVHRxLXd3Z05CN2VzV043LUwyNmNOcnRmUU1pYVduOXBpR2UtNVh0bWFESE5sdWxnSGg0WUtWNXJwOGNieFVsMkhhUEp1eWVValpPQ21TYU1zM3REWk9zZGxheVF1ckQ0MHJYN0w3ZjFGSnZWUlg0R05ENmlreUNJZVJtOUprMEdTaUFJa2dHTzNRcGdVWnJWNDhFdlhSczBRdlNrVlBmb1p0d1N3NWp5N3UyVmcwOFQ5NXN2NGpwenJtYVROZnFfV3FiQdIB_wFBVV95cUxOTWNUM2hWZU1mbjNyNm1qWTM5blkyeE9Kb3V1RDE0YTdfeHRNMGpIbXh2WGQyckdlVzRiZHdmUHBwcUVZbkM0Ukk0WThYNXBzYUNRYV9iTDVpNjFhOHNsWndxcU1rRUVEWlVsdnZ1ZURuU0V1cEFIbE1PWDRyNldJNEdVeXMwc3pveW1TOFVOZ3BRYkJUblBKdlFrNFFLYTVYbUQ2TlRlcmFGN2s2U3FKV1JRQlB6RDFYci1mVHZMamZlX2U4U3hGRXVkT3pNZ0hMUkhEc1J2OGJiOG1CSmc2SjJpNDZ0MXdNNTBZc0tjSkRQVGJZN2JjTEhxVFRBc1E?oc=5",
+      "source": "IndulgExpress",
+      "date": "2021-05-21T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indulgexpress.com",
+      "id": "435189e3048c",
+      "story": "435189e3048c",
       "spread": 1
     },
     {

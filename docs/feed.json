@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-23T10:10:58.569Z",
-  "count": 334,
+  "updated": "2026-12-23T17:22:58.357Z",
+  "count": 337,
   "sources": {
-    "bing": 11,
+    "bing": 12,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 30,
+    "google+Arjun Kanungo concert": 29,
     "google+Arjun Kanungo interview": 49,
     "google+Arjun Kanungo Island Vision": 8,
     "google+Arjun Kanungo new single": 47,
@@ -1600,6 +1600,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo: After a songs becomes a hit, music labels tell us replicate it, which is insulting | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZFpkanQ0NFFadEp0Yk1HeWdjWHd3MTV6cTVxRVUza0tVb2NqNkFJMzdRNDFkUGJxa2tsLWlTV3d6TC1LYTRfeEt1ZnZZbFcxNWdUMWpnVnltYmJzR1FCXzlFemowc3h0cE10ODdVbFl4a0JSWVk1MEpWZGx5OVRGd1p2akxuNV91TmVYNzZRaEdUeW1JaWN4SVpBV0tnaTVZcjlTc2NXcVFiTWFENUtXZGhWV1BRZmtlMDBmMTIzYlhSRlVQM251bU9nWk9JaEFlcFdOMjRPOWNJc2FpckJMRGhLTk5vMzBHZDFfbHVOS2JqZWlicEMySjFFWDBjSlJRXy1uTExQa9IBjAJBVV95cUxNaV9oRDNkRjN6NVFQQUNtc1BjcHI3eEdhX0hkUUNuQ2Y0Ni1EWklzei1wLXBqSndibWVvYTdUVTZVLUlKNHMyV3BkcVkwRU95eUx6QmVKRDNjdmpJNmczNzFaN29XUVdqM25wSzhYaWhqN0xwaG96eWl2QlBocm5Fdi1SdW5FeGVHUHFHbndja2NjbnNZQzZQcGdoNjRRLVItM2k4dFVNWFc0Vmx6djNoTkxlSzlOLU5HZHJGX0U4SzZoR05PUkJFUld0V1h2cFpNY2lwcTh4a3ZZN2JkMEJ2Zmt3MGZabDQ1TTB5cHUzS3E2SmtkbzVlWFNxMnlHY2JWb3VuV2dRRXBYYjJl?oc=5",
+      "source": "Hindustan Times",
+      "date": "2023-04-10T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "73efff0f9cec",
+      "story": "73efff0f9cec",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Kolkata knows what good music is: Arjun Kanungo",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmgzd1JqVFdOQXh1c1BMT1NYNk9HM0k0M3FkYUNSQjk0aWZwZUVCZDBSQlYtNUpBYWJQQzBxZEtOOWlLVFViSlFZSVBvSDRIaGlPTmM5OHB2Y2l2eDZvT0xROW9JZXRySVczeDNEMm9rTUdxdkdjeXREaVhXYkVwbEFocEQ1M1ZYU2VOc3h3cFFfb3Vzb3V1X1hMZGR5ZVIwSXJxWGxnUEVGRzRsbVNUdVM3OWdEaXlmdkFIY3FndWoxRjFmeEhJ0gHMAUFVX3lxTE05eFhIN3pPR1Jub3dzZEJscHJXWjN3RVExNVh6RzJ1VS0tdXN3NThvOGw1MXVpdUY4U19lUzZyNGpFMzFZay1XejVmVDJ3S0NFTUpVRkpmRlBwSDBnY3loYnhfWnZ1UktZUGY5YlFPVWo5NWluOHBIcjVTMXhaLUs2ZTdUWktQemZRQ2JJWjVMSHZzdFFURXNJTEplSlhkYXVSZ0REUlR0X3VvOEJLVVZWeUNtd0kwbnVhSjl3QjgtcUpnT0M1MmExQVNTaw?oc=5",
       "source": "The Times of India",
@@ -1661,6 +1674,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "6c15a5682386",
       "story": "6c15a5682386",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Baaki Baatein Peene Baad is the one song that changed me, says Arjun Kanungo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXd4SFBxWVd1VnJZSUtSWUVBRTdwUW5QNU1kQUNOMXkyNUJDeUtUMHh5dll5YWhocUJnR3FqWFZwR0Z0aEVnci01REk4RktybGV6YXZXQnJmOWd0c2VIODZfWHZRQ2EwZFFBR2h0cW41bjQ4WUs4QWZpZWVDRTlhak9sMWlQRFlzaGhvV2JxN0pxbHg1aWJjQlhFczhzX0FWNDJtOW5uRnJlYU4xby1tLVFVcm41ZU1pVmfSAb8BQVVfeXFMUGVydWIxRkF0Y2NqaGxzWl80Tjh6c3NUNF8xYVpGTUJRYlQ2UGxqTnVncVZ4YVVHQjJfYmhxdFNsQkVBSU1kMXhkV0FnWlhzRzBpdjVMcXc0bDc4OXd6Y0Vpb2ktUXhRMUVjcllwaUIyTHpIaTloMjRoWlZDZFZzMVhpV1pCOURyRlpBTnZOalgxSzc4MmxBQUo4ODFLNHo3cG1ob2VlbktTQXdCUVE2YlQ4MW5WTVRnUXBLRlB3RXc?oc=5",
+      "source": "Free Press Journal",
+      "date": "2022-11-05T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "freepressjournal.in",
+      "id": "4befbb0efcf2",
+      "story": "4befbb0efcf2",
       "spread": 1
     },
     {
@@ -1857,16 +1883,19 @@
     },
     {
       "type": "news",
-      "title": "Arjun Kanungo, Carla Dennis cry on seeing each other in fresh, beautiful pics from wedding. See here | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaHVKZTJNTlR0NVFiRVJ4M0FFVzBwZ2lTOURrOWMxVm1rT2swWHNQQ2toZVFMYnVZbk0zcUt5Mmg5R20ybWpnZnRLUldZLW15MEJqNmhkS1ZIMXpWY0xjYllsTjZfazg3QXNHa3ZxMUQ5X3IyUkRNeGNoTlVhSUp0cFdMeXp6Zk9Ycm5fY2xrdkI5RGNpWmZLdjc2eU9JWDRCa3BaM2EtOEpFZ0FwcENQVExWOHNKNl9rY2pGWVk1QU13akxuNS0xV2lQbWhxMUtUQzZsbTRHaGJrUVd2S0M1T9IB5gFBVV95cUxOMkVNWmh5ZHFSX3RZR2JSRVBLSkk0TGtPek9nQjBYdU5iMzlEdzJpNkZzcXpxNTRFYnpPbjdCSkxtcXd5Q19lZDBscVJEdUtKcnhYT1RseDdUOTNBN2hfQVZMM3FkN1U5blZ6cmtYdjJYTGZHUk1FZVBZRzV1UWtnYkVkNlNQaWE1bWZOdWJGVUJIODRoLWFfR2JTOFYzT1lHN3ppcHFiaXphaGt4N2ROMXk3akxNT1VuaEhXeV9xSU5lazdxOHl6VG5mSFpILXh2UW9YS0lOQnM5OWdqdnlmQ0FaZGxyUQ?oc=5",
+      "title": "Arjun Kanungo, Carla Dennis cry on seeing each other in fresh, beautiful pics from wedding. See here",
+      "url": "https://www.hindustantimes.com/entertainment/music/arjun-kanungo-carla-dennis-cry-on-seeing-each-other-in-these-beautiful-pics-101660480048573.html",
       "source": "Hindustan Times",
-      "date": "2022-08-14T07:00:00.000Z",
-      "image": "",
-      "via": "google",
+      "date": "2022-08-14T05:48:00.000Z",
+      "image": "https://images.hindustantimes.com/img/2022/08/14/1600x900/arjun_kanungo_1660480043568_1660480043707_1660480043707.jpg",
+      "via": "bing",
       "domain": "hindustantimes.com",
-      "id": "40a4987268a7",
+      "id": "015b876f0143",
       "story": "a9357d4a0885",
-      "spread": 22
+      "spread": 22,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -1897,15 +1926,17 @@
     {
       "type": "news",
       "title": "Arjun Kanungo And Carla Dennis' \"First Night Out As Mr and Mrs\". See Pics",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ01ld3FkNlN3ejQ5RVY0R29fOFJfclJmUGl6a1gzekFkUWdGWUpsQWhCWC1WcEdhR21RRm9Rd3ZUVWwwbzZIbktUblpfeklRZnl2TVlKV3hCZnBlV3VibmNuYUtEUW95a0ZkVDI4cnJJdnFpZk9TYlQ0ZU1ncGdwWEZuczJmd25wbHdyYUJzODU0MHhRbmJ1ZkM2Vm9aNEVCdXJaQjZReTJHSUZsT0p6ajJjd2tUQVRvc3o2RDhRTjNRSVlwSXpTQncwNWpXTmZEMVZmQTJXX0dpdzVNRmk5amxn?oc=5",
+      "url": "https://www.ndtv.com/entertainment/arjun-kanungo-shares-love-filled-pictures-with-wife-carla-dennis-from-their-first-night-out-as-mr-and-mrs-3250889",
       "source": "NDTV",
-      "date": "2022-08-13T07:00:00.000Z",
+      "date": "2022-08-12T22:04:00.000Z",
       "image": "",
-      "via": "google",
+      "via": "bing",
       "domain": "ndtv.com",
-      "id": "7f1440e46663",
+      "id": "2b28e8165a4b",
       "story": "a9357d4a0885",
-      "spread": 22
+      "spread": 22,
+      "inspected": true,
+      "imageTried": true
     },
     {
       "type": "news",
@@ -2013,19 +2044,6 @@
     },
     {
       "type": "news",
-      "title": "Arjun Kanungo and his wife Carla Dennis host wedding reception, here's what the couple wore. All pics, video inside | Fashion Trends",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZVVfM1AyNHRSWUJ3MGNkR1ZodmR2aVNPT3VXOUpRaDRjZVVnSzk1Snl6OVJSRDJZREtWYkphanBteHMwNElRdDF1OE4tZmVKN21hT25rSDVMZEM4Q2RSME1BYUJSd3lZZjMyejRhT0Z6Q3JrSFlNeU9pLW1QUFRRM3doQUVxU2tReTdLc2h2bVBTcjNjUGRGSVV0anpma2R3Vm05VTNUcEhoVzhVeEpyOG94al9qVlpTM09rNUU0T0kzTGJpYkdMOHpCeGxib1JFMVpWNThPbjlaWEI4MnpGTWdRVDlXR0xnUnhGSER0OWdqZ09QRHp0T1l0TE9kR2tuWmdpZG5OZXZMNnQ3S2tR0gGUAkFVX3lxTE5zWi1yZWl0QTQ1ZEY0NnM4UjNONjBWd3k1a3NnMDFkVFBZbTB6SmFqQTVhNDNWUHZTMnZLS3NoUm5oMEU1YVI0Vzc1RnpiSUd0V2xpR0IxMWp6WDhOTE9pbFZmR3ppaXlxMW94TFZ5OUJzb2ZuaVdndHBmTXlvTUNnQW5nc3o0OVlNV3BFVjlmSEx0ZEpLR3B6aTF2QVJXTzZNcFF0T241TVhkaXd5VVZKSGNveGhLRTcyeW1IX0JKV095bU1xZ1FUVnRLUmJxYnZqV0dWX1RYNzI2VTREa2FIOGdWSjNHWnpaX3E3SDRPOGJvbUo0TUF2bFdrNzVhamlreDliTk9jeWp6VFl4SkEzQVk0RA?oc=5",
-      "source": "Hindustan Times",
-      "date": "2022-08-12T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "49324f104285",
-      "story": "a9357d4a0885",
-      "spread": 22
-    },
-    {
-      "type": "news",
       "title": "Arjun Kanungo and Carla Dennis wedding reception: Sussanne Khan and boyfriend Arslan Goni make stylish entry | Bollywood",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNjNuZGFhQTNTT1ZnOUx5Z1FNSHRYc1c0cVphZ295UmtFSmpTdk1iWnc4OFp1MXBUdUNMSHMzdi1DcU9Eb1JVUHlQZl9BblNsYllNeGo2Z0tra3p3enNUVmJ3bnp4TWNBVEFGUExLT3dzZ2pwZGdOMDF2SWV2WFJZanZvSnR5dDkzc3NycjFCYXh2Y3lTdVRTXy1DTXNzMlNIVlVkUnlCcDNrWFd5djlzWVFVT19UYlktMmItOE45Ty1vZzVqYkZNVUR4Sml3R1EtNVhQMUlnUmZUdFk4OVVLUkg0cGdyVTDSAewBQVVfeXFMT25WUFhfQWVaWGI2SnZLZk5FZjBKd3VyZ0ZVT052cXZaakF3eVlSWk0zOEwxSl9xcGpSM3A4VjBybU1qVGdadldrSFEtZF9fUHNVZl9KeWRacnR5Y3pLd3R2bjZsZmR1eDFXWXBJZVE1UXlFbGZOdHpNVW9PNWxZWHVQbjlEcVFOV3g3cE1xd3ZQcXA5RXY1WUNHdURYMzFyel9sS0tNNTNXMFoyUmJfTnByc1AxWHg0V3VFeEVOVjdod1pMZ1JGWFJ2TG53QlRMYUM4R25PMTZQMWlCLVBmVHUzYjdpaDl1YVMtZ1A?oc=5",
       "source": "Hindustan Times",
@@ -2062,6 +2080,38 @@
       "id": "8dbaaa89b883",
       "story": "a9357d4a0885",
       "spread": 22
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo and Carla Dennis look classy as they make their first public appearance as husband and wife",
+      "url": "https://www.bollywoodbubble.com/bollywood-news/arjun-kanungo-carla-dennis-make-their-first-public-appearance-as-husband-and-wife",
+      "source": "Bollywood Bubble",
+      "date": "2022-08-12T04:18:00.000Z",
+      "image": "https://cdn.bollywoodbubble.com/wp-content/uploads/2022/08/Arjun-Kanungo-and-Carla-Dennis-make-their-first-public-appearance-as-husband-and-wife.jpg",
+      "via": "bing",
+      "domain": "bollywoodbubble.com",
+      "id": "643b7da14f96",
+      "story": "a9357d4a0885",
+      "spread": 22,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo and his wife Carla Dennis host wedding reception, here's what the couple wore. All pics, video inside",
+      "url": "https://www.hindustantimes.com/lifestyle/fashion/arjun-kanungo-and-his-wife-carla-dennis-host-wedding-reception-here-s-what-the-couple-wore-all-pics-video-inside-101660282305274.html",
+      "source": "Hindustan Times",
+      "date": "2022-08-11T22:39:00.000Z",
+      "image": "https://images.hindustantimes.com/img/2022/08/12/1600x900/Arjun_Kanungo_Carla_Dennis_1660282457229_1660282461924_1660282461924.jpg",
+      "via": "bing",
+      "domain": "hindustantimes.com",
+      "id": "70e2ebb4aaf0",
+      "story": "a9357d4a0885",
+      "spread": 22,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -3338,7 +3388,7 @@
       "domain": "awazthevoice.in",
       "id": "052480eb5653",
       "story": "052480eb5653",
-      "spread": 2
+      "spread": 1
     },
     {
       "type": "news",

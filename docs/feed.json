@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-23T02:26:26.034Z",
-  "count": 336,
+  "updated": "2026-12-23T10:10:58.569Z",
+  "count": 334,
   "sources": {
     "bing": 11,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 31,
+    "google+Arjun Kanungo concert": 30,
     "google+Arjun Kanungo interview": 49,
-    "google+Arjun Kanungo Island Vision": 7,
+    "google+Arjun Kanungo Island Vision": 8,
     "google+Arjun Kanungo new single": 47,
-    "google-hi": 23,
+    "google-hi": 25,
     "youtube": 15
   },
   "items": [
@@ -1600,19 +1600,6 @@
     },
     {
       "type": "news",
-      "title": "Arjun Kanungo: After a songs becomes a hit, music labels tell us replicate it, which is insulting | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZFpkanQ0NFFadEp0Yk1HeWdjWHd3MTV6cTVxRVUza0tVb2NqNkFJMzdRNDFkUGJxa2tsLWlTV3d6TC1LYTRfeEt1ZnZZbFcxNWdUMWpnVnltYmJzR1FCXzlFemowc3h0cE10ODdVbFl4a0JSWVk1MEpWZGx5OVRGd1p2akxuNV91TmVYNzZRaEdUeW1JaWN4SVpBV0tnaTVZcjlTc2NXcVFiTWFENUtXZGhWV1BRZmtlMDBmMTIzYlhSRlVQM251bU9nWk9JaEFlcFdOMjRPOWNJc2FpckJMRGhLTk5vMzBHZDFfbHVOS2JqZWlicEMySjFFWDBjSlJRXy1uTExQa9IBjAJBVV95cUxNaV9oRDNkRjN6NVFQQUNtc1BjcHI3eEdhX0hkUUNuQ2Y0Ni1EWklzei1wLXBqSndibWVvYTdUVTZVLUlKNHMyV3BkcVkwRU95eUx6QmVKRDNjdmpJNmczNzFaN29XUVdqM25wSzhYaWhqN0xwaG96eWl2QlBocm5Fdi1SdW5FeGVHUHFHbndja2NjbnNZQzZQcGdoNjRRLVItM2k4dFVNWFc0Vmx6djNoTkxlSzlOLU5HZHJGX0U4SzZoR05PUkJFUld0V1h2cFpNY2lwcTh4a3ZZN2JkMEJ2Zmt3MGZabDQ1TTB5cHUzS3E2SmtkbzVlWFNxMnlHY2JWb3VuV2dRRXBYYjJl?oc=5",
-      "source": "Hindustan Times",
-      "date": "2023-04-10T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "73efff0f9cec",
-      "story": "73efff0f9cec",
-      "spread": 1
-    },
-    {
-      "type": "news",
       "title": "Kolkata knows what good music is: Arjun Kanungo",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcmgzd1JqVFdOQXh1c1BMT1NYNk9HM0k0M3FkYUNSQjk0aWZwZUVCZDBSQlYtNUpBYWJQQzBxZEtOOWlLVFViSlFZSVBvSDRIaGlPTmM5OHB2Y2l2eDZvT0xROW9JZXRySVczeDNEMm9rTUdxdkdjeXREaVhXYkVwbEFocEQ1M1ZYU2VOc3h3cFFfb3Vzb3V1X1hMZGR5ZVIwSXJxWGxnUEVGRzRsbVNUdVM3OWdEaXlmdkFIY3FndWoxRjFmeEhJ0gHMAUFVX3lxTE05eFhIN3pPR1Jub3dzZEJscHJXWjN3RVExNVh6RzJ1VS0tdXN3NThvOGw1MXVpdUY4U19lUzZyNGpFMzFZay1XejVmVDJ3S0NFTUpVRkpmRlBwSDBnY3loYnhfWnZ1UktZUGY5YlFPVWo5NWluOHBIcjVTMXhaLUs2ZTdUWktQemZRQ2JJWjVMSHZzdFFURXNJTEplSlhkYXVSZ0REUlR0X3VvOEJLVVZWeUNtd0kwbnVhSjl3QjgtcUpnT0M1MmExQVNTaw?oc=5",
       "source": "The Times of India",
@@ -1674,19 +1661,6 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "6c15a5682386",
       "story": "6c15a5682386",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Baaki Baatein Peene Baad is the one song that changed me, says Arjun Kanungo",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXd4SFBxWVd1VnJZSUtSWUVBRTdwUW5QNU1kQUNOMXkyNUJDeUtUMHh5dll5YWhocUJnR3FqWFZwR0Z0aEVnci01REk4RktybGV6YXZXQnJmOWd0c2VIODZfWHZRQ2EwZFFBR2h0cW41bjQ4WUs4QWZpZWVDRTlhak9sMWlQRFlzaGhvV2JxN0pxbHg1aWJjQlhFczhzX0FWNDJtOW5uRnJlYU4xby1tLVFVcm41ZU1pVmfSAb8BQVVfeXFMUGVydWIxRkF0Y2NqaGxzWl80Tjh6c3NUNF8xYVpGTUJRYlQ2UGxqTnVncVZ4YVVHQjJfYmhxdFNsQkVBSU1kMXhkV0FnWlhzRzBpdjVMcXc0bDc4OXd6Y0Vpb2ktUXhRMUVjcllwaUIyTHpIaTloMjRoWlZDZFZzMVhpV1pCOURyRlpBTnZOalgxSzc4MmxBQUo4ODFLNHo3cG1ob2VlbktTQXdCUVE2YlQ4MW5WTVRnUXBLRlB3RXc?oc=5",
-      "source": "Free Press Journal",
-      "date": "2022-11-05T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "freepressjournal.in",
-      "id": "4befbb0efcf2",
-      "story": "4befbb0efcf2",
       "spread": 1
     },
     {
@@ -3364,7 +3338,7 @@
       "domain": "awazthevoice.in",
       "id": "052480eb5653",
       "story": "052480eb5653",
-      "spread": 1
+      "spread": 2
     },
     {
       "type": "news",

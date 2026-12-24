@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-24T11:32:51.386Z",
-  "count": 338,
+  "updated": "2026-12-24T18:47:43.991Z",
+  "count": 340,
   "sources": {
     "bing": 12,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 29,
-    "google+Arjun Kanungo interview": 49,
+    "google+Arjun Kanungo concert": 27,
+    "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 9,
-    "google+Arjun Kanungo new single": 53,
+    "google+Arjun Kanungo new single": 51,
     "google-hi": 25,
     "youtube": 15
   },
@@ -1907,7 +1907,7 @@
       "domain": "hindustantimes.com",
       "id": "015b876f0143",
       "story": "a9357d4a0885",
-      "spread": 21,
+      "spread": 23,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -1923,7 +1923,7 @@
       "domain": "newindianexpress.com",
       "id": "6f3e0a9f7fbc",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -1964,7 +1964,7 @@
       "domain": "mid-day.com",
       "id": "d3f707a2eea4",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -1977,7 +1977,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "d4264366fff5",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -1990,7 +1990,7 @@
       "domain": "indianexpress.com",
       "id": "27f89978e259",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2003,7 +2003,7 @@
       "domain": "indiatoday.in",
       "id": "5560ee00c01e",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2016,7 +2016,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "9d6047702fa0",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2029,7 +2029,7 @@
       "domain": "abplive.com",
       "id": "32f55b9e60e7",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2042,7 +2042,7 @@
       "domain": "indiatoday.in",
       "id": "311dda8113e1",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2055,7 +2055,7 @@
       "domain": "hindustantimes.com",
       "id": "2a8eceb1ecda",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2068,7 +2068,7 @@
       "domain": "news18.com",
       "id": "7abf0e06c00c",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2081,7 +2081,7 @@
       "domain": "gulfnews.com",
       "id": "8dbaaa89b883",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2110,7 +2110,7 @@
       "domain": "ndtv.com",
       "id": "47059af2e60b",
       "story": "a9357d4a0885",
-      "spread": 21,
+      "spread": 23,
       "inspected": true,
       "imageTried": true
     },
@@ -2125,7 +2125,23 @@
       "domain": "india.com",
       "id": "f65cf9b06d65",
       "story": "a9357d4a0885",
-      "spread": 21,
+      "spread": 23,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo ties the knot with Carla Dennis; inside pictures from wedding festivities go viral",
+      "url": "https://photogallery.indiatimes.com/celebs/music/arjun-kanungo-ties-the-knot-with-carla-dennis-inside-pictures-from-wedding-festivities-go-viral/articleshow/93493477.cms",
+      "source": "Indiatimes",
+      "date": "2022-08-11T22:43:00.000Z",
+      "image": "https://static.toiimg.com/photo/93493616.cms",
+      "via": "bing",
+      "domain": "photogallery.indiatimes.com",
+      "id": "98a7c813f9ff",
+      "story": "a9357d4a0885",
+      "spread": 23,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2141,7 +2157,7 @@
       "domain": "hindustantimes.com",
       "id": "70e2ebb4aaf0",
       "story": "a9357d4a0885",
-      "spread": 21,
+      "spread": 23,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2161,6 +2177,21 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo, Carla Dennis' wedding was all about kisses, tears & laughter; see pics",
+      "url": "https://www.indiatvnews.com/entertainment/celebrities/arjun-kanungo-carla-dennis-wedding-was-all-about-kisses-tears-laughter-see-pics-celeb-reactions-2022-08-11-799252",
+      "source": "India TV",
+      "date": "2022-08-11T07:00:00.000Z",
+      "image": "",
+      "via": "bing",
+      "domain": "indiatvnews.com",
+      "id": "a9b16e75663e",
+      "story": "a9357d4a0885",
+      "spread": 23,
+      "inspected": true,
+      "imageTried": true
+    },
+    {
+      "type": "news",
       "title": "Exclusive! Know why there were two female priests at Arjun Kanungo and Carla Dennis’s wedding ceremony",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMm5KLXhNN1NZWUR2TFFmd3ZXTWVPX0U1bkg5WC1MeTFHUnNzMkNmeU5QdHhZWUhCNHo1SVdHN1pVYUxrQXRPRk52VHVQeUs4LVo3OW1LYXV5UGxKVEJxRjFXek5qQ3hjUUZEZy05azJzdEhnWDNTN3lPRVBvTmd0ZWgxYjViRTZ2WWRodGNLbDVvYlRsOEVuamZNRHoyY0pqcE9wNkJTbEVoU0doX2RCSGJYX0hxZVZpdTBIQVZPZWwtSWZtNjhRMkRJUFFQbjh6bERkeXRKWVNneVNBYVl6aXlfYm5MeDFKVXlZS1dCNzhuMGppOGR4MlhZaHd1X1pSTllWaW9QUU93YUx6UUE1TUVXbDRoTDlINlNpMjVGSnhSd9IBpwJBVV95cUxNU0tXd3R2bjg2Ui1Vc2FhaFpEbTdiaGJqRzdJOElJOGQySFdleV8zM09Za0RkeHh6RDZud2JnRENrZk1PejBfTzl1b19CN05nVWhkdTdxMUdGU0Q1QnFfVC1JWGtGX2ZuOUNQWENPZzA2VzFxUlhCOWswUG5VOHBwcUYtUExxa0RaRHpLQWhrUEFSdjllWFg4V3NKNld5LUdVMEJrbU9BOFZCaW00Tk0zcnJvMW9hRkV1ZnVQNEpQT0lhWG9vYWp4YlA0Ny1Ub0JoRHJpQl9zdjZlRWVMUngtNDE5QUlnY3kyUl9oTXF0Sjg1d1hhdkc0MFlVV0E2N0pQd0MwQzlKOThWMGFTYnpOZm9sQUJxZ2NmUi1rVnBFalBuNFVsQTA4?oc=5",
       "source": "The Times of India",
@@ -2170,7 +2201,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "60ca8621a981",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2183,7 +2214,7 @@
       "domain": "indianexpress.com",
       "id": "33d624abe1ee",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2196,7 +2227,7 @@
       "domain": "theprint.in",
       "id": "6787e33a5eb5",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2209,7 +2240,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "4944fe6de8b4",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2222,7 +2253,7 @@
       "domain": "aninews.in",
       "id": "ed598cc26205",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2235,7 +2266,7 @@
       "domain": "indiatoday.in",
       "id": "1576e03164b9",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2248,7 +2279,7 @@
       "domain": "lifestyleasia.com",
       "id": "cbd58e7664f9",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2261,7 +2292,7 @@
       "domain": "navbharattimes.indiatimes.com",
       "id": "9c40dce16480",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2274,7 +2305,7 @@
       "domain": "bollywoodbubble.com",
       "id": "018efb2511aa",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2287,7 +2318,7 @@
       "domain": "ptcpunjabi.co.in",
       "id": "14cd9b707a2d",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2300,7 +2331,7 @@
       "domain": "hindustantimes.com",
       "id": "38fed130db30",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2326,7 +2357,7 @@
       "domain": "news18.com",
       "id": "64135edde265",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2352,7 +2383,7 @@
       "domain": "ndtv.com",
       "id": "f9103430b9a7",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2378,7 +2409,7 @@
       "domain": "indianexpress.com",
       "id": "8315ea4f8f57",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2391,7 +2422,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "cd49fa1c17a8",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2417,7 +2448,7 @@
       "domain": "indiatoday.in",
       "id": "22da72742f9c",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2430,7 +2461,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "6e70c045bb41",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2456,7 +2487,7 @@
       "domain": "wionews.com",
       "id": "74715395593f",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2469,7 +2500,7 @@
       "domain": "jagran.com",
       "id": "8803881e46d1",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2495,7 +2526,7 @@
       "domain": "hindustantimes.com",
       "id": "fa1eaeeefbd1",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2521,7 +2552,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "35caefb75457",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2534,7 +2565,7 @@
       "domain": "urbanasian.com",
       "id": "47eb82a1bfca",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2547,7 +2578,7 @@
       "domain": "hindustantimes.com",
       "id": "916242fc25f7",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",
@@ -2560,7 +2591,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "a9357d4a0885",
       "story": "a9357d4a0885",
-      "spread": 21
+      "spread": 23
     },
     {
       "type": "news",

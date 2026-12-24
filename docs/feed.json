@@ -1,19 +1,34 @@
 {
-  "updated": "2026-12-24T03:19:41.088Z",
-  "count": 337,
+  "updated": "2026-12-24T11:32:51.386Z",
+  "count": 338,
   "sources": {
     "bing": 12,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 28,
+    "google+Arjun Kanungo concert": 29,
     "google+Arjun Kanungo interview": 49,
-    "google+Arjun Kanungo Island Vision": 8,
-    "google+Arjun Kanungo new single": 47,
+    "google+Arjun Kanungo Island Vision": 9,
+    "google+Arjun Kanungo new single": 53,
     "google-hi": 25,
-    "youtube": "failed: HTTP 503"
+    "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "‘I didn’t want my music to become a formula’: Arjun Kanungo on returning to music with a renewed outlook",
+      "url": "https://timesofindia.indiatimes.com/entertainment/hindi/music/news/i-didnt-want-my-music-to-become-a-formula-arjun-kanungo-on-returning-to-music-with-a-renewed-outlook/articleshow/136991256.cms",
+      "source": "The Times of India",
+      "date": "2026-12-24T02:02:00.000Z",
+      "image": "http://www.bing.com/th?id=ONUT.1hM_O_Ehd4gsbjP8ccfAjg&pid=News&w=640&h=360&c=7",
+      "via": "bing",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "c94fc338eb3d",
+      "story": "c94fc338eb3d",
+      "spread": 1,
+      "inspected": true,
+      "imageTried": true
+    },
     {
       "type": "news",
       "title": "Arjun Kanungo says hip injury left him bedridden for 8 months and forced him to take a break from music, reveals gaining 30 kg | Hindustan Times",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:04:06.013Z",
+  "updated": "2026-12-26T05:58:27.848Z",
   "count": 344,
   "sources": {
     "bing": 12,
@@ -11,7 +11,7 @@
     "google+Arjun Kanungo Island Vision": 9,
     "google+Arjun Kanungo new single": 50,
     "google-hi": 24,
-    "youtube": 15
+    "youtube": "failed: HTTP 503"
   },
   "items": [
     {
@@ -2405,6 +2405,22 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo and Carla Dennis are now married! Check out dreamy pics from wedding and mehendi ceremonies",
+      "url": "https://www.hindustantimes.com/entertainment/music/arjun-kanungo-and-carla-dennis-are-now-married-see-pics-101660145343968.html",
+      "source": "Hindustan Times",
+      "date": "2022-08-10T10:11:00.000Z",
+      "image": "https://images.hindustantimes.com/img/2022/08/10/1600x900/arjun_kanungo_1660145921303_1660145938895_1660145938895.jpg",
+      "via": "bing",
+      "domain": "hindustantimes.com",
+      "id": "f9f05502b95f",
+      "story": "a9357d4a0885",
+      "spread": 25,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
+    },
+    {
+      "type": "news",
       "title": "Viral Pics From Singer Arjun Kanungo And Carla Dennis' Mehendi",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMjVlQ2FRdTJfclBnSWwycHl1bHFFanFPMzFtNm1CY0hFZ2RWMk5FdkFsaE5qUkF4d3NUT1dnb3pxS2hDTl9rQko2d05Dei1XTzN0LUpHV2JocjVwMFg3NUpLWmpZWU1oNnJLdUhkWTBOclpZdHdZZVp1eWI0SDNaWW1ZZE1md081dUZSTldLNHFuSXhYTHBoVXNBSjdSVGMzUC1TXzV3QQ?oc=5",
       "source": "NDTV",
@@ -2545,19 +2561,6 @@
       "id": "0bbfb2adbdf4",
       "story": "0bbfb2adbdf4",
       "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo and Carla Dennis are now married! Check out dreamy pics from wedding and mehendi ceremonies | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUNHazR5a09ndndNOTN6aldYQzVLa3A0YkhNbk9kbmJnVzh0ME1IRzY3c0NMUjlQSUpRazlrMkNTV3J5RVIzdHBsdUo3bHBIZVpZbV9iVGs3TU5PSFdlTXZKQ3g0NDlHRG9USDlPNnZVWnFwbU9YU1l5ZmhEeUQxQkFCTENtWU5ncXBwTG1TZTBFOVlFaGVjTHlyZTB4MkFpdGo2UWJsZHU4aDBDZDhyOTFiLTUyVm1CSUt3aHhSUTA4ajBZMEHSAcsBQVVfeXFMUHZ6RFVDZlpHeUIzYWYtTXR3SDJMb0lqWXdndE1INzlsd3NWZWw5OVFOdkNVbVRDYTdKa3hURUp1b3c0VDRKSXZKSXpXVS1IVEhkUmQ4YTBtVFlBOWNEdWMzQXRjYlRQcTF1aUdaQzVCYUpoUzJXRnl5bGZkcjJkaElrODU4SnQtdUpTVVFsZWwxa3hBQU1sNDkyWGpFNkpLc2xmWHo0TTgzaDdiNDFFRVY4OHM0ZmFfemotYllVOXRJLWFFWmdnai1LbU0?oc=5",
-      "source": "Hindustan Times",
-      "date": "2022-08-10T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "fa1eaeeefbd1",
-      "story": "a9357d4a0885",
-      "spread": 25
     },
     {
       "type": "news",

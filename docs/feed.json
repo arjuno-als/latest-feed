@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T19:52:51.958Z",
-  "count": 343,
+  "updated": "2026-12-26T00:04:06.013Z",
+  "count": 344,
   "sources": {
     "bing": 12,
     "google": 100,
@@ -1907,7 +1907,7 @@
       "domain": "hindustantimes.com",
       "id": "015b876f0143",
       "story": "a9357d4a0885",
-      "spread": 24,
+      "spread": 25,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -1923,7 +1923,7 @@
       "domain": "newindianexpress.com",
       "id": "6f3e0a9f7fbc",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -1964,7 +1964,7 @@
       "domain": "mid-day.com",
       "id": "d3f707a2eea4",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -1977,7 +1977,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "d4264366fff5",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -1990,7 +1990,7 @@
       "domain": "indianexpress.com",
       "id": "27f89978e259",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2003,7 +2003,7 @@
       "domain": "indiatoday.in",
       "id": "5560ee00c01e",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2016,7 +2016,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "9d6047702fa0",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2029,7 +2029,7 @@
       "domain": "abplive.com",
       "id": "32f55b9e60e7",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2042,7 +2042,7 @@
       "domain": "indiatoday.in",
       "id": "311dda8113e1",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2055,7 +2055,7 @@
       "domain": "hindustantimes.com",
       "id": "2a8eceb1ecda",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2068,7 +2068,7 @@
       "domain": "news18.com",
       "id": "7abf0e06c00c",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2081,7 +2081,7 @@
       "domain": "gulfnews.com",
       "id": "8dbaaa89b883",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2110,7 +2110,7 @@
       "domain": "ndtv.com",
       "id": "47059af2e60b",
       "story": "a9357d4a0885",
-      "spread": 24,
+      "spread": 25,
       "inspected": true,
       "imageTried": true
     },
@@ -2125,7 +2125,7 @@
       "domain": "india.com",
       "id": "f65cf9b06d65",
       "story": "a9357d4a0885",
-      "spread": 24,
+      "spread": 25,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2141,7 +2141,7 @@
       "domain": "photogallery.indiatimes.com",
       "id": "98a7c813f9ff",
       "story": "a9357d4a0885",
-      "spread": 24,
+      "spread": 25,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2157,7 +2157,7 @@
       "domain": "hindustantimes.com",
       "id": "70e2ebb4aaf0",
       "story": "a9357d4a0885",
-      "spread": 24,
+      "spread": 25,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2186,7 +2186,7 @@
       "domain": "indiatvnews.com",
       "id": "a9b16e75663e",
       "story": "a9357d4a0885",
-      "spread": 24,
+      "spread": 25,
       "inspected": true,
       "imageTried": true
     },
@@ -2201,7 +2201,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "60ca8621a981",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2214,7 +2214,7 @@
       "domain": "indianexpress.com",
       "id": "33d624abe1ee",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2227,7 +2227,7 @@
       "domain": "theprint.in",
       "id": "6787e33a5eb5",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2240,7 +2240,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "4944fe6de8b4",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2253,7 +2253,7 @@
       "domain": "aninews.in",
       "id": "ed598cc26205",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2266,7 +2266,7 @@
       "domain": "indiatoday.in",
       "id": "1576e03164b9",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2279,7 +2279,7 @@
       "domain": "lifestyleasia.com",
       "id": "cbd58e7664f9",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2292,7 +2292,7 @@
       "domain": "navbharattimes.indiatimes.com",
       "id": "9c40dce16480",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2305,7 +2305,7 @@
       "domain": "bollywoodbubble.com",
       "id": "018efb2511aa",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2318,7 +2318,7 @@
       "domain": "ptcpunjabi.co.in",
       "id": "14cd9b707a2d",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2331,7 +2331,7 @@
       "domain": "hindustantimes.com",
       "id": "38fed130db30",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2357,7 +2357,7 @@
       "domain": "news18.com",
       "id": "64135edde265",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2383,9 +2383,25 @@
       "domain": "koimoi.com",
       "id": "b75497f270a4",
       "story": "a9357d4a0885",
-      "spread": 24,
+      "spread": 25,
       "inspected": true,
       "imageTried": true
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo and Carla Dennis share first photos of their wedding on Instagram",
+      "url": "https://www.bollywoodhungama.com/news/features/arjun-kanungo-carla-dennis-share-first-photos-wedding-instagram",
+      "source": "Bollywood Hungama",
+      "date": "2022-08-11T03:34:00.000Z",
+      "image": "https://media5.bollywoodhungama.in/wp-content/uploads/2022/08/arjunwedding620.jpg",
+      "via": "bing",
+      "domain": "bollywoodhungama.com",
+      "id": "b8759fb6d9e9",
+      "story": "a9357d4a0885",
+      "spread": 25,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
     },
     {
       "type": "news",
@@ -2398,7 +2414,7 @@
       "domain": "ndtv.com",
       "id": "f9103430b9a7",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2424,7 +2440,7 @@
       "domain": "indianexpress.com",
       "id": "8315ea4f8f57",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2437,7 +2453,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "cd49fa1c17a8",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2463,7 +2479,7 @@
       "domain": "indiatoday.in",
       "id": "22da72742f9c",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2476,7 +2492,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "6e70c045bb41",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2502,7 +2518,7 @@
       "domain": "wionews.com",
       "id": "74715395593f",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2515,7 +2531,7 @@
       "domain": "jagran.com",
       "id": "8803881e46d1",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2541,7 +2557,7 @@
       "domain": "hindustantimes.com",
       "id": "fa1eaeeefbd1",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2567,7 +2583,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "35caefb75457",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2580,7 +2596,7 @@
       "domain": "urbanasian.com",
       "id": "47eb82a1bfca",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2593,7 +2609,7 @@
       "domain": "hindustantimes.com",
       "id": "916242fc25f7",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",
@@ -2606,7 +2622,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "a9357d4a0885",
       "story": "a9357d4a0885",
-      "spread": 24
+      "spread": 25
     },
     {
       "type": "news",

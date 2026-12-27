@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Latest — Arjun Kanungo</title>
+<base target="_blank">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* VOICE: a transmission from the future — chrome, light, speed.
+     IDEA: a time tunnel you fly through; every story is a signal, every year a gate of light.
+     PICTURE: cards spiral around the vanishing point while light streaks race past.
+     COLOUR/TYPE: void black, chrome silver, one electric cyan; Unbounded display, Space Grotesk text, mono HUD.
+     LAYOUT: full-screen tunnel, HUD at the edges, year timeline along the bottom. */
+  @property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+  :root{
+    --void:#020306; --ink:#eef3f6; --chrome:#c9d3da; --chrome-2:#8d9aa4; --dim:#56636d;
+    --cyan:#5ce1f2; --cyan-2:#2bb3c9; --line:rgba(201,211,218,.16);
+    --display:"Unbounded", "Space Grotesk", system-ui, sans-serif;
+    --text:"Space Grotesk", system-ui, -apple-system, sans-serif;
+    --mono:"JetBrains Mono", ui-monospace, Menlo, monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;min-width:0}
+  html,body{height:100%;background:var(--void);color:var(--ink);font-family:var(--text);overflow:hidden;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+  #space{position:fixed;inset:0;background:
+    radial-gradient(40% 35% at 50% 46%, rgba(92,225,242,.13), transparent 70%),
+    radial-gradient(70% 60% at 50% 46%, rgba(70,80,140,.16), transparent 75%),
+    var(--void)}
+  #fx{position:fixed;inset:0;pointer-events:none}
+  #grain{position:fixed;inset:-50px;pointer-events:none;opacity:.07;mix-blend-mode:screen;animation:grain 1.2s steps(6) infinite}
+  @keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-20px,12px)}40%{transform:translate(14px,-18px)}60%{transform:translate(-8px,22px)}80%{transform:translate(22px,6px)}100%{transform:translate(0,0)}}
+  #scan{position:fixed;inset:0;pointer-events:none;opacity:.05;background:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px)}
+  #vignette{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,.75) 100%)}
+
+  /* ---------- tunnel ---------- */
+  #scene{position:fixed;inset:0;perspective:1000px;perspective-origin:50% 46%;overflow:hidden;touch-action:none;cursor:grab}
+  #scene.dragging{cursor:grabbing}
+  #world{position:absolute;left:50%;top:46%;transform-style:preserve-3d}
+  .card{position:absolute;left:0;top:0;width:360px;margin-left:-180px;margin-top:-190px;display:none;border-radius:16px;overflow:hidden;
+    border:1px solid transparent;
+    background:linear-gradient(#060a0e,#060a0e) padding-box,
+      conic-gradient(from var(--a), #5d6a74, #e9f1f5, #5ce1f2, #8d9aa4, #2a3640, #c9d3da, #5d6a74) border-box;
+    animation:spin 7s linear infinite;
+    box-shadow:0 40px 90px -30px rgba(0,0,0,.9);backface-visibility:hidden;will-change:transform,opacity,filter}
+  @keyframes spin{to{--a:360deg}}
+  .card.video{width:420px;margin-left:-210px}
+  .card.lock{box-shadow:0 0 0 1px rgba(92,225,242,.35),0 0 60px -6px rgba(92,225,242,.45),0 40px 90px -30px rgba(0,0,0,.9)}
+  .media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0a1118}
+  .video .media{aspect-ratio:16/9}
+  .media img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.95) contrast(1.08)}
+  .media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,10,14,0) 40%,rgba(6,10,14,.92) 100%)}
+  .media .scanl{position:absolute;inset:0;z-index:1;background:repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 3px);mix-blend-mode:overlay}
+  /* holographic plate for stories without a photo */
+  .holo{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden;
+    background:radial-gradient(120% 90% at var(--hx) var(--hy), var(--h1), transparent 60%),radial-gradient(90% 80% at calc(100% - var(--hx)) 90%, var(--h2), transparent 65%),#070c11}
+  .holo::before{content:"";position:absolute;inset:-40%;background:conic-gradient(from 0deg, transparent, rgba(255,255,255,.08), transparent 30%);animation:sweep 9s linear infinite}
+  @keyframes sweep{to{transform:rotate(360deg)}}
+  .holo .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,211,218,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(201,211,218,.07) 1px,transparent 1px);background-size:22px 22px;mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%);-webkit-mask-image:radial-gradient(circle at 50% 50%,#000,transparent 75%)}
+  .holo .logo{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:12px}
+  .holo .logo img{width:54px;height:54px;border-radius:12px;background:#fff;padding:6px;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 10px 30px rgba(0,0,0,.5)}
+  .holo .logo b{font-family:var(--display);font-weight:500;font-size:var(--fs,22px);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);text-align:center;padding:0 18px;line-height:1.1}
+  .play{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;z-index:2;
+    background:rgba(6,10,14,.45);border:1px solid rgba(233,241,245,.7);display:grid;place-items:center;box-shadow:0 0 30px rgba(92,225,242,.35)}
+  .play::before{content:"";margin-left:4px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent var(--ink)}
+  .body{position:relative;padding:14px 16px 16px;margin-top:-46px;z-index:2}
+  .meta{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--chrome-2);margin-bottom:8px;white-space:nowrap;overflow:hidden}
+  .meta .k{color:var(--cyan)}
+  .meta .sep{color:var(--dim)}
+  .card h3{font-family:var(--text);font-weight:600;font-size:19px;line-height:1.22;letter-spacing:-.005em;color:#f4f8fa;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;transition:text-shadow .2s}
+  .card:hover h3,.card:focus-visible h3,.card.lock h3{text-shadow:-1px 0 rgba(92,225,242,.55),1px 0 rgba(255,80,140,.35)}
+  .card:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+  .spread{margin-top:10px;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--chrome-2)}
+  .bars{display:inline-flex;gap:2px;align-items:flex-end;height:10px}
+  .bars i{width:3px;background:var(--cyan);border-radius:1px;opacity:.85}
+  .open{position:absolute;right:14px;top:14px;z-index:3;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:6px;background:rgba(6,10,14,.6);border:1px solid rgba(92,225,242,.5);color:var(--cyan);opacity:0;transition:opacity .25s}
+  .card.lock .open,.card:hover .open{opacity:1}
+  .badge{position:absolute;left:14px;top:14px;z-index:3;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px 5px 8px;border-radius:6px;background:var(--ink);color:#041016;font-weight:500;display:flex;align-items:center;gap:6px}
+  .badge::before{content:"";width:6px;height:6px;border-radius:50%;background:#0aa6bd;box-shadow:0 0 8px #0aa6bd;animation:blink 1.4s infinite}
+  @keyframes blink{50%{opacity:.25}}
+
+  /* ---------- HUD ---------- */
+  header{position:fixed;left:0;right:0;top:0;z-index:10;padding:22px 28px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px;pointer-events:none;background:linear-gradient(180deg,rgba(2,3,6,.75),transparent)}
+  header>*{pointer-events:auto}
+  .home{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:7px 12px;border-radius:8px;border:1px solid var(--line);background:rgba(6,10,14,.6);font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome);transition:all .2s}
+  .home:hover,.home:focus-visible{color:var(--ink);border-color:rgba(92,225,242,.55);box-shadow:0 0 20px -4px rgba(92,225,242,.5);outline:none}
+  .brand h1{font-family:var(--display);font-weight:700;font-size:44px;line-height:.95;letter-spacing:.06em;text-transform:uppercase;
+    background:linear-gradient(180deg,#ffffff 0%,#d9e2e8 45%,#7f8e99 55%,#e9f1f5 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .brand .sub{margin-top:10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome-2);display:flex;align-items:center;gap:8px}
+  .brand .sub i{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan);animation:blink 2s infinite}
+  .controls{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .chip{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;padding:9px 13px;border-radius:8px;border:1px solid var(--line);background:rgba(6,10,14,.6);color:var(--chrome-2);transition:all .2s;min-height:36px}
+  .chip:hover{color:var(--ink);border-color:rgba(201,211,218,.4)}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#041016;border-color:var(--ink)}
+  .chip.view{margin-left:6px}
+  .chip[hidden]{display:none}
+
+  #timeline{position:fixed;left:28px;right:28px;bottom:24px;z-index:10;height:46px}
+  #timeline .rail{position:absolute;left:0;right:0;top:22px;height:1px;background:var(--line)}
+  #timeline .fill{position:absolute;left:0;top:22px;height:1px;background:linear-gradient(90deg,var(--cyan),rgba(92,225,242,.2));box-shadow:0 0 10px var(--cyan)}
+  #timeline .yr{position:absolute;top:0;transform:translateX(-50%);font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:var(--dim);padding:0 4px 18px;transition:color .2s}
+  #timeline .yr::after{content:"";position:absolute;left:50%;top:18px;width:1px;height:9px;background:currentColor}
+  #timeline .yr:hover,#timeline .yr.on{color:var(--ink)}
+  #timeline .head{position:absolute;top:16px;width:13px;height:13px;margin-left:-6px;border-radius:50%;background:var(--void);border:1px solid var(--cyan);box-shadow:0 0 14px var(--cyan)}
+  #readout{position:fixed;left:28px;bottom:84px;z-index:10;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--chrome-2)}
+  #readout b{display:block;font-family:var(--display);font-weight:300;font-size:26px;letter-spacing:.04em;color:var(--ink);margin-top:4px;text-transform:none}
+  #hint{position:fixed;right:28px;bottom:84px;z-index:10;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome-2);transition:opacity .8s;text-align:right}
+  #hint .mb{display:none}
+  #toast{position:fixed;left:50%;top:96px;transform:translate(-50%,-16px);opacity:0;z-index:11;padding:10px 16px;border-radius:8px;background:var(--ink);color:#041016;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;transition:all .4s;pointer-events:none}
+  #toast.on{opacity:1;transform:translate(-50%,0);pointer-events:auto;cursor:pointer}
+  #end{position:fixed;left:50%;top:46%;transform:translate(-50%,-50%);text-align:center;z-index:8;opacity:0;transition:opacity .8s;pointer-events:none}
+  #end.on{opacity:1;pointer-events:auto}
+  #end p{font-family:var(--display);font-weight:300;font-size:30px;letter-spacing:.04em}
+  #end small{display:block;margin:12px 0 18px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--chrome-2)}
+
+  /* ---------- list view ---------- */
+  #list{position:fixed;inset:0;overflow-y:auto;padding:150px 28px 60px;display:none;z-index:5}
+  #list .grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+  #list .card{position:relative;display:block;margin:0;width:auto;left:auto;top:auto;transform:none!important;filter:none!important;opacity:1!important}
+  body.flat #list{display:block}
+  body.flat #scene,body.flat #timeline,body.flat #readout,body.flat #hint,body.flat #end,body.flat #fx{display:none}
+  .empty{position:fixed;inset:0;display:grid;place-items:center;font-family:var(--display);font-weight:300;font-size:24px;color:var(--chrome-2);z-index:4}
+
+  @media (max-width:700px){
+    header{padding:16px;flex-direction:column;gap:12px}
+    .brand h1{font-size:32px}
+    .controls{justify-content:flex-start}
+    .card{width:282px;margin-left:-141px;margin-top:-160px}
+    .card.video{width:300px;margin-left:-150px}
+    .card h3{font-size:17px}
+    #timeline{left:16px;right:16px;bottom:16px}
+    #timeline .yr:nth-child(odd):not(.on){display:none}
+    #readout{left:16px;bottom:72px}
+    #readout b{font-size:20px}
+    #hint{right:16px;bottom:72px}
+    #hint .d{display:none} #hint .mb{display:inline}
+    #list{padding:200px 14px 40px}
+  }
+  @media (prefers-reduced-motion:reduce){.card,.holo::before,#grain,.badge::before,.brand .sub i{animation:none}}
+</style>
+</head>
+<body>
+<div id="space"></div>
+<canvas id="fx"></canvas>
+<div id="scene"><div id="world"></div></div>
+<div id="list"><div class="grid"></div></div>
+<div id="scan"></div>
+<div id="grain"></div>
+<div id="vignette"></div>
+
+<header>
+  <div class="brand">
+    <a class="home" href="https://arjunkanungo.world" target="_top" aria-label="Back to arjunkanungo.world home"><span aria-hidden="true">←</span> Home</a>
+    <h1>Latest</h1>
+    <div class="sub"><i></i><span id="updated">Live signal</span></div>
+  </div>
+  <nav class="controls" aria-label="Filter">
+    <button class="chip" data-f="all" aria-pressed="true">All</button>
+    <button class="chip" data-f="news" aria-pressed="false">Press</button>
+    <button class="chip" data-f="video" aria-pressed="false" hidden>Video</button>
+    <button class="chip view" id="viewBtn" aria-pressed="false">List</button>
+  </nav>
+</header>
+
+<div id="readout"><span id="rLabel">Now</span><b id="rDate">—</b></div>
+<div id="hint"><span class="d">Scroll to fly · drag · arrow keys</span><span class="mb">Swipe up to fly</span></div>
+<div id="timeline" aria-label="Jump to a year"><div class="rail"></div><div class="fill"></div><div class="head"></div></div>
+<div id="toast" role="status"></div>
+<div id="end"><p>End of the signal.</p><small>New stories arrive every hour</small><button class="chip" id="toTop">Back to now</button></div>
+
+<script>
+{
+const SEED = null; // replaced in preview builds
+const FEED_URLS = ['https://raw.githubusercontent.com/arjuno-als/latest-feed/main/docs/feed.json', 'feed.json'];
+const REFRESH_MS = 10 * 60 * 1000;
+const $ = s => document.querySelector(s);
+const world = $('#world'), scene = $('#scene'), grid = $('#list .grid');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let feed = { items: [] }, items = [], cards = [], gates = [], filter = 'all';
+let cam = 0, target = 0, vel = 0, lastInput = 0, maxCam = 0, ptrX = 0, ptrY = 0, tiltX = 0, tiltY = 0;
+let W = innerWidth, H = innerHeight, narrow = W < 700;
+let GAP = narrow ? 520 : 600, START = 420;
+
+const hash = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
+const rnd = (seed, n) => ((Math.sin(seed * 9301 + n * 49297) * 233280) % 1 + 1) % 1;
+const fixText = s => { s = String(s ?? ''); if (/Ã|â€|Â/.test(s)) { try { return decodeURIComponent(escape(s)); } catch {} } return s; };
+const esc = s => fixText(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function ago(iso) {
+  const s = (Date.now() - new Date(iso)) / 1000, m = s / 60, h = m / 60, d = h / 24;
+  if (s < 90) return 'just now'; if (m < 60) return Math.round(m) + 'm ago'; if (h < 24) return Math.round(h) + 'h ago'; if (d < 7) return Math.round(d) + 'd ago';
+  return new Date(iso).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+}
+const monthYear = iso => new Date(iso).toLocaleDateString('en-IN', { month: 'short', year: 'numeric' });
+const KIND = { news: 'Press', video: 'Video', social: 'Social', talk: 'Talk' };
+const HUES = [['rgba(92,225,242,.45)', 'rgba(120,90,220,.35)'], ['rgba(201,211,218,.35)', 'rgba(92,225,242,.3)'], ['rgba(70,140,255,.4)', 'rgba(92,225,242,.25)'], ['rgba(150,120,255,.35)', 'rgba(201,211,218,.25)']];
+
+function holo(it) {
+  const h = hash(it.id || it.url), [h1, h2] = HUES[h % HUES.length];
+  const name = (it.source || it.domain || '').replace(/^YouTube · /, '').replace(/ on MSN$/, '');
+  const fs = name.length > 18 ? 15 : name.length > 11 ? 18 : 22;
+  const fav = it.domain ? `<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(it.domain)}&sz=128" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '';
+  return `<div class="holo" style="--h1:${h1};--h2:${h2};--hx:${20 + rnd(h, 1) * 60}%;--hy:${10 + rnd(h, 2) * 40}%"><div class="grid"></div><div class="logo">${fav}<b style="--fs:${fs}px">${esc(name)}</b></div></div>`;
+}
+function cardHTML(it) {
+  const fresh = Date.now() - new Date(it.date) < 48 * 3600e3;
+  const art = holo(it);
+  const media = it.image
+    ? `${art}<img class="ph" src="${esc(it.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`
+    : art;
+  const n = Math.min(it.spread || 0, 12);
+  const spread = it.spread > 1 ? `<div class="spread"><span class="bars">${Array.from({ length: Math.min(n, 8) }, (_, i) => `<i style="height:${3 + i}px"></i>`).join('')}</span>${it.story === it.id ? 'First to break · ' : ''}carried by ${it.spread} sites</div>` : '';
+  return `<a class="card ${esc(it.type)}" href="${esc(it.url)}" rel="noopener" data-id="${esc(it.id)}">
+    ${fresh ? '<span class="badge">New signal</span>' : ''}<span class="open">Open ↗</span>
+    <div class="media">${media}<span class="scanl"></span>${it.type === 'video' ? '<span class="play"></span>' : ''}</div>
+    <div class="body"><div class="meta"><span class="k">${KIND[it.type] || 'Press'}</span><span class="sep">/</span><span>${esc((it.source || it.domain || '').replace(/^YouTube · /, ''))}</span><span class="sep">/</span><time datetime="${esc(it.date)}">${ago(it.date)}</time></div>
+    <h3>${esc(it.title)}</h3>${spread}</div></a>`;
+}
+
+function build() {
+  W = innerWidth; H = innerHeight; narrow = W < 700; GAP = narrow ? 520 : 600;
+  document.querySelectorAll('.chip[data-f]').forEach(b => { b.hidden = b.dataset.f !== 'all' && !feed.items.some(it => it.type === b.dataset.f); });
+  items = feed.items.filter(it => filter === 'all' || it.type === filter);
+  world.innerHTML = ''; grid.innerHTML = ''; cards = []; gates = [];
+  document.querySelector('.empty')?.remove();
+  if (!items.length) document.body.insertAdjacentHTML('beforeend', '<div class="empty">No signal yet.</div>');
+  const R = narrow ? W * 0.3 : Math.min(W * 0.3, H * 0.55);
+  let year = null;
+  items.forEach((it, i) => {
+    const h = hash(it.id || it.url);
+    const theta = i * 2.39996 + rnd(h, 1) * 0.5; // golden-angle spiral: never two cards in the same spot
+    const r = i === 0 ? 0 : R * (0.72 + rnd(h, 2) * 0.38);
+    const z = -(START + i * GAP);
+    const wrap = document.createElement('div'); wrap.innerHTML = cardHTML(it);
+    const el = wrap.firstElementChild; world.appendChild(el);
+    el.addEventListener('focus', () => { target = Math.max(0, -z - 700); lastInput = performance.now(); });
+    cards.push({ el, theta, r, z, phase: rnd(h, 4) * 6.28, it });
+    grid.insertAdjacentHTML('beforeend', cardHTML(it));
+    const y = it.date.slice(0, 4);
+    if (y !== year) { gates.push({ year: y, z: z + GAP * 0.5, cam: Math.max(0, -z - 700) }); year = y; }
+  });
+  maxCam = cards.length ? -cards[cards.length - 1].z - 700 : 0;
+  target = Math.min(target, maxCam); cam = Math.min(cam, maxCam);
+  buildTimeline();
+}
+
+function buildTimeline() {
+  const tl = $('#timeline');
+  tl.querySelectorAll('.yr').forEach(n => n.remove());
+  if (!maxCam) return;
+  // newest on the left; years spaced evenly so every year gets a label
+  const yrs = gates.slice();
+  yrs.forEach((g, k) => {
+    const b = document.createElement('button');
+    b.className = 'yr'; b.textContent = g.year; b.dataset.k = k;
+    b.style.left = (yrs.length > 1 ? k / (yrs.length - 1) * 100 : 0) + '%';
+    b.setAttribute('aria-label', 'Jump to ' + g.year);
+    b.addEventListener('click', () => { target = g.cam; lastInput = performance.now(); });
+    tl.appendChild(b);
+  });
+}
+function timelinePos() { // map camera to the evenly spaced year scale
+  if (gates.length < 2) return 0;
+  let k = 0; while (k < gates.length - 1 && cam >= gates[k + 1].cam) k++;
+  const a = gates[k].cam, b = k < gates.length - 1 ? gates[k + 1].cam : maxCam;
+  const f = b > a ? Math.min(1, (cam - a) / (b - a)) : 0;
+  return Math.min(1, (k + f) / (gates.length - 1));
+}
+
+// ---------- light streaks, year gates, starfield ----------
+const cv = $('#fx'), cx = cv.getContext('2d');
+let S = [];
+function sizeFx() {
+  const d = Math.min(2, devicePixelRatio || 1);
+  cv.width = innerWidth * d; cv.height = innerHeight * d; cx.setTransform(d, 0, 0, d, 0, 0);
+  S = Array.from({ length: narrow ? 140 : 260 }, () => star(true));
+}
+function star(any) { const a = Math.random() * 6.283, r = 0.25 + Math.random() * 1.6; return { a, r, z: any ? Math.random() * 3000 : 3000, c: Math.random() < 0.12 }; }
+function project(x, y, z) { const k = 1000 / (1000 + z); return [W / 2 + x * k, H * 0.46 + y * k, k]; }
+function drawFx(dt, now) {
+  cx.clearRect(0, 0, W, H);
+  const R = narrow ? W * 0.3 : Math.min(W * 0.3, H * 0.55);
+  const speed = 0.06 * dt + Math.max(-2, Math.min(9, vel * 3.2)) * dt * 0.5;
+  const len = 18 + Math.min(420, Math.abs(vel) * 260);
+  cx.lineCap = 'round';
+  for (const s of S) {
+    s.z -= speed;
+    if (s.z < -900) Object.assign(s, star(false));
+    if (s.z > 3000) Object.assign(s, star(false), { z: -800 });
+    const x = Math.cos(s.a) * s.r * R * 1.4, y = Math.sin(s.a) * s.r * R * 1.1;
+    const [x1, y1, k1] = project(x, y, s.z), [x2, y2] = project(x, y, s.z + len);
+    const al = Math.max(0, Math.min(1, (3000 - s.z) / 2600)) * (s.c ? 0.9 : 0.55);
+    cx.strokeStyle = s.c ? `rgba(92,225,242,${al})` : `rgba(225,235,242,${al})`;
+    cx.lineWidth = Math.min(2.4, 0.5 + k1 * 0.9);
+    cx.beginPath(); cx.moveTo(x1, y1); cx.lineTo(x2, y2); cx.stroke();
+  }
+  // year gates: rings of light you fly through
+  for (const g of gates) {
+    const rel = g.z + cam; // distance in front (negative) / behind (positive)
+    if (rel > 600 || rel < -5200) continue;
+    const zz = -rel; if (1000 + zz <= 40) continue;
+    const k = 1000 / (1000 + zz), rr = R * 1.55 * k;
+    const al = Math.max(0, Math.min(1, (5200 + rel) / 2200)) * Math.max(0, Math.min(1, (600 - rel) / 500));
+    const spin = now * 0.0002;
+    cx.save(); cx.translate(W / 2, H * 0.46);
+    cx.strokeStyle = `rgba(92,225,242,${0.55 * al})`; cx.lineWidth = Math.max(1, 2.2 * k);
+    cx.shadowColor = 'rgba(92,225,242,.8)'; cx.shadowBlur = 18 * al;
+    cx.beginPath(); cx.ellipse(0, 0, rr, rr * 0.78, 0, 0, 6.283); cx.stroke();
+    cx.shadowBlur = 0; cx.strokeStyle = `rgba(225,235,242,${0.35 * al})`; cx.lineWidth = 1;
+    cx.setLineDash([2, 10]); cx.lineDashOffset = -spin * 400;
+    cx.beginPath(); cx.ellipse(0, 0, rr * 1.06, rr * 0.83, 0, 0, 6.283); cx.stroke(); cx.setLineDash([]);
+    cx.fillStyle = `rgba(238,243,246,${0.9 * al})`;
+    cx.font = `300 ${Math.max(12, Math.min(140, 64 * k))}px Unbounded, sans-serif`; cx.textAlign = 'center';
+    cx.fillText(g.year, 0, Math.max(-H * 0.46 + 170, -rr * 0.78 - 14 * k));
+    cx.restore();
+  }
+}
+
+// ---------- render loop ----------
+let t0 = performance.now();
+function frame(now) {
+  const dt = Math.min(64, now - t0); t0 = now;
+  if (!reduce && now - lastInput > 3500 && target < maxCam) target += dt * 0.05;
+  target = Math.max(0, Math.min(maxCam, target));
+  const prev = cam; cam += (target - cam) * Math.min(1, dt * 0.005); vel = (cam - prev) / Math.max(1, dt);
+  tiltX += (ptrX - tiltX) * 0.05; tiltY += (ptrY - tiltY) * 0.05;
+  world.style.transform = `rotateY(${tiltX * 5}deg) rotateX(${-tiltY * 4}deg)`;
+  const spin = reduce ? 0 : now * 0.00004 + cam * 0.00035; // the tunnel turns as you fly
+  let best = null, bestD = 1e9;
+  for (const c of cards) {
+    const rel = c.z + cam;
+    if (rel < -4400 || rel > 650) { if (c.shown) { c.el.style.display = 'none'; c.shown = false; } continue; }
+    if (!c.shown) { c.el.style.display = 'block'; c.shown = true; }
+    const a = c.theta + spin, bob = reduce ? 0 : Math.sin(now * 0.0008 + c.phase) * 10;
+    const x = Math.cos(a) * c.r, y = Math.sin(a) * c.r * 0.72 + bob, z = c.z + cam;
+    let op = rel < -2400 ? 1 - (-rel - 2400) / 2000 : rel > 60 ? 1 - (rel - 60) / 520 : 1;
+    op = Math.max(0, Math.min(1, op));
+    let blur = rel < -1500 ? (-rel - 1500) / 600 : rel > 140 ? (rel - 140) / 110 : 0;
+    blur = Math.round(Math.min(6, blur) * 2) / 2;
+    c.el.style.transform = `translate3d(${x}px,${y}px,${z}px) rotateY(${-x / W * 30}deg) rotateX(${y / H * 18}deg)`;
+    if (Math.abs(op - (c.op ?? -1)) > 0.02) { c.el.style.opacity = op.toFixed(2); c.op = op; }
+    if (blur !== c.blur) { c.el.style.filter = blur ? `blur(${blur}px)` : 'none'; c.blur = blur; }
+    c.el.style.pointerEvents = op > 0.5 && blur < 2 ? 'auto' : 'none';
+    const d = Math.abs(rel + 700); if (d < bestD) { bestD = d; best = c; }
+  }
+  for (const c of cards) if (c.shown) c.el.classList.toggle('lock', c === best && bestD < GAP * 0.5);
+  if (best) { $('#rLabel').textContent = cam < 80 ? 'Now' : 'Signal from'; $('#rDate').textContent = cam < 80 ? 'Today' : monthYear(best.it.date); }
+  const p = timelinePos();
+  $('#timeline .head').style.left = (p * 100) + '%'; $('#timeline .fill').style.width = (p * 100) + '%';
+  const onYear = best ? best.it.date.slice(0, 4) : '';
+  document.querySelectorAll('#timeline .yr').forEach(b => b.classList.toggle('on', b.textContent === onYear));
+  $('#end').classList.toggle('on', maxCam > 0 && cam > maxCam - 120);
+  if (cam > 40) $('#hint').style.opacity = 0;
+  drawFx(dt, now);
+  requestAnimationFrame(frame);
+}
+
+// ---------- input ----------
+const nudge = d => { target += d; lastInput = performance.now(); };
+addEventListener('wheel', e => { if (document.body.classList.contains('flat')) return; e.preventDefault(); nudge(e.deltaY * (e.deltaMode === 1 ? 30 : 1.3)); }, { passive: false });
+let dragY = null, moved = 0;
+scene.addEventListener('pointerdown', e => { dragY = e.clientY; moved = 0; scene.classList.add('dragging'); });
+addEventListener('pointermove', e => {
+  ptrX = e.clientX / innerWidth - 0.5; ptrY = e.clientY / innerHeight - 0.5;
+  if (dragY !== null) { const d = dragY - e.clientY; moved += Math.abs(d); nudge(d * 2.6); dragY = e.clientY; }
+});
+addEventListener('pointerup', () => { dragY = null; scene.classList.remove('dragging'); });
+scene.addEventListener('click', e => { if (moved > 8) { e.preventDefault(); e.stopPropagation(); } }, true);
+addEventListener('keydown', e => {
+  if (document.body.classList.contains('flat')) return;
+  if (['ArrowDown', 'PageDown', ' '].includes(e.key)) { e.preventDefault(); nudge(GAP); }
+  if (['ArrowUp', 'PageUp'].includes(e.key)) { e.preventDefault(); nudge(-GAP); }
+  if (e.key === 'Home') { target = 0; lastInput = performance.now(); }
+});
+document.querySelectorAll('.chip[data-f]').forEach(b => b.addEventListener('click', () => {
+  filter = b.dataset.f; document.querySelectorAll('.chip[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  target = cam = 0; build();
+}));
+function setFlat(on) { document.body.classList.toggle('flat', on); $('#viewBtn').setAttribute('aria-pressed', on); $('#viewBtn').textContent = on ? 'Fly' : 'List'; }
+$('#viewBtn').addEventListener('click', () => setFlat(!document.body.classList.contains('flat')));
+$('#toTop').addEventListener('click', () => { target = 0; lastInput = performance.now(); });
+addEventListener('resize', () => { sizeFx(); build(); });
+
+// ---------- data ----------
+function showUpdated() { if (feed.updated) $('#updated').textContent = `Live signal · ${feed.items.length} stories · updated ${ago(feed.updated)}`; }
+async function load(first) {
+  let data = SEED;
+  if (!data) for (const u of FEED_URLS) {
+    try { const r = await fetch(u + '?t=' + Math.floor(Date.now() / 60000), { cache: 'no-store' }); if (r.ok) { data = await r.json(); break; } } catch {}
+  }
+  if (!data) return;
+  const before = new Set(feed.items.map(i => i.id));
+  const added = first ? 0 : data.items.filter(i => !before.has(i.id)).length;
+  feed = data; build(); showUpdated();
+  if (added) {
+    const t = $('#toast'); t.textContent = `${added} new ${added > 1 ? 'signals' : 'signal'} incoming ↑`;
+    t.classList.add('on'); t.onclick = () => { target = 0; t.classList.remove('on'); };
+    setTimeout(() => t.classList.remove('on'), 8000);
+  }
+}
+// film grain, drawn once
+{ const g = document.createElement('canvas'); g.width = g.height = 160; const x = g.getContext('2d'), d = x.createImageData(160, 160);
+  for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; }
+  x.putImageData(d, 0, 0); $('#grain').style.backgroundImage = `url(${g.toDataURL()})`; }
+
+sizeFx();
+if (reduce) setFlat(true);
+load(true).then(() => requestAnimationFrame(frame));
+setInterval(() => load(false), REFRESH_MS);
+setInterval(showUpdated, 60000);
+}
+</script>
+</body>
+</html>

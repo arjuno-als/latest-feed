@@ -187,7 +187,11 @@ let GAP = narrow ? 520 : 600, START = 420;
 
 const hash = s => { let h = 2166136261; for (const c of String(s)) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h >>> 0; };
 const rnd = (seed, n) => ((Math.sin(seed * 9301 + n * 49297) * 233280) % 1 + 1) % 1;
-const fixText = s => { s = String(s ?? ''); if (/Ã|â€|Â/.test(s)) { try { return decodeURIComponent(escape(s)); } catch {} } return s; };
+// repair headlines that arrive double-encoded ("Saregamaâ€™s" → "Saregama's")
+const CP = {'€':128,'‚':130,'ƒ':131,'„':132,'…':133,'†':134,'‡':135,'ˆ':136,'‰':137,'Š':138,'‹':139,'Œ':140,'Ž':142,'‘':145,'’':146,'“':147,'”':148,'•':149,'–':150,'—':151,'˜':152,'™':153,'š':154,'›':155,'œ':156,'ž':158,'Ÿ':159};
+const fixText = s => { s = String(s ?? ''); if (!/[ÃÂâ][\u0080-\u00ff€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ]/.test(s)) return s;
+  const b = [...s].map(c => CP[c] ?? c.charCodeAt(0)); if (b.some(x => x > 255)) return s;
+  try { return new TextDecoder('utf-8', { fatal: true }).decode(new Uint8Array(b)); } catch { return s; } };
 const esc = s => fixText(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 function ago(iso) {
   const s = (Date.now() - new Date(iso)) / 1000, m = s / 60, h = m / 60, d = h / 24;

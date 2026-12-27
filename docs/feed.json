@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-27T08:53:43.982Z",
-  "count": 347,
+  "updated": "2026-12-27T16:15:33.051Z",
+  "count": 350,
   "sources": {
-    "bing": 12,
+    "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 25,
+    "google+Arjun Kanungo concert": 24,
     "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 9,
     "google+Arjun Kanungo new single": 52,
-    "google-hi": 24,
+    "google-hi": 26,
     "youtube": 15
   },
   "items": [
@@ -1103,6 +1103,19 @@
       "own": true,
       "domain": "youtube.com",
       "id": "b093d44ae92f"
+    },
+    {
+      "type": "news",
+      "title": "Anjaneya University Star Night: आंजनेय यूनिवर्सिटी स्टार नाईट: बारिश बंद होते ही अर्जुन कानूनगो ने बांधा...",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTHBNUjd1enVXcGstOFk4MkxqVzdFV0l4ZmQ1anQ4RGVxb1h1T1o0RjZvZWRDODhpUnIxV0tXM05FYVFTSEpIOFZoNnlzMzVLS25pNUFHeWdzUkVTMmM2WjNTV2hYbHlLLTZIUE83d216eUtiMjhCeXpnSjMwWFlfSWhrQlU5bUppYXQweE1iQzJvRlFiRlk3MjI0Z3h3TXU2dUNhNlA2T3piSENERHFHYm9KU0Jzc2k3MFo4S3hybXkwby1lVDc0a25zdEpZNGVnMzNJWktReDJwZzVaWE9HTDJOY0MyemvSAewBQVVfeXFMUHBPUWFVaV9QeDRKcEZGX2Y5dGpDOEo2ZVE1MEdsdUVJdGxKOXdLdWRmQl8xcWJlZGhTd0dBdE5RcWZpV2otb3FEel9UaEZ6Q1ExcDgyckpkOGpWdEZNeXNZYnFOX1YxTUF3Nk1xdEFrRi1IbmJmVkVVZXY3UjJwek9DbEJDa2NyaU1pUmYwV3RJME5IVzNrWnFXWjVyejZGNzFzZk0xVDBIRWpUZDN6YWhYWEQtZ0ItNzZ1b3NzZEFNOFhlQm84dk9ORkhSaGs0R2V6NmtRLUFFVjF4Y1QtQlVEZFJRdWJjRkh0T2s?oc=5",
+      "source": "NPG News",
+      "date": "2025-04-28T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "npg.news",
+      "id": "cb9f9e3b1ead",
+      "story": "cb9f9e3b1ead",
+      "spread": 1
     },
     {
       "type": "news",
@@ -3230,6 +3243,21 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo Is ‘Thrilled’ On ‘Aaya Na Tu’ Ft. Momina Mustehsan Garnering Over 100 Million Views On YouTube",
+      "url": "https://www.koimoi.com/television/arjun-kanungo-is-thrilled-on-aaya-na-tu-ft-momina-mustehsan-garnering-over-100-million-views-on-youtube",
+      "source": "Koimoi",
+      "date": "2021-06-30T04:37:00.000Z",
+      "image": "",
+      "via": "bing",
+      "domain": "koimoi.com",
+      "id": "af9331cb5c31",
+      "story": "d54b421d1841",
+      "spread": 4,
+      "inspected": true,
+      "imageTried": true
+    },
+    {
+      "type": "news",
       "title": "No better feeling than being appreciated for your work, says singer Arjun Kanungo",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSjFUSkU5UWNsRGNqMTlPaEhLaWItT05BbUhCaEpRU0pvclUxUHNzeG1tRnMwSkJEYWI0RmJGVmp1VWdyQS1SWW5XZHdHUkFkZXdBdlRDVFozVktWRzJLa0xDU1JSNDhqZ0hwSWxVRW5Rd1FOVUcyOFY2ZVYzVWpHUFVvTkczTVQwM3g2Nzc0NDZVUHlxeTBFUVNBRVhuVUwxOGIwUDctOG02ZG5MeXphcDZCWDBlS25oWDJvVkNXcFpWQlFUX0ktWXdLem12NGpCOExUNWM5Z1pOUQ?oc=5",
       "source": "ANI News",
@@ -3252,7 +3280,7 @@
       "domain": "indianewengland.com",
       "id": "d54b421d1841",
       "story": "d54b421d1841",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",
@@ -3265,7 +3293,7 @@
       "domain": "hindustantimes.com",
       "id": "3c1f0a24495a",
       "story": "d54b421d1841",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",
@@ -3278,7 +3306,7 @@
       "domain": "indiaforums.com",
       "id": "7a4ed3c8a221",
       "story": "d54b421d1841",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",
@@ -3775,7 +3803,20 @@
       "domain": "peepingmoon.com",
       "id": "07b65ab509ed",
       "story": "aa9d66aa6bab",
-      "spread": 3
+      "spread": 4
+    },
+    {
+      "type": "news",
+      "title": "Engaged : अर्जुन कानूनगो ने गर्लफ्रेंड कार्ला संग की सगाई, फैंस ने दी ढेर सारी बधाई",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzBkeXVhMEU3bXVfNlBMaUpzU09aV0VsUlZHNWI5ZlhNOVJhTnRockJJTkRMV1NwcTlaU0ZVNWJlcWFmYUoxcDVpbTJUMXpvM05lLVZwaFRhY25xcFUzWFRrWlh4dTBoX2hVUGxjelRuekY5ZmdUUmtyYnFSUlF5Y1V6SGVocWJPeDdhOFhGc0tVVVh0VVB2dzBVVkpjS0xURFh4Sk1VM0ZpbnJhSXVJRENBWW92VmVQemZnaVdER0U0Zw?oc=5",
+      "source": "www.tv9hindi.com",
+      "date": "2020-11-04T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "tv9hindi.com",
+      "id": "9d26445f4701",
+      "story": "aa9d66aa6bab",
+      "spread": 4
     },
     {
       "type": "news",
@@ -3788,7 +3829,7 @@
       "domain": "indianexpress.com",
       "id": "aa9d66aa6bab",
       "story": "aa9d66aa6bab",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",
@@ -3801,7 +3842,7 @@
       "domain": "dnaindia.com",
       "id": "8c1c1e734e8b",
       "story": "aa9d66aa6bab",
-      "spread": 3
+      "spread": 4
     },
     {
       "type": "news",

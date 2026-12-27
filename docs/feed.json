@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T01:33:36.237Z",
-  "count": 344,
+  "updated": "2026-12-27T08:53:43.982Z",
+  "count": 347,
   "sources": {
     "bing": 12,
     "google": 100,
@@ -9,11 +9,40 @@
     "google+Arjun Kanungo concert": 25,
     "google+Arjun Kanungo interview": 50,
     "google+Arjun Kanungo Island Vision": 9,
-    "google+Arjun Kanungo new single": 50,
+    "google+Arjun Kanungo new single": 52,
     "google-hi": 24,
     "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "Arjun Kanungo on his return to music after a hip injury: My doctors were telling me, you might never run again | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQekktU2RfZF9lZFdNZXlQcDU1UmwwWHlRaGx6MjZMVHVNejNvZDBTQjdIU1BXSGR5V3EzSWFJQXlNRUFwOUhmTDMxS0JiQXZVNHd6ZUNsa2VuM20wVWJHRmlOdmhZNTM4c2VvQTdTWmdXMi1idTVsaDNBVUFjc1gwMllGek9xLUtFc0w0SDRPTmNqRVpqa2FVZ0tFQkRieHRLRmd4M0JYdVoyamJtOHNsNjBLdzZDcU5BZzRUd2V1a2hCQkZvTXI5ZnAwcV9acTVzU0tEQVp3WkliRG9QS1pOUjlJcGFfWXBpU2tXd3RoNkdCci1IeGRGZlpuX0U2bV9HVjJkRdIBigJBVV95cUxPQmZSM1JwX25CaHltNzBBamJ5U3hTV003MUxnWm9ia1J3SDZaSE40QWJ3NllIYXl1ckhpV2liOFEwdEhHNjhQXzl4djhuWGtGb0RqZHZyVW5adWRWYkNxYWUtUURKR04zdXBieDlmZEZCRzV6elBBWm1pSjM1aEE5S1pmUWRQekdnZVBmVGdoNDNoZFFzVmJkelhzRzlUZ0hlT1R4QTlyNDhnQzVlNFhHQlZocmc1eS04TDlURlRXQzFxWDNtMjdaVGwyaHBLYV9YaFRVbzNjTmRXQzNiLUZiNFdWc0dJQjFFOHdUU2VDRDVyYk1BUXZzWUZvUC1UUHBaUGVneVZjWElYZw?oc=5",
+      "source": "Hindustan Times",
+      "date": "2026-12-27T06:18:10.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "8b00d168dada",
+      "story": "fd9fb55cb9be",
+      "spread": 2
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo on his return to music after a hip injury: My doctors were telling me, you might never run again",
+      "url": "https://www.msn.com/en-in/news/other/arjun-kanungo-on-his-return-to-music-after-a-hip-injury-my-doctors-were-telling-me-you-might-never-run-again/ar-AA2kozsj",
+      "source": "Hindustan Times on MSN",
+      "date": "2026-12-26T22:18:10.000Z",
+      "image": "http://www.bing.com/th?id=ONUT.y80ldhs4teVff2eP2UX9kA&pid=News&w=640&h=360&c=7",
+      "via": "bing",
+      "domain": "msn.com",
+      "id": "fd9fb55cb9be",
+      "story": "fd9fb55cb9be",
+      "spread": 2,
+      "inspected": true,
+      "imageTried": true,
+      "ageMention": false
+    },
     {
       "type": "news",
       "title": "‘I didn’t want my music to become a formula’: Arjun Kanungo on returning to music with a renewed outlook",
@@ -3876,6 +3905,19 @@
       "domain": "indianewengland.com",
       "id": "6ec786c81761",
       "story": "6ec786c81761",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo's new romantic single Fursat Hai Aaj Bhi is close to his heart",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYXVOSjFub1FNd01fU0luVjRrTDZuNm5aMV9WYUdNOEV0a3l4MFNnVVlIUHg4MTNLSWoxWld2MkN1Wll3V0hPTlVfMWYzWGN2Z1JDUk1CX2hac19xUEkyQzg3S1dqUFk5TURsMUdWSHd3QllobksxMHFHZlJCblZ3dDJpbGtVZmxwSzVWV0w3U1RQQ0Z4RHpyWTlLREpFal9RRWs4cXRQNlhGdm5QMTJoRVpBeGNPR1paMWZWdHVtTUNkSExuTFAwa1kxSl84QU5WTzRBR3F1bW5vUdIB5wFBVV95cUxPOXkwQXFValJVcXk0Rmc1dXlTWl92MkdURy1SMHNLeDlKa0pBdVlCbWxWRnlkQV9HWENGemFoQzBkREFVZGp2Sy1aejllVDZmZWtSUUoyVWg2a2ZHc3ZUOVRCTGFNVUM2anMxU1hYdEltNGw3ZmV2bXpXRi1BWnpJZUR5N1JxNmZzWmZaTnN4S0J0X3BlOV9FWkdGN2kyaFVoVy1ORjl2TnFGV3VZeUNEcnZiTHFRT3E0aDBwWWJ6U0JoTldPckVXUkdUMVItWXJSWmo3d2xKN004LU1ud1J3dVJtTmI2WVE?oc=5",
+      "source": "IndulgExpress",
+      "date": "2020-07-02T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indulgexpress.com",
+      "id": "47fb22775e09",
+      "story": "47fb22775e09",
       "spread": 1
     },
     {

@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-29T02:27:13.705Z",
-  "count": 351,
+  "updated": "2026-12-29T11:06:10.049Z",
+  "count": 352,
   "sources": {
-    "bing": 11,
+    "bing": 12,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
@@ -10,7 +10,7 @@
     "google+Arjun Kanungo interview": 48,
     "google+Arjun Kanungo Island Vision": 10,
     "google+Arjun Kanungo new single": 51,
-    "google-hi": 24,
+    "google-hi": 26,
     "youtube": 15
   },
   "items": [
@@ -3490,7 +3490,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "8d24e25ba509",
       "story": "8d24e25ba509",
-      "spread": 1
+      "spread": 2
     },
     {
       "type": "news",
@@ -3504,6 +3504,19 @@
       "id": "b06c3d829eb7",
       "story": "b06c3d829eb7",
       "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo 'was nervous about' first scene in Radhe with Salman Khan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNnE4dU5KOWtFeGlwSnY3Qjh6dlNyVUZYTThwZEo3OTRHLWhKUEx3U0xJTWJoTDZVdEtZRWtOWFZQLU5Dc0k3Vy0yUmctZ0Jxb0RDWm1SY2pTc0pQSDg3QTZ2UjdUZjR4OVFCZDB2b1NHckJtSVlaNV9hSFFPRWJUSC1aVEpQd2dEMUpPcUFpaDZCcDJEcDNKcGZaVmFIMzJkR0JWTXEyalcwX1BncU55Szl1T1BBdDF3UGww?oc=5",
+      "source": "Mumbai Mirror",
+      "date": "2021-05-06T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mumbaimirror.com",
+      "id": "68f65bf37792",
+      "story": "8d24e25ba509",
+      "spread": 2
     },
     {
       "type": "news",

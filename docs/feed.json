@@ -1,16 +1,29 @@
 {
-  "updated": "2026-12-29T11:06:10.049Z",
-  "count": 352,
+  "updated": "2026-12-29T18:52:40.455Z",
+  "count": 380,
   "sources": {
-    "bing": 12,
+    "bing": 0,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 25,
+    "google+Arjun Kanungo concert": 24,
     "google+Arjun Kanungo interview": 48,
-    "google+Arjun Kanungo Island Vision": 10,
-    "google+Arjun Kanungo new single": 51,
-    "google-hi": 26,
+    "google+Arjun Kanungo Island Vision": 9,
+    "google+Arjun Kanungo new single": 50,
+    "google-hi": 27,
+    "history-2014": 5,
+    "history-2015": 10,
+    "history-2016": 7,
+    "history-2017": 10,
+    "history-2018": 12,
+    "history-2019": 14,
+    "history-2020": 31,
+    "history-2021": 17,
+    "history-2022": 91,
+    "history-2023": 11,
+    "history-2024": 11,
+    "history-2025": 21,
+    "history-2026": 44,
     "youtube": 15
   },
   "items": [
@@ -880,7 +893,20 @@
       "domain": "socialnews.xyz",
       "id": "c241e52d3dfd",
       "story": "c241e52d3dfd",
-      "spread": 1
+      "spread": 2
+    },
+    {
+      "type": "news",
+      "title": "Ashish Chanchlani reveals why he was stressed working with Arjun Kanungo in ‘Ekaki’",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVlNaVdVX09FY1lZQ3lzX1RRUUc5dmctQUkyYVFDaVBPSVM4MHJ3SmRuNVZfTkl2c09MNVlSZGtWNVN5Y0NOcVMwd2N5RktDbGhmS21zemltWVRNQ3lzeEhxRy0xeFlaYlZGVnl2T3VlTzd1MEhiZng3dVpxMDFMUURXN1ZNaFNJWDNJRUt5d3luLWlleFJCbWNxa2ZHd3lVXzRRTXp2NzJQbm9lRmtLcEI3ME04S3g5ZkdraTlndjk2QQ?oc=5",
+      "source": "Lokmat",
+      "date": "2025-11-28T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "lokmattimes.com",
+      "id": "996c50e961e0",
+      "story": "c241e52d3dfd",
+      "spread": 2
     },
     {
       "type": "video",
@@ -1223,6 +1249,19 @@
       "imageTried": true,
       "inspected": true,
       "ageMention": false
+    },
+    {
+      "type": "news",
+      "title": "I lost all my confidence: Arjun Kanungo after gaining 30kg post hip injury | Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORUdycjFVMmNONHNnVl9xZG5WTGhZVkk4Tm1tWFlCT1VINzRIcVpKSWhJOFNpM1pvSERHaHpPMV81WlY5SG1sZUNmaWY4MjJPWEhrQnJkQUNtSHA2bkpZUExkVjdxU2JMRnpYbUVWZF91NVRHRFEtV2I3ZG5hRWltWkZQZE83UmVRR3RyaUpVYXBfYzBQMWFwajZLZVpkWmxLZ09hT0JLZUVJZ3JiRnlFSGg1by13UnM1clA1TE5PR0xHdGxxVWctVEVfUmp2TUNDZ1dmTV9B0gHbAUFVX3lxTE5XTHJIaDhPbDR5X29MeDJocnFZU2JKbHNQRC1ZSkxzZUU0ckRYQkF4WWVtdUVhdml5ZGRZTV9hVHBBNXBlcHJDVmlUdFZIdnhPOEdfZk4wMDRvR3VPN3hseTd4b1dZMU5UTmJoTl9Ic2VQMTU0NU5wa1RQQWRsR256OVVUWFVhLXJLblJfanBvR0FxbGRmb1lidGM0bjc1YV94bU1zY085d1QyZ0NVMC04d2p5YUk4Vi1JVUhMZzcwUWNTYlFqbUZEd2dsUUNzOGVsWnRMc3hVVlNGWQ?oc=5",
+      "source": "Hindustan Times",
+      "date": "2024-11-17T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "3b21169e114b",
+      "story": "3b21169e114b",
+      "spread": 1
     },
     {
       "type": "news",
@@ -1735,6 +1774,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo And Carla’s Wedding Lookbook",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdmZaa1ltN0pYSFFIMVhnclFOQ0ZLTk5BdE1WY1NrX1Y4d2NHMkk2RzdONzBRYnozaDNBQ3Zic3EyeUxjSmlZUmdUa1c4TExHMzJ3S2VKaUJGYWZ0WWxmY2ZfaG9YVHd3X2FINFFoX3FpRjJnbEMxTEpnZWtJTTRENC1EeWpXR09maEVNQtIBjAFBVV95cUxOdmZaa1ltN0pYSFFIMVhnclFOQ0ZLTk5BdE1WY1NrX1Y4d2NHMkk2RzdONzBRYnozaDNBQ3Zic3EyeUxjSmlZUmdUa1c4TExHMzJ3S2VKaUJGYWZ0WWxmY2ZfaG9YVHd3X2FINFFoX3FpRjJnbEMxTEpnZWtJTTRENC1EeWpXR09maEVNQg?oc=5",
+      "source": "BollywoodShaadis.com",
+      "date": "2022-11-21T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "bollywoodshaadis.com",
+      "id": "b99fe72bbf22",
+      "story": "b99fe72bbf22",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Baaki Baatein Peene Baad is the one song that changed me, says Arjun Kanungo",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQXd4SFBxWVd1VnJZSUtSWUVBRTdwUW5QNU1kQUNOMXkyNUJDeUtUMHh5dll5YWhocUJnR3FqWFZwR0Z0aEVnci01REk4RktybGV6YXZXQnJmOWd0c2VIODZfWHZRQ2EwZFFBR2h0cW41bjQ4WUs4QWZpZWVDRTlhak9sMWlQRFlzaGhvV2JxN0pxbHg1aWJjQlhFczhzX0FWNDJtOW5uRnJlYU4xby1tLVFVcm41ZU1pVmfSAb8BQVVfeXFMUGVydWIxRkF0Y2NqaGxzWl80Tjh6c3NUNF8xYVpGTUJRYlQ2UGxqTnVncVZ4YVVHQjJfYmhxdFNsQkVBSU1kMXhkV0FnWlhzRzBpdjVMcXc0bDc4OXd6Y0Vpb2ktUXhRMUVjcllwaUIyTHpIaTloMjRoWlZDZFZzMVhpV1pCOURyRlpBTnZOalgxSzc4MmxBQUo4ODFLNHo3cG1ob2VlbktTQXdCUVE2YlQ4MW5WTVRnUXBLRlB3RXc?oc=5",
       "source": "Free Press Journal",
@@ -1935,8 +1987,47 @@
       "via": "google",
       "domain": "indianewengland.com",
       "id": "684e3021f20d",
-      "story": "684e3021f20d",
-      "spread": 1
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "‘Soon to be citizen’ Carla Dennis calls India adopted country on Independence Day; shares wedding pic with Arjun Kanungo | Bollywood",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWGJLRmgzb0RXM2k3elV1XzJBZ1JjaFBPekEwQVpfUUtfaWpIbk40QUh1OWF3VHRjYXNFOFAzVzlDNG82QW9HTDRRUHZDeW9aeXUwd3dFWWlkeUt6SU1KOFRxY2I1OTk3Sm5uZm0tOUo4WGROdEVqWWhwZ1VxaE5pYUV4QlpzdldBajdkQThVYTZoWjA2SE1uMlFPSUQ3MmdXRUx6dHYzQVJkVEs4dEcwcW82ekcwQ3RXNFNzdnpyVlo5YUJwNk1tZ2RsTlp4M1ktdEdBb21EVlNGTTRQeXFJYUZaN2NfbXljMXfSAe8BQVVfeXFMT1o0aXA2RjNQWUpZUVY0SjdQVHM0ZmI3V0dOTFhQbGVVRDJzQUNYOWZoUHNlb01DUHNkRjBqck0xOFpnbUNPbk1ka0FGUG9OS096WFZoSFVGVHQtOFlCZlh6akZYcERQVzVIX3FlZUdDZ1JCMFN1YmFHTl85RzlLVW5wYWVuLUtIb3FZUmZyckxCY1NSbWdPT3NfNTFhLWZqcm9hNHlVZUJxVE80RGNxYVRFakZwakhWVnZheUljSjhnM3kybWUya0REZjRhTnhNYUZKd3FPVGt3d0ZudnlxbHAwQVA3eU9DSVRVazVXdVE?oc=5",
+      "source": "Hindustan Times",
+      "date": "2022-08-16T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "hindustantimes.com",
+      "id": "d40c27cfc7bd",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo's South African wife Carla Dennis calls India adopted country; shares priceless wedding pic",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRDdFcnNQeS1hOW1ScEplejBxSkZibGNqV3RZMkJxRDYwMzhzNTlfQ2t0UXFfYl82WnVWT1VaaEtLSkg1UU94UUFfRVY0TlFGTi1vVktZbUVZSGVlUGs4UUx0VXVaN0pSVUYzbkxLYVJCSENCc3B6dXZxNkszNFNGdzVHZVF5eEI4RjJibXU5Q1Q0dFlDWVM2d3psa3V4cUJteVhkRmtfbmt4bG53U3pXU0ItMjMtbHgycnZ4UXZZdU1yOGhwWWtQSU5oN3NNSlVoWUdWYWtZczkwTF9EQ1dGUnpkaUxNQk1BUW12T1JCTVlGdnhRMHVNa19mbjRxOUxsLThBZ9IBigJBVV95cUxOTVgzc0ZYV1RhV05xR0lDakdtRTNsSzNWejVmbXQ3SUNucHFuMzM5b2pVM0I0ZFpTcjRyQWZENU5QRXZDdXFjOUZ2Y0xTTFlpS01ndFhVdTRJTTFCQ3pvcGlCSmhaUERNaFpsa19na3BjZ1lFZTQxNkxEQnlOZ3N3XzdQTHpKenlhOW9GOTZwWGtJVU41YWtCaTFCNXI0aFR0OXMtQXc4ejN1V1ItVWY0RmpzbEZFNzRiTXRnSGdtZWl6V3lGLWo4bFVfT3p1dmxWWGY4a2h5a2M5bXVnVE1PbmZBOTNXS0tpVnJwRkZBVXpEVjJYMVlJNVNwblRKVGV6ekM3N3ZkVUNhUQ?oc=5",
+      "source": "India TV News",
+      "date": "2022-08-16T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiatvnews.com",
+      "id": "c819a1de0847",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "So proud to have India as my adopted country: Arjun Kanungo's South African wife Carla | 'Thank you for accepting me as one of your own' | Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHVwNk1vNTFET0JQSGhmaFFiOGY4Mm1IUFVWRE1hQzJ5X1laYVg0X05QX1hqalRiWklJYnpOTXJtT1V4TERZU0h1Qm9kSm1VNGI2Y0o1LXdMbXVuZWJDVlBYYld5TXc2UHRGRjRJWmtuNEVyUG5hZUhKWGNGVWQzZU5udnllR2pKX1FBWDVXT3F3WlBvcjFER3hzeWtQX2s1eGROU3l5Wl9rbzhyblFjcU00YzRqNDJDN1h1QzlxdkZCT3d0WUHSAcsBQVVfeXFMTzloSU40SHNXeGI1V3VLUzhFLTNyRG03WVlZQWFYSm1uOGxfVjBBaU5pRGpKS1pocWduVURKZUZ6THczcnd4bTZJVnh4LUhnSGIwQmRKVDJFUmdOYTZWU1NCaXBybjl2aTNPSWp4VTR0UHpIUlBQdnVxOTJHSnppRTN2S1kzSG1JZGZRLTdKZjBsZ200T0Z3UDVHNTJMeXlsXzJ3SWROYzFuX3BOOXFLaGlRbFNnZ1p0VnBGUnVtMHZVcWJaZTdjQmN2RnM?oc=5",
+      "source": "Inshorts",
+      "date": "2022-08-15T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "inshorts.com",
+      "id": "3a642a47244b",
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -1948,8 +2039,8 @@
       "via": "bing",
       "domain": "hindustantimes.com",
       "id": "015b876f0143",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -1964,8 +2055,8 @@
       "via": "google",
       "domain": "newindianexpress.com",
       "id": "6f3e0a9f7fbc",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -1977,8 +2068,21 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "bbdbb50f6179",
-      "story": "2b28e8165a4b",
-      "spread": 2
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo, Wife Carla Dennis Share Stunning Pics From Their 'First Night Out as Mr and Mrs'",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObEVSb0E5V3FBdVBqaWdWME84NzNqejVjUjVYRGRkdFVzOVJQdkxJald6c2JHdGNtaXFqWTQwMW81S29ISUtkbmJaWVhSOWUzS3VtSVVuVC1JcXJHdUloUkgtaDR4S09oOF9KREpSa1JndFNQYThHV3huRnJ6MnlrbVlORmpNVEJXa3RGUmZMZDVMRVp3VTlQUGtFZkNMWmNuMzJraWJrVmRhdENwb0NPdk40YXdscWZrLTVEN0prdmVtUjB2eUdtNE9mczB2SDBHLVdyeUk5Y9IB3AFBVV95cUxOV0RaeTBfUkpBMktUOG5lcDRtTTBsazkwQ3hGeGJpRWhsOEh2eWhjYXlnMlNCMDVpTHp1SEc4SVY1a3ktanluZ0JFRVRFVTBqZjRBNW4zMjdMbFZoWm5RaEZGdjgtMzVxSUFweFlqcVdfZHRZU2U4OG4xaGV4bWRWdTlZM3lISldxaEo5Mmcyd2pkQUdoaVU4VGF5NXdFUmRXT0hBYWtsUDJISU9hV0szTW9jdFBtUVVYMnBZOGY3MEZSaUpPb1oweG5YdXAwSEtuRmg3TG5LRnhGdkUw?oc=5",
+      "source": "News18",
+      "date": "2022-08-13T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "9135db3c9fc4",
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -1990,8 +2094,8 @@
       "via": "bing",
       "domain": "ndtv.com",
       "id": "2b28e8165a4b",
-      "story": "2b28e8165a4b",
-      "spread": 2,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true
     },
@@ -2005,8 +2109,8 @@
       "via": "google",
       "domain": "mid-day.com",
       "id": "d3f707a2eea4",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2018,8 +2122,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "d4264366fff5",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2031,8 +2135,8 @@
       "via": "google",
       "domain": "indianexpress.com",
       "id": "27f89978e259",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2044,8 +2148,8 @@
       "via": "google",
       "domain": "indiatoday.in",
       "id": "5560ee00c01e",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2057,8 +2161,8 @@
       "via": "google",
       "domain": "bollywoodshaadis.com",
       "id": "9d6047702fa0",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2070,8 +2174,8 @@
       "via": "google",
       "domain": "abplive.com",
       "id": "32f55b9e60e7",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2083,8 +2187,8 @@
       "via": "google",
       "domain": "indiatoday.in",
       "id": "311dda8113e1",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2096,8 +2200,8 @@
       "via": "google",
       "domain": "hindustantimes.com",
       "id": "2a8eceb1ecda",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2109,8 +2213,8 @@
       "via": "google",
       "domain": "news18.com",
       "id": "7abf0e06c00c",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2122,8 +2226,73 @@
       "via": "google",
       "domain": "gulfnews.com",
       "id": "8dbaaa89b883",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "4 Style Lessons Millennial Grooms Must Pick From Arjun Kanungo’s Wedding Look",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1FKR2c3UTJCWHlZR0pvdHhCb1hHN0pCR1hkMHhzZmVjMkg3U2taYzRqZzk1cGR0UFdYTTY1ajZXY283NjlZQWpXVm9uMWtHQ2ZfamZnLUUxY3ZrbFVaOF9fc2lKSkxqaHZSZHpiakNBdjgzaEtUemZPZ1pWNGtuM0dmZXdPTXYtSEVhU25iYWpldTR5SkpzTUQtMTkwZnhEbkJzWlNPU3diOVVmREpsRGZvd2Y1dUZM0gG-AUFVX3lxTE9xaEZMUS1GSVpCd1FndTJrV2ppemloS05MYjJGSUFjMTJNT1BzVEp0OU1GdXlMUUZhVkVrZlNxMnJ6djZLSUVwRmtTYUp1WEFxaTYwazdaRG84LUVNU1B6RjE4cldzNjFYT0FxeUViVVkxc3ctWnNuLUxGVXcwaVpOd1FFUV9aV3FnUENKRnp6Y1RXRlp1T2RlTDZob1o2SnJTODNzNE5kdjU3TXZVZW80b0RaM1hScWlYLXV5aVE?oc=5",
+      "source": "MensXP",
+      "date": "2022-08-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "mensxp.com",
+      "id": "35d389bd69ec",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo and Carla Dennis' dreamy wedding and reception pictures",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOclJhM045ZHFRTGJvVkxTOGpUT0w2Ml9LRnp6bml4bHBOWXZOblFiSlNQYTk2dVRCQ1QtdUdRV3h0UXd3bG9FMXJaTzMyWHpQY1REQjEyZDd3U3pfNWFmQkFzOFRqWnFNMWZ6QUVoQVdhRGxTb1hoblFaY2dqZXl4bnI1WE54VVZSUV9iYjFrNGFrMFgxQVNITzZsczh0VUhoQkFEYkhqUzBYNUUwempzNDlONXZUUzBMdVdMd2I3cTJjZ0xqZXRHeEFzYVpRRVh0REQyTjZwRzFJampEX2R4TE1VVjQ5Q1FyYVZmbWRlRVXSAfABQVVfeXFMTnJSYTNOOWRxUUxib1ZMUzhqVE9MNjJfS0Z6em5peGxwTll2Tm5RYkpTUGE5NnVUQkNULXVHUVd4dFF3d2xvRTFyWk8zMlh6UGNUREIxMmQ3d1N6XzVhZkJBczhUalpxTTFmekFFaEFXYURsU29YaG5RWmNnamV5eG5yNVhOeFVWUlFfYmIxazRhazBYMUFTSE82bHM4dFVIaEJBRGJIalMwWDVFMHpqczQ5TjV2VFMwTHVXTHdiN3EyY2dMamV0R3hBc2FaUUVYdEREMk42cEcxSWpqRF9keExNVVY0OUNRcmFWZm1kZUVV?oc=5",
+      "source": "TimesOfIndia.com",
+      "date": "2022-08-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "93a2109fff8e",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Singer Arjun Kanungo ties knot with longtime sweetheart Carla Dennis",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbl84c0tIM0w0d2RBWld2cTltanNIcmpqYU5NVlpKSEdRb1RpSlBoeGlCMlUwd3QyRHBraUt5Ni10cUxoSkFabkxFR0RWcXVZM3paTHBxNV94Q21qcG8zeGU4T1Y5Z2xHTzlQQXlYNkpRMGxQT0FEcnk2Qi1xTzVfNTZydElSLXhGNFJHSkwyRW84TlhiUENDM2hJR2ZOWW53MmNkVDFabW9uU21sSWpkUmY3V20yUlFKM25JS2JUR1pLZXZ6eTlBZ09Cci1ILThvYV9abmJGN3dXUXk10gHiAUFVX3lxTE9RanZNb2V5UGotcEdrdTVaNW1ybUxNNDZ5eG41ejZ2UGxFZUJ1VjFpOWl3TU9iZm04TDNnUDMwaVlqSWg0STNIRVdwR1NYUGNBTjFoYmJWS3ZvSG8wQVdUQ0pGZzRLeFVWd3Q1bzZTbFZsSVFhTmVuV0FLbVRJbEVuaTBlNGpQU0NkYUpFS2hIOGxkYlAzMmE4VHRucHktbzVQQWFsUDdvbG1yRVRvRGV0T0xJQ1Z2dnZfNC1Rc2ZLWEk3N0ZoUXhuY1lCbHNTSHVXeTdHYnN1NVRTTHF1Z0J0TGc?oc=5",
+      "source": "The Economic Times",
+      "date": "2022-08-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "economictimes.com",
+      "id": "669705ce6a64",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo, Carla Dennis’ wedding reception in pictures",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTUY0WDNCMXJxUkpkTm1qUTAwYnBfVzNBbC0wams3RDFIR2N1NXU2Szl1VV9WVnAxclFWQnFTV24wZ0JmdVo2T2VrUjJmTTlVTnpIZDMxaEJ5SkZLVWVxbVRlQ3BHeTByN1BWMmwzdWJ3bWZUcnFJMGRMRWNOdEJQajl1RE51OFdhT000TTlKQXNwVTQ4b3hDbEdtalZkcEtNdHo4SWJQN1BnUHo0T2NySWVFONIBswFBVV95cUxPTUY0WDNCMXJxUkpkTm1qUTAwYnBfVzNBbC0wams3RDFIR2N1NXU2Szl1VV9WVnAxclFWQnFTV24wZ0JmdVo2T2VrUjJmTTlVTnpIZDMxaEJ5SkZLVWVxbVRlQ3BHeTByN1BWMmwzdWJ3bWZUcnFJMGRMRWNOdEJQajl1RE51OFdhT000TTlKQXNwVTQ4b3hDbEdtalZkcEtNdHo4SWJQN1BnUHo0T2NySWVFOA?oc=5",
+      "source": "Free Press Journal",
+      "date": "2022-08-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "freepressjournal.in",
+      "id": "264992464459",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Couple Goals! Sussanne Khan And BF Arslan Goni Arrive Holding Hands At Arjun Kanungo-Carla Dennis' Post-Wedding Bash- See Pics",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOX1h2d3ZaQVc0a043N3FVSXNWUGNqZjJZdFREWmI0b0JKc2NBSVo2WFo5c181Zm5UUGtHb29pVEpQaTZJSW9pQmVrV25DZjJrUTVaUWx6NWhyUUtXS1R5QVJzYkQ1cnFSZUNNYThzRDRpaU9PNE05eUJlVFg2SHNrN0RibG5zZTE3VUtXYjM3bHR2Tk1XWlRrNTRlemVkYUEyckY5SjA1MHd0aHZqRmhHTG95SjNwRWNxTnM1bXVOQVdHR2RxRDlrd01xN3pZME1YYnRlZEJzcnoxaHpraU5ONlMwZjBkU2wtb0R3WWdUejFMNzg?oc=5",
+      "source": "India.com",
+      "date": "2022-08-12T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "india.com",
+      "id": "d2da0a51c9d3",
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2151,8 +2320,8 @@
       "via": "bing",
       "domain": "ndtv.com",
       "id": "47059af2e60b",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true
     },
@@ -2166,8 +2335,8 @@
       "via": "bing",
       "domain": "india.com",
       "id": "f65cf9b06d65",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2182,8 +2351,8 @@
       "via": "bing",
       "domain": "photogallery.indiatimes.com",
       "id": "98a7c813f9ff",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2198,8 +2367,8 @@
       "via": "bing",
       "domain": "hindustantimes.com",
       "id": "70e2ebb4aaf0",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2227,8 +2396,8 @@
       "via": "bing",
       "domain": "indiatvnews.com",
       "id": "a9b16e75663e",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true
     },
@@ -2242,8 +2411,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "60ca8621a981",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2255,8 +2424,8 @@
       "via": "google",
       "domain": "indianexpress.com",
       "id": "33d624abe1ee",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2268,8 +2437,8 @@
       "via": "google",
       "domain": "theprint.in",
       "id": "6787e33a5eb5",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2281,8 +2450,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "4944fe6de8b4",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2294,8 +2463,8 @@
       "via": "google",
       "domain": "aninews.in",
       "id": "ed598cc26205",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2307,8 +2476,8 @@
       "via": "google",
       "domain": "indiatoday.in",
       "id": "1576e03164b9",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2320,8 +2489,8 @@
       "via": "google",
       "domain": "lifestyleasia.com",
       "id": "cbd58e7664f9",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2333,8 +2502,8 @@
       "via": "google",
       "domain": "navbharattimes.indiatimes.com",
       "id": "9c40dce16480",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2346,8 +2515,8 @@
       "via": "google",
       "domain": "bollywoodbubble.com",
       "id": "018efb2511aa",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2359,8 +2528,8 @@
       "via": "google",
       "domain": "ptcpunjabi.co.in",
       "id": "14cd9b707a2d",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2372,8 +2541,8 @@
       "via": "google",
       "domain": "hindustantimes.com",
       "id": "38fed130db30",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2398,8 +2567,8 @@
       "via": "google",
       "domain": "news18.com",
       "id": "64135edde265",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2416,6 +2585,58 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo, Carla Dennis first wedding pictures are all about love, hugs, kisses",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWmtPSG5ZcnoxN1BSVUlhMFRQU2p2eDJaZlNEQlp6aFhpdXBfU1V3NTVDcG9mb3QyM2pGR1VxUEs4b1JHc3RjeDVOaXFoMFJzNXNfUHNHLWZSbHlEa1Z4ZW5PdS1Bc05TZVBhYVZHSWcyVUhUbXhGV1JiZ0dsSjhBcTZvNW5zM3hrUnhFTEZPU2pHQWQ4enc2YWV0SnJWWnVGOEJZbDRaNXlEM21TWHRFemEzMU12UzdTT2ZtZXRSOTZCUGNvZGlPQWZnQkQ4cFNndWpTa0xBT0NFeGlRUlFWUQ?oc=5",
+      "source": "ANI News",
+      "date": "2022-08-11T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "aninews.in",
+      "id": "80a371c81e5d",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Marries Long-time Girlfriend Carla Dennis In Intimate Wedding Ceremony, Bride Wears Red Sabya",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPeFctQU9hMVpoMDZFVFFQMmpJRmtvOWdqNjFOTDdrZjRLaV9xQWE3YXdPMmZSTGZ4WlpTdHViTl9wTWIyTkNuTVlvZ1VHQzlLLU96Mi1SYVhfS2cwUXVYb1BSYl9Wa0ViYlNHOGIxN1VuSmo2Q1lteHV4MnpTSGVwWXVuTkZsSVJselpyMXE4WDlRWFVranRPSzNURURBYm5IZVNwT296Rkc4V0pDMUFSZUR2dkM5UVE4VHJiNUw4Z1EtSTlKSFRwU0J4cTJNRGt5S2Y3anRBTGFwYW05c1JXZkVRa0VJTE1LdjRNaV9YRk9lcGNsQnRjbkl2cEVQdHZEWlNyTHRn0gGLAkFVX3lxTFBlMEd1YmxtVUEyYjBLNDN1RktsOVpkZ2JFUUlEU1pKa29DZUkzVnZQMXEwYzZGc05XV1RoRFZOajVaejg5b0xvZjgwRGlKaFA2Wjd3RnduTWZWeFlpRkZHU1Z2eDhvM1pZS2dYVTFuMlZVOEtCakgyYWJpZ3hlNFpsNnBqMjB1ZFhrUFpHMHRFUGRpZkRmNnVtMVlZaGlIeVoyN2Vtd3dYQVlLY21sM3IyTlBtRlRkUjlXTFFfZF95TC13TVBUS1FGbXo2V0NmZFM3OXZnUkNaOWVPLWtjRVpmSmpTNFBrbnhVYWxQRi1neVNmU3pjc2pLS3hlTlFMeHd4R204TzZ3VEluVQ?oc=5",
+      "source": "News18",
+      "date": "2022-08-11T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "news18.com",
+      "id": "6cfa53a04f81",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo Ties The Knot With His Long-term Girlfriend Carla Dennis In Mumbai, See Pics",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DY1AxNFhURENVSThZdEkwZkpWSFYzbWRVX28xREppcFhLOEdIbnV1UUEyV0JTSjNOT1dQa3JyZDR0c0g3SGdkOTRhQmtXU19qRFlNc1o1R2FFRmI3dzZsZ0FoUUhkbVJS0gFuQVVfeXFMTWFxX2MycHdqeGJsVFFhT25BZ1l6czRoV2VMVVRXcUZscElNWTdUSlgxY1ItZWV0d3Q5SkRvYjBsbmZRTHhpMWRNbHNWOFk0OGdLMTJEVnRzN2Nzb1ZQNndhRU4yQ2szYjVadEZRWUE?oc=5",
+      "source": "Storypick",
+      "date": "2022-08-11T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "storypick.com",
+      "id": "b4c93ea742bc",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
+      "title": "Sussanne Khan-Arslan Goni, Bobby-Tanya Deol attend Arjun Kanungo and Carla Dennis wedding reception",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMzNPUG5qMHhPZEp2MHQ5TkZYandsWnU0cDhGRS1pLU9QOWprRy11R0llM1Bwb0N5eWVXN2JpOFBRdFVKbldVZ1VOZGhsbnpNZE1WZGdnSUlHM09ZeUhoc0VYOFcwRGVkZjRMcmZRNWsyRW1BcXRuVlJReUZPRHV0dm01a1pvallDMlA4dDhNaFA4c1JSaXVfT0RabVVpUkpObEFENmtJY2FzTW1WQkZLbHBEaGlQMk9XaGk2N2dlOUo1V21KMDVGcWk2Q1RUb0g2ZHNxMVZaQUhRaXhlOTI1RlZKNVFicGdJR2puOdIB8gFBVV95cUxOaVNtV3BGQlVIaWtFSGgxSUpBTHFTem5QU0lyazQ2Wm9IWmhIZURkNjJ4MWptT3JFT1NISG0wTEdZT3lBbmk0aXd5N0RvYjFncjhaSkZqRWtXc0hzaGdabV9MOE5feW1FLVBzdDN4aGFVeldvZUhzbi1UWUd2ZmV5WjFEVzFoMVhfMjl2YmNZTFNvQzQwSUZzNFVDaTBBNHpGSFVnRkN6VXhBSEo1Vnh3dDNQVFdzT3ZHUU5lRUdQTjhYcFpuSHVQMTZMNmdDcUUwQldFdkFIYmRrb3dUMXkwTWg3aHdNUjVKYlVMSkpEd01udw?oc=5",
+      "source": "India Today",
+      "date": "2022-08-11T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiatoday.in",
+      "id": "1c7c52d4f245",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo Dons White On His Wedding To Let His Ladylove Carla Dennis Shine In A Red Sabyasachi Lehenga",
       "url": "https://www.koimoi.com/fashion-lifestyle/arjun-kanungo-dons-white-on-his-wedding-to-let-his-ladylove-carla-dennis-shine-in-a-red-sabyasachi-leheng",
       "source": "Koimoi",
@@ -2424,8 +2645,8 @@
       "via": "bing",
       "domain": "koimoi.com",
       "id": "b75497f270a4",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true
     },
@@ -2439,8 +2660,8 @@
       "via": "bing",
       "domain": "bollywoodhungama.com",
       "id": "b8759fb6d9e9",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2455,8 +2676,8 @@
       "via": "bing",
       "domain": "indiatvnews.com",
       "id": "bd05058c1d95",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true
     },
@@ -2470,8 +2691,8 @@
       "via": "bing",
       "domain": "hindustantimes.com",
       "id": "f9f05502b95f",
-      "story": "a9357d4a0885",
-      "spread": 25,
+      "story": "35caefb75457",
+      "spread": 31,
       "inspected": true,
       "imageTried": true,
       "ageMention": false
@@ -2486,8 +2707,8 @@
       "via": "google",
       "domain": "ndtv.com",
       "id": "f9103430b9a7",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2512,8 +2733,8 @@
       "via": "google",
       "domain": "indianexpress.com",
       "id": "8315ea4f8f57",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2525,8 +2746,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "cd49fa1c17a8",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2551,8 +2772,8 @@
       "via": "google",
       "domain": "indiatoday.in",
       "id": "22da72742f9c",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2564,8 +2785,8 @@
       "via": "google",
       "domain": "bollywoodshaadis.com",
       "id": "6e70c045bb41",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2590,8 +2811,8 @@
       "via": "google",
       "domain": "wionews.com",
       "id": "74715395593f",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2603,8 +2824,8 @@
       "via": "google",
       "domain": "jagran.com",
       "id": "8803881e46d1",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2634,6 +2855,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo-Carla Denniss wedding: Salman Khan, Varun Dhawan, Shraddha Kapoor to attend; invitation card",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOXU0SkxEQjFkRmFLRjdhTEF5OGdfT2xiaUM3a2MzV0ZGdjI1X3ptMTI4eW4zSkJZVmJzaEJSaWFMbGpfQWNQZVFJT2hmZ2ZNMThjUFhrQkZ6Z041SGwzOEt4dEQ1a3luRy1xb3pyT3M3aVk0ampsTkpEeURsLWNfa29zekE5UVpmck9YWDdlY2gxSUJMbkRTbEI2cFR4OEVZeERVVU9paS0xN0Mzd3VvbTI5ME5VWmVRZE5wYlowRkFMNk14Q3hxMVd4ZzF3OEFLd01LeVRKUGRwcmxVNG1razNlRkhMaThLazQ0cEJWYTBBOFNmeDlzONIB_gFBVV95cUxPaEdpcTM5MzRmR1lXOXgtZHc0QnpuZ3pSN0FsdUVjeWs1bHk4YWt5Wms2TDZxTmNrUmxseVIzTHJRZjIybDh3RmxKcGJMZnQzcWY4bC1DTnRsckRGR21kOWZ2di00cTlzc3B6ZDR2UWRwSjY3cUFmTU9QM3NxOEc1QVJkREJfclpaUThNMGlMc0NsR1pGS3JNVTJuZzRrdndmbGVUZEg3UTZmYU1ndnJzY2tUTHhrTjJrVEhNdlhzWFZta2VKMDhCbERqT2FmUTFlbU5lcFU3UVlaM3dnVW5XaHVUamphSTB4MFYzVVliTEF4NnllcE4zX1ZMQWdtUQ?oc=5",
+      "source": "Free Press Journal",
+      "date": "2022-08-10T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "freepressjournal.in",
+      "id": "22bdf10ba9ea",
+      "story": "35caefb75457",
+      "spread": 31
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo & Carla Dennis’ wedding invitation out; Salman Khan, Shraddha Kapoor & others to attend the",
       "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOd0NaUkk1X0NTc0Z5dE9OWE1vMU1mX19qa0taaV92aTNIdktaWnBiMmEtVENfVjhCaWZYYmRmVGJTN0F1WHFqekJ0cXF3aFZjUzJHQy10bzZEYVYtNXRyV0x3ZTgyaTNHX2RtdGVKamVoOHJUSGFnUXlfQ005aGV2dHBmNTJmeFd3STZGYUhPWW1uSGVMT0k0dHVRZmhkd2g3eVNxNnJzUUdYeGQzOVdWc3hIVkJ0NFFJZ1NWazJVN1NESng4eWtiMVVrTTYxT0Z1b1VzYW1GeThBbTRQZGJfU01JbWg4ZWdadVYxQThGN2dyWGpCbFN5bGRxOW03WXhuM3N2S0N1dDdqeUFnSWJMR0tOaDhHdVN4LTFXZ0lmZUViNVBCdnBETEhzanJwamxVT1pabEtUa1h5LXBRU1FRQWRHY9IByAJBVV95cUxNWVZQcWN0WkdkZTdUbjBoY3BGNWE1bXpXQXRFelA5V0FIM1ZpQTRSck1wbU4xNHFCOVlaSmJ5UzU3SlRpQ1FTTTNuMEVMelZudFVoYkdURzctSFBNQ1VaRnN5QnBJYV9BRlZUWUthNWt2X05nQmJEem5Ha2p3VkhTUFQxLTNXVWhLU0JRcFVMTjhhVkJ1ekdHRkozNjkwYlFWMEJaSmZoSVJ2T2FSVmx0UjJxek05NDFoc3F4aFp2cTUyeC1WM2poTDhTQUhpSFNPdzdBX2o0OUozQkU0bkVXNXppLVo4bEl5N2pUd2xYQ0NBdXZVbU1EaW1iSXVEZ1ZvYW8xb05iZjZ1SGdjNlJjOGJuWkZndURyMlZyenRocVVQd2o3bGtyR1lhN3lSamVQc3BFWktvSEZrYlFQU2dtaEdrOExEY3Mz?oc=5",
       "source": "The Times of India",
@@ -2642,8 +2876,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "35caefb75457",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2655,8 +2889,8 @@
       "via": "google",
       "domain": "urbanasian.com",
       "id": "47eb82a1bfca",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2668,21 +2902,8 @@
       "via": "google",
       "domain": "hindustantimes.com",
       "id": "916242fc25f7",
-      "story": "a9357d4a0885",
-      "spread": 25
-    },
-    {
-      "type": "news",
-      "title": "'Khoon Choos Le' Singer, Arjun Kanungo And Carla Dennis' Wedding Card And Guest List",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSEFsZm5IQWRFSF9iYUkyR3Z1VVQtQmNRTTN1TzNNUXRweHVSSE5sQWhCVkFIenBBbWVFQTZWTDcwWDRDdTZVZW5WbFVQSVNwRzk0WUZaRVNXTkkwZUN2R1VIMGJyNFhnU052dmJoNVBqUzE5cjk2UVBZb0Q1akhWT2gydl8wYnVDaWFBVnlKelVHUV9kT2d3V3BMWlZhZ09GWmtEdW5aY2ViYl9ReTBLZm9KT1ZVem9ScFlKU3FHUzNZOWtlVTFaeDY0bUlKNHc1eFJJaDB3SkPSAd4BQVVfeXFMTkY3LVNHYXFkSmhXZUo4eDh1SE1sVGlwMGZTVnR6bzNsMzVJcWg2dElRUDFLbVR6dkNId2s4VkYwbXlqSUJQZ1hmaDRCNmRydmVKMFRJZGhuOXNyT290T1J0dkoxejRYTWpZcnJ2SVQ5eEo1dlhBY3hieVYydVdrMW40dlRaQ2ZqUzMzUlBwYS0xT1g4X1NldlE0MEhDbE96U0M0ZTZjSkJ3a0hpSkpQWmlITDRNNXUwTEQ0WlVxNHI2MjNMUnowdi1lTUljbEE0NFpSZkFQLXJWVlA3S1RB?oc=5",
-      "source": "BollywoodShaadis",
-      "date": "2022-08-08T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "bollywoodshaadis.com",
-      "id": "a9357d4a0885",
-      "story": "a9357d4a0885",
-      "spread": 25
+      "story": "35caefb75457",
+      "spread": 31
     },
     {
       "type": "news",
@@ -2694,8 +2915,21 @@
       "via": "google",
       "domain": "mid-day.com",
       "id": "065d9c1a841b",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo to marry Carla Dennis",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYVlPalRuZ2pyNlJhSXNrNldBeFZLR2dCbFdpZElxSkhsTG9YWFJkWF9lVVZFWFpxRUlUVTl1MGdkWWRHcG5uSm1NSnROcmV2cG9VWE5FeEJrcFpVdUJzbVk3OFFNUS0yQ19PVC10NFpqSk1YNGctTzJBSy1yS0haWEZla09YWE9GNDFZN3llZDhaSzQzclHSAZoBQVVfeXFMTXVfRDd0M1pQQUpRNGdmZXFPRE5VZzhtY3BRZ0w1M0JtczRGNFVKS09WWHNrNmk2Y01DRzJRU1ZGN1plWkw3ZXJrNnVva1hPem5YQktvNjhGUFphNjBLcndwUFpwMjZuV3RUelRTd3p5cndVUlM5YW9CUGZqSG9yR2xjT3N6YUlrcGlIOXlsR2RiTTRDN1NVYVVvZw?oc=5",
+      "source": "The Tribune",
+      "date": "2022-08-01T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "tribuneindia.com",
+      "id": "75c5c69cd0ad",
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2707,8 +2941,8 @@
       "via": "google",
       "domain": "indianexpress.com",
       "id": "70f302e93ba2",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2734,7 +2968,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "b75fc285bb45",
       "story": "b75fc285bb45",
-      "spread": 1
+      "spread": 13
     },
     {
       "type": "news",
@@ -2746,8 +2980,8 @@
       "via": "google",
       "domain": "timesofindia.indiatimes.com",
       "id": "ffaf9d13448e",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2759,8 +2993,8 @@
       "via": "google",
       "domain": "bollywoodshaadis.com",
       "id": "2a8137d8986d",
-      "story": "2a8137d8986d",
-      "spread": 1
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2772,8 +3006,8 @@
       "via": "google",
       "domain": "jagran.com",
       "id": "69dcd1bd29b3",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2785,8 +3019,8 @@
       "via": "google",
       "domain": "thestatesman.com",
       "id": "b0a909088fd6",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2798,8 +3032,8 @@
       "via": "google",
       "domain": "ptcpunjabi.co.in",
       "id": "54f19b1d1cb8",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2811,8 +3045,8 @@
       "via": "google",
       "domain": "desiblitz.com",
       "id": "2b66999d14c9",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2824,8 +3058,8 @@
       "via": "google",
       "domain": "amarujala.com",
       "id": "468e849fdc27",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2837,8 +3071,34 @@
       "via": "google",
       "domain": "freepressjournal.in",
       "id": "9697e3988fe4",
-      "story": "ffaf9d13448e",
-      "spread": 9
+      "story": "b75fc285bb45",
+      "spread": 13
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo | Wedding | August",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTml0QldLMjFlU2F1NWpmLUVieUxXbWstRHZILUVrQXc3aUFIa3hWU0ZKRlRMdF9vWjRwMXdMaVdsRk1ZTE05UjRrWnNsVkJhSVlxR1RyVDJpeEdkVWcxNzZMMnhzaEtvQnQyUU1ObVgtZHhZdXJNcGotMTVwb042dGdSOW1VQTRtVE56VmVzNlFkdWo3YXdBaXFTWlZxNkRMYWRTSldlM2Y?oc=5",
+      "source": "Herzindagi",
+      "date": "2022-07-30T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "herzindagi.com",
+      "id": "2f49af734f9b",
+      "story": "b75fc285bb45",
+      "spread": 13
+    },
+    {
+      "type": "news",
+      "title": "SINGER ARJUN KANUNGO TO MARRY ACTRESS CARLA DENNIS | 30 July, 2022",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTGRFS1JNSU1Zcm9UdTc0bmhOM0M2N29iaElndF9PSWhsaHRSWUVCZDFLV2FHQWRwcUt4bEZWeEhfUFZaSmZNMl9kY1hSejhXREZkenNIQmJTWUNXNUlIdEljWTJqNkdWZ25IUEJZZHFuclVXNmtRclFRMWlORFVQR3BCeXFzVVE4aUxhcmtvdFJlTnBIVjFWMXp6T21FczhTWEtz?oc=5",
+      "source": "Film Information",
+      "date": "2022-07-30T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "filminformation.com",
+      "id": "b44144c97491",
+      "story": "b75fc285bb45",
+      "spread": 13
     },
     {
       "type": "news",
@@ -2955,6 +3215,19 @@
       "domain": "zoomtventertainment.com",
       "id": "ed57575582e8",
       "story": "ed57575582e8",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Photos Hansika Motwani, Shenaz Treasury, Punit Malhotra, and Arjun Kanungo snapped with his girlfriend at Hakkasan in Bandra (3)",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNc1NaR1EwMnJHT1VXRXB6aG5mRzZfbkVnZ1hVNG1Yel9ZdWp5MmwtMlkybm1udHRSY3Q2NHR1ZjB6Z1o2YmVwSTVxZXlXRGxRaU51Q2k4NVVvUUJfZjBUUGRCSWREb1lyU2ZaUzVKVGxNOFNiVmxvQVJra3VjMDUxOUlud21qeFllYzhYWEpIOVdCMXF5R3F0c0lQYzBxY1NiMENKSVpsRUlXYW5FWTd5Q1NVMnN0QUpRb3FKS1JMVGVLUGMxWlpiaGJYZ25IcWkyOGh6VklIY3d5MFMyamVrdTdkWlA0MTd5bTJ0RFh6R24zQlpmeGgwTHl0bzdjLS10Sm03Y3NsZW1fZ1VvUE8wNDhPNXZuY1l5cDBHbVhDemxpZzlENUd6M0xCaGNiMnotVHhvQjRucDBlTkxRYjlabzhJQTMwZDdLUzNYNG1LaE1GaXRmdW1lZnpGREYzZjFmNFZpbzZGdlEwaUdoNlNHMmNxWnNCMW1mUXJSak5pcjRabHF5VUFzMFVYWnJKRG83dTBzd1NvYw?oc=5",
+      "source": "Bollywood Hungama",
+      "date": "2022-06-22T04:07:33.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "bollywoodhungama.com",
+      "id": "759565c9550f",
+      "story": "759565c9550f",
       "spread": 1
     },
     {
@@ -3167,6 +3440,19 @@
     },
     {
       "type": "news",
+      "title": "Photos Arjun Kanungo, Sophie Choudry, and others at Parcos Beauty Influencer Awards (4)",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPN3BuRDZ3VmhvYkhWalAxMGZieFBiakdGNER2SHlUWWJkUV9tV2dLUkNyZ2VxdkRLYVo0YldqUlliU2VzcENHdkhxVUpwRHVIQ0FPZEMxelJRdXlZNGxnal9vaGJrbXRyaTBKVWE0TTZ5dHJXSlZubmdlRFdIamNKSVZDMkMzY0RfZjJzU05NNzJMaDA1a0lBU1NxQWpzS3FQREtYb1Zndk92X0o3UzFZbXUwSUtpSklMeWtiNi1ZRDFvWW9MR0tqaFlQeElTUTFQLVFBYk5FUFNmWlFUajVTb0hZUDBBMlVqVGswZDExZGlMWVZ2NkdPcG1mZWs3S1FudjNHenIwcWxFZzdGaXRLb1hJUy1QOUFDalJLUGlBZDVwQ1RJSVhNYmlOX3h5eEQ4UmhnNG9xTElJc1Fw?oc=5",
+      "source": "Bollywood Hungama",
+      "date": "2022-03-25T23:08:17.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "bollywoodhungama.com",
+      "id": "b1d22e7edee0",
+      "story": "b1d22e7edee0",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "Arjun Kanungo to judge new digital show 'Roadies All Access Star'",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYWVHNkg4NFptY3M2Z3ZOZmtCUlNLa0dSX01yNW5PM1JnOE0zTEpZRUJ1UGxab3ZlMW04TU8wTUFMbTA4NjNvb041Yy1xYldzOV9TNFdlbTE2TmVLR0tzM0pNUnZaOGwyX3hPZ056eU91Ykd0RENScXZWMWpkakxOVkVCOTVlbi1CODExVS1pbjZVYUdCMU43c0dwS0RmN2YzZ29jWGs4VnpVWjJmaTR2MG54bWF4TklxOGpOcWtiYlRyVDA4UkU2QXpNYll5Wng5bzhxSdIB2gFBVV95cUxQcjFZWHk1dHpRaWlWT3RSMVNSSkxId3RuTmpzM1h0ckx6R3loWWZka3V1aHNqczBvckxpbWNuYmZKdnl1eTBEQjBTQVJvcjZkdGREOF9vWlBYLTA2QmNoZ2pDUWdTckxPZVNFcnNDdmdJY1VZUENXMlJwU0ZGNktUcTBrVURhUnR2c0hjZkRIalZ5SUR1NnNDRjN0WDhHN1ZsNDBJS2VoN2FHdndfUmxZNE9MZzNZc25fZExTUWg3c2xmN3V3YzBLNW00STl5eDZvY3Jad09aemtRUQ?oc=5",
       "source": "The Times of India",
@@ -3188,8 +3474,21 @@
       "via": "google",
       "domain": "mid-day.com",
       "id": "6951a6886f4e",
-      "story": "6951a6886f4e",
-      "spread": 1
+      "story": "ff435d938840",
+      "spread": 2
+    },
+    {
+      "type": "news",
+      "title": "Roadies All Access Star: Arjun Kanungo, VJ Gaelyn to judge and hunt the next big digital face",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU3Q5QW9qbmc4NnNsbDY4bDdiUTVrNnFoVmNGdmxTMWhKLVNMWFY4YXR3ZUdpUVJTZ0NjelNDXzFMTXRuRDlRV2doWG02MDdSNENMMFNkd0ZIX0dwR1VZNUU3RjhmTkNDWkVFU2xJVmZzekZBS3FvX2xydDNKbkRYMC1STkZ3eGJob3dIRDVvakR1dFExZUFBQVc1THZtdmVjeE5GOVJGalNxNUs4dXlYOTNRYkhUSnA2RXhTeGRjM1lGYTR6clEtbk9DVnJGWlVHSnpJQVhBamNJSk8yTVlaaTVR0gHnAUFVX3lxTE5IOENTdkI3cHBTTWJtMmtMa1FXU0lEWTBiRDRKZEF2S0FHekZ2RXkydTVGUEVsbE4tdGlveG10ZkZKSkxhY2dfTmRfQTBlLU92VnFFT2wwSzY1WVV2Nk8tcVZJTDh2MlZkeU1ETzY3Yl81U2dGOXg5MWdVU1hHUXgtMmZFOTc0QUpTX2RlcDVmbV9vWVRoNVV1ZGo2ekhMVG94U0hCUUxsejc1ZnRkQ3J5ZV9yMS12SjBtQXRDUVpaNkVrRTRnY19FQjdta2pWbDdGNmJEc2t3WllPSUlJWkJnSlBTNTFzaw?oc=5",
+      "source": "India TV News",
+      "date": "2022-01-25T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiatvnews.com",
+      "id": "ff435d938840",
+      "story": "ff435d938840",
+      "spread": 2
     },
     {
       "type": "news",
@@ -3490,7 +3789,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "8d24e25ba509",
       "story": "8d24e25ba509",
-      "spread": 2
+      "spread": 4
     },
     {
       "type": "news",
@@ -3516,7 +3815,33 @@
       "domain": "mumbaimirror.com",
       "id": "68f65bf37792",
       "story": "8d24e25ba509",
-      "spread": 2
+      "spread": 4
+    },
+    {
+      "type": "news",
+      "title": "Radhe Actor Arjun Kanungo Describes His First Scene With Salman Khan Exciting: \"I Was Nervous About It\"",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdGd3YWRUOUt6SG9VeWJ2dGd5VkhLcnRMd3lhUFh1NFNCLVdydm5IaVVIazRwSHRxejRwdU40cXRGY1pfWUdUQlAyNzVQdFp4RXBoQUdma1p3VWEwUUNUTm5YWThoLXZRN3JfNHd5c1dmRXJBcF9scXpMMm53MlR4RDI4RG1nUW41Vm11TnB5TjRNWDQtSXI4Mkx4UGJPeXNNbGEyM2U4TnN2NURERTN0LV9ZYnNJYWZZcy1oeVlYTEZMTkRPUFk2dnVmUHA3MUNEODJOQ1N3?oc=5",
+      "source": "Koimoi",
+      "date": "2021-05-06T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "koimoi.com",
+      "id": "d15615a043ad",
+      "story": "8d24e25ba509",
+      "spread": 4
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo 'was nervous about' first scene in Radhe with Salman Khan",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbFJoU2xyNTRubFpsNjE2eFZEY0FYcjVPa2d1WFEtdThYOWdIQ3hwSnpPdEpwZ0xhZnc2Yi05WTdKZDFLSUVjZnJTd1h6TWRPRFpvZkhZMHQ0VmlYaThMdFJVZjFKcWNCUmstQXFmYWlSXy1RXzZHX0M1VEYtZVkxdTRWcmxSMEpwcWx0YzF6dGVCcm1BRndrdXFtWF9PS2RDcGc3aXZnaFAwbEpZYjNfUnZYUkpnWThITjY1c2lhRDkwTnJCem1pV0JRUmpaLWloWDdzYVUyQUs3Q19vbDFiM0htSkgxdkxSb1lkX09idWFzbkXSAfMBQVVfeXFMTWxSaFNscjU0bmxabDYxNnhWRGNBWHI1T2tndVhRLXU4WDlnSEN4cEp6T3RKcGdMYWZ3NmItOVk3SmQxS0lFY2ZyU3dYek1kT0Rab2ZIWTB0NFZpWGk4THRSVWYxSnFjQlJrLUFxZmFpUl8tUV82R19DNVRGLWVZMXU0VnJsUjBKcHFsdGMxenRlQnJtQUZ3a3VxbVhfT0tkQ3BnN2l2Z2hQMGxKWWIzX1J2WFJKZ1k4SE42NXNpYUQ5ME5yQnptaVdCUVJqWi1paFg3c2FVMkFLN0Nfb2wxYjNIbUpIMXZMUm9ZZF9PYnVhc25F?oc=5",
+      "source": "Bangalore Mirror",
+      "date": "2021-05-06T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "bangaloremirror.indiatimes.com",
+      "id": "cfab806c8bba",
+      "story": "8d24e25ba509",
+      "spread": 4
     },
     {
       "type": "news",
@@ -3529,6 +3854,19 @@
       "domain": "spotboye.com",
       "id": "d08759c922c2",
       "story": "d08759c922c2",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Singer Arjun Kanungo Reveals His Wedding Plans With Fiance Carla Dennis- EXCLUSIVE",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORjRTekV4RmtpVjdjdHphS1QtQUVfRmFFWmNSaDNSeGF4X3lrZmhVeGRRY1h2V0tEa2FsbWt0MnN2VE1VaDdsYnRpc09TZVYtQzBZVmlyMDNmU0VKblNWdzdnN3BMWVpvczQzY0dSeEN5NWFVdUlpZWUtVTFwVWk2U01QZC1VU0lYdGNoYl9qSGZrSnRhQi1YcTROUkd6cF90cW40OC14QlA3dFJLUUo2YjdjQUZlb2tGbk1iVkV0ME45UzZvRzJZVlFaVlVPblZYU0pyOVlITzhhMEx6WkhKaEhB0gHnAUFVX3lxTE9PQUhHU3RIRVVsZ1EtZ2l1T1hGb2lva3BWdm0xWkVjUGhINjlIbUhSWUlCbEFFT0JWVklXMmNEYzZYTlBSRHRhdjZoaUJXVS1MSVY1QldleXg3SWhzOVlKS3VQakJmcm52MDE1c3F6RXdCR0Y1THl5RlJCc1FyYU1DNUJuNks2TWV3eEdEX2xpWFFTbU13ejczMjdfV25zYk1lREFEQ0kxNnlSOG02c2FnYTVCVFEyci1vSXc4dW5rWFExY2ZiU0FzcE5EQjFHcXh3TnROQUdNOHh4YlJYQzExZTlPNlhKaw?oc=5",
+      "source": "SpotboyE",
+      "date": "2021-05-03T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "spotboye.com",
+      "id": "9f4d6a6d286c",
+      "story": "9f4d6a6d286c",
       "spread": 1
     },
     {
@@ -3757,6 +4095,19 @@
     },
     {
       "type": "news",
+      "title": "Arjun Kanungo Says Waada Hai With Shehnaaz Gill Is Based On His True Love Story With Fiance Carla Dennis, 'Girl Really Wants To Marry, Boy Doesn't' -EXCLUSIVE",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQcVNYZlBZYkxNeFM3UXVGcFlTb0xMVlYwT0VNZ1daNUhIb2VrQnRkNHRUamhxYUtyem1hSHNZeXdPV0YzTF9ucDhiaUlzMEhTUFR3SWJnMFJSd0lic01xOW1xM1ZuOGJDSU1HUmxWNTI3SXgweHBWRGdzOHlnaFhCdkVkdTd6R25KU1RPbjZMV0lzUk9rQjV2Ymp3VUVyMmc2UW9IbXNRTERMR0NXbWdYUXJhWjlvOEJBM1EzblJzRTZPZDFtOUFyLUJjOVRLd0dWNmZOZWlOaFRkTnRtdzRUc0NzRU1nZFVJMlNZS0tMc1JkbVFlaTV1cllxWGthNlZpaS0wM2VvamxyVC1XbU1zbTEtWFpMYjBuT0RiOFRuajFobnZfMXUtMmp2ZGxtN0VPR3YzcmppckV6d9IBvwJBVV95cUxNOVRRcHlaLTZaYXozc2dpcjBBVkhsOXoxR1phUzdlSnkyMzVqWUVFVnQ5TmwwNGpXV3p5dDkyeXZlUnhCVE5MRlhseFRhRjdVRnFOTEVwS0RhWTVfajdZTlZCLVpmRjZZcktPLTZ0VFFXLVItUmJuT3Rmd3h2NWRXYlJxNmgtaENzMGNJR0tETk1MNjd5X2lmaGVvUDRkR05vU1FrOG1ON2dNaXUxWXhSQUtqSnlaZnhCOHktSE1xM0dXbW9aTlk0aXcwN2xRRFpYYmo1MkFqZG1JOWY1bkFyM3NDMlZSdVNWSVQwRzIwTVhLLXpYT2M0RTd4Q0NBUE0xTHc2S0FNeTBSaUd1bTgwZWZVemtoUHFHRmtIeXYtcGdseTBGcXFvaUd3SlJ1V0JsYkxGbDg4azg4OFcwVmhR?oc=5",
+      "source": "SpotboyE",
+      "date": "2020-11-11T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "spotboye.com",
+      "id": "12a74041d3eb",
+      "story": "12a74041d3eb",
+      "spread": 1
+    },
+    {
+      "type": "news",
       "title": "शहनाज गिल का नया गाना 'वादा है' हुआ रिलीज, अर्जुन कानूनगो संग खूब जमी जोड़ी- देखें Video",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWG40VGJLU2tjcFZWZ2liX2wxSVdTa243WVVlcUVfX1lxVmtleVRrRjVOSVhLQ0s3ZEVyRlVxY09YNnZkaE5YWFRoU1NYcmZMemhGbDJIYkhhUGl3MGNoa2MwajVfR0laa01TVHk3SFhyd05KdUh2cE4xWnlRdzU5OHhxam1mSnlLUkMtQXhNMUhHbTMwU3oxVEItMDh6dHkxMERkcEQ0UzhqRXVnUFMwMlYxWVU0Nk0yX0VLdGdR?oc=5",
       "source": "ndtv.in",
@@ -3935,6 +4286,19 @@
       "domain": "youtu.be",
       "id": "94be5ddbe84a",
       "story": "94be5ddbe84a",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo and Carla Dennis share their experience of fighting COVID-19; Watch",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMTFkcGQyQlE4Slg3X3RfeHJGQ1JjZWd6M3o2VERfc1ludDkyRmlzbGtOb0YxdHdYOUZFX3ZZbjFDV093ZUNROVBKcnpPUHlRN2NWNWVraWZBM1ZLZ1NwcHFMeW1vdDFQbm9waTRZSndJcXJMWTlPVXd5YUR2X0hSddIBhgFBVV95cUxQRUxtRTFwQU1IXzBVSnFMVkhGbkV6eFJkbDNtNVlLMEJ5QlF3N0EwYkpVUDItcVctOE5vMVR5SWppQ2E3VDIzODB4YXBDaGxSTGkyQVFKaXY3WTREYWZqSTRDRl9tUGxqWjlzbjF6S1pyZDJpWjMyT1FqR2k5OUREUzdmc2w3UQ?oc=5",
+      "source": "Republic World",
+      "date": "2020-08-21T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "republicworld.com",
+      "id": "babd2416975f",
+      "story": "babd2416975f",
       "spread": 1
     },
     {
@@ -4390,6 +4754,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "ef31b786c3b8",
       "story": "ef31b786c3b8",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "“Whispering Challenge Ft. Arjun Kanungo” video on YouTube by Samreen Ali gives a fun game idea - The India ...",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMVZNSHJ0Skw5UThtamNzOTFuSV9GeExMNGpqc0syZmxYenZQMl9UVWZ1SFJ6UUtoMEgySWRRUXh3ZjB5YVVva0k1Z2xsOXk0MnV5Y1NhM1pqbzR0TEhzQnJrNnVHLVpwRUR2a0FpSFdpWE9va3J5SDU1V2twX3RFSGdlZ3ZRXzFrSmZBU1JzWUJQVFhqOWdGNmJxZ3diNUNCaWd1NEhQSkl1VUhQemhDQjQxMVRFNkZEbFBaYlRUSlJGaFh3MWJ6QjNBcTN0d1I00gHQAUFVX3lxTE8xVk1IcnRKTDlROG1qY3M5MW5JX0Z4TEw0ampzSzJmbFh6dlAyX1RVZnVIUnpRS2gwSDJJZFFReHdmMHlhVW9rSTVnbGw5eTQydXljU2EzWmpvNHRMSHNCcms2dUctWnBFRHZrQWlIV2lYT29rcnlINTVXa3BfdEVIZ2VndlFfMWtKZkFTUnNZQlBUWGo5Z0Y2YnFnd2I1Q0JpZ3U0SFBKSXVVSFB6aENCNDExVEU2RkRsUFpiVFRKUkZoWHcxYnpCM0FxM3R3UjQ?oc=5",
+      "source": "The Indian Wire",
+      "date": "2019-06-27T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "theindianwire.com",
+      "id": "dcb0a09e8a7a",
+      "story": "dcb0a09e8a7a",
       "spread": 1
     },
     {

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T07:57:18.349Z",
-  "count": 380,
+  "updated": "2026-12-30T16:11:11.562Z",
+  "count": 382,
   "sources": {
     "bing": 10,
     "google": 100,
@@ -8,12 +8,25 @@
     "google+Arjun Kanungo song": 100,
     "google+Arjun Kanungo concert": 25,
     "google+Arjun Kanungo interview": 48,
-    "google+Arjun Kanungo Island Vision": 10,
+    "google+Arjun Kanungo Island Vision": 9,
     "google+Arjun Kanungo new single": 51,
-    "google-hi": 27,
-    "youtube": "failed: HTTP 503"
+    "google-hi": 28,
+    "youtube": 15
   },
   "items": [
+    {
+      "type": "news",
+      "title": "Arjun Kanungo: Movies, Photos, Videos, News, Biography & Birthday",
+      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNYnNDX2xrOTJzb2JCdEVaVUJRY1pBMl9RVjZTaG9qcnU3UzhQLVNZTk9lRmtwLXQzWTV0S3lxd0NSNjZjMVd4c0QwM0V6SWdITThnd0RKSjJRVm1YcTRuSkh6OElIaW5NOExwTGJ3enQzV2d5Z2JIVkNla3Fyb05tZDJLOGotMzk0aWduTHdEYzl5Z21JV3U0bFFkUEhxTUktMlM5RnhsTTJ5QURRdjYwdWp1M2pyRzhobFphSzVGZEZ0ZTJnQWR0cGQ3ZzJlcWctX1RXSzdNZkM4NldacS14dGRkT09BNHRmb1pLZ3NnS2JvYTRjVU1VTlhJdnBFM3hGOEloMFhHVmxSTHVueUtEOV9OMjVaZXM3WWthNDAtRXNuQ3dGd2FGZjNPM2F5ZU5UWVNzRmZYcVZaamVzZjR0bVl4cFJJTDM0VUowMnJTRi14RXM4VEFZMUZ5N3FqYkk0MVE1Y2pZQzZzbUxGd1oxLVl5WFNSQU95?oc=5",
+      "source": "The Times of India",
+      "date": "2026-12-30T03:02:36.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "d5ce4613e737",
+      "story": "d5ce4613e737",
+      "spread": 1
+    },
     {
       "type": "news",
       "title": "Arjun Kanungo on his return to music after a hip injury: My doctors were telling me, you might never run again | Hindustan Times",
@@ -4143,6 +4156,19 @@
       "domain": "indianexpress.com",
       "id": "fe49181b25ae",
       "story": "fe49181b25ae",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Watch: 'वादा है' गाना हुआ रिलीज, शहनाज गिल और अर्जुन कानूनगो की दिखी शानदार केमिस्ट्री",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOEpUX3A3dndxUmZ1ZFBPdTRRMnZVdWxVSDRpcWRzUktsb3pHenNZNGhFcmpxLThDSkc1b1VYbEI5NzBnUEo5X0hzWFNabWNaWXBJSmt6eXdudmdiRnJpdXdfS0ltbXlpaHRhRm5TRnNLbHRZcElOTjhjaHE5NndjUTJMREhQcEFQVFFWczg1VjZyU1ZndHRtNUNiNFFHbDNrUkRHdnhXYUrSAa4BQVVfeXFMT1NYMFNPcnVYWEd1eV9XeUYwc1Qyb3BZbVB3SDJZZVE1WHY1dVFxTmxSMEdhdkFtMzhFR0lVRVhHWm55MzVxaFAzVjV0Uk5CUHJsN3k5M1F2M2toYWhmWkVZX2NOVXhaY2lrYWFMaG9DTGNNWjd5bGhiMm5DcGZJQXRDRU5vT1MwVmFPYldHSkxoOEpXR2VqQjI1aVAwUVh0dFgzak5wS2UxcTFZZUhn?oc=5",
+      "source": "India TV Hindi",
+      "date": "2020-11-05T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiatv.in",
+      "id": "76acf5b71aca",
+      "story": "76acf5b71aca",
       "spread": 1
     },
     {

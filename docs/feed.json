@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-30T16:11:11.562Z",
-  "count": 382,
+  "updated": "2026-12-30T22:09:37.562Z",
+  "count": 383,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 25,
+    "google+Arjun Kanungo concert": 26,
     "google+Arjun Kanungo interview": 48,
-    "google+Arjun Kanungo Island Vision": 9,
+    "google+Arjun Kanungo Island Vision": 10,
     "google+Arjun Kanungo new single": 51,
-    "google-hi": 28,
+    "google-hi": 27,
     "youtube": 15
   },
   "items": [
@@ -2916,7 +2916,7 @@
       "domain": "mid-day.com",
       "id": "065d9c1a841b",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -2929,7 +2929,7 @@
       "domain": "tribuneindia.com",
       "id": "75c5c69cd0ad",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -2942,7 +2942,7 @@
       "domain": "indianexpress.com",
       "id": "70f302e93ba2",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -2968,7 +2968,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "b75fc285bb45",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -2981,7 +2981,7 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "ffaf9d13448e",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -2994,7 +2994,7 @@
       "domain": "bollywoodshaadis.com",
       "id": "2a8137d8986d",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3007,7 +3007,7 @@
       "domain": "jagran.com",
       "id": "69dcd1bd29b3",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3020,7 +3020,7 @@
       "domain": "thestatesman.com",
       "id": "b0a909088fd6",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3033,7 +3033,7 @@
       "domain": "ptcpunjabi.co.in",
       "id": "54f19b1d1cb8",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3046,7 +3046,7 @@
       "domain": "desiblitz.com",
       "id": "2b66999d14c9",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3059,7 +3059,7 @@
       "domain": "amarujala.com",
       "id": "468e849fdc27",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3072,7 +3072,7 @@
       "domain": "freepressjournal.in",
       "id": "9697e3988fe4",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3085,7 +3085,7 @@
       "domain": "herzindagi.com",
       "id": "2f49af734f9b",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
     },
     {
       "type": "news",
@@ -3098,7 +3098,20 @@
       "domain": "filminformation.com",
       "id": "b44144c97491",
       "story": "b75fc285bb45",
-      "spread": 13
+      "spread": 14
+    },
+    {
+      "type": "news",
+      "title": "Who Is Carla Dennis? Model To Marry Singer Arjun Kanungo In August",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUDdLdmphYVNORWdsMFM0TTRTNnZlcWx3c3RLSzR3dEpHa3hTNUJybVdSRk5IRlpWOVFhVENuNzZYUmxpS3ZMS2xGRzJCdEVhLUNYSExHVmdJSmhMRzZjSTJqUl9NM0M5dFNHTGZJSnpLOHZaMnppTVlUWUg3RmlzaQ?oc=5",
+      "source": "SheThePeople",
+      "date": "2022-07-30T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "shethepeople.tv",
+      "id": "702c6a01c338",
+      "story": "b75fc285bb45",
+      "spread": 14
     },
     {
       "type": "news",

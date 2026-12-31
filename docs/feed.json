@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30T22:09:37.562Z",
-  "count": 383,
+  "updated": "2026-12-31T02:46:09.440Z",
+  "count": 384,
   "sources": {
     "bing": 10,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 26,
+    "google+Arjun Kanungo concert": 25,
     "google+Arjun Kanungo interview": 48,
     "google+Arjun Kanungo Island Vision": 10,
-    "google+Arjun Kanungo new single": 51,
+    "google+Arjun Kanungo new single": 50,
     "google-hi": 27,
     "youtube": 15
   },
@@ -3984,7 +3984,20 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "e7d683aa76ab",
       "story": "e7d683aa76ab",
-      "spread": 1
+      "spread": 2
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo on nostalgic trip in new song ‘Statue’",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZmtqRHA4UXJ3Mk9RalhwaGJ2djh3NDFoNDRCN3NXSEtiX2hyRFhfdTNfdThHYnl6WnpUc0ZLaU00OFczWEVjUGVIRGtOT21RU1gteWxKSzdVbTlCb0QyanBjTmVtVEZDTVRTNkh1c0ZJdTlqM3l2WG4yWmVxOXJ3OFlLVDFMZw?oc=5",
+      "source": "INDIA New England News",
+      "date": "2020-12-22T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indianewengland.com",
+      "id": "297d9e1d15db",
+      "story": "e7d683aa76ab",
+      "spread": 2
     },
     {
       "type": "news",

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T11:03:30.297Z",
-  "count": 385,
+  "updated": "2026-12-31T18:50:06.397Z",
+  "count": 386,
   "sources": {
     "bing": 10,
     "google": 100,
@@ -9,7 +9,7 @@
     "google+Arjun Kanungo concert": 25,
     "google+Arjun Kanungo interview": 48,
     "google+Arjun Kanungo Island Vision": 10,
-    "google+Arjun Kanungo new single": 50,
+    "google+Arjun Kanungo new single": 51,
     "google-hi": 26,
     "youtube": 15
   },
@@ -3893,6 +3893,19 @@
       "domain": "spotboye.com",
       "id": "9f4d6a6d286c",
       "story": "9f4d6a6d286c",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo's new song 'Famous' aims at spreading positivity",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWluWC1rTE9Qc3B2aHBsYWdYRG5jTnJxRDk1UVI2MDc5SXpyaEZfZm1mdWN4eFBSZEN3bWxoN2xlZURScC1xWGltanFaYTcwYnUxT1ludHFub3JJT2s1ZzN0enlHYVBGY25YZ3VPQjBRcnNzaTVuMG0xODFobHc4Qkp2LUFIQ3pWVWlESk9qOTMyLThhXzNJa05IamdZY295NWxJ0gGwAUFVX3lxTE11YWhNaFZTV3J3YTRXcDFQMkZpdGx3NDFCaW1hb0ZKQjJpU0xFRTVjT3pwdHpFYjA2SVVPckhobUE2OHRaVExTTDdrX19yamNBVHlnZzNrbGthaHRJWUkweUl6Q0RpMTBVeldpX3JxYjcwSDctbGUxd3lGNFk2MW9ZNGluaGlrSkNYaHJKZkpxWFU5TEZhVE54dUcyeUpBbE5BdU9RV2liWGV5dE1ycXc5?oc=5",
+      "source": "The Pioneer",
+      "date": "2021-04-26T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "dailypioneer.com",
+      "id": "bd3cc18757de",
+      "story": "bd3cc18757de",
       "spread": 1
     },
     {

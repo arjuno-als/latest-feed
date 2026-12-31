@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T02:46:09.440Z",
-  "count": 384,
+  "updated": "2026-12-31T11:03:30.297Z",
+  "count": 385,
   "sources": {
     "bing": 10,
     "google": 100,
@@ -10,7 +10,7 @@
     "google+Arjun Kanungo interview": 48,
     "google+Arjun Kanungo Island Vision": 10,
     "google+Arjun Kanungo new single": 50,
-    "google-hi": 27,
+    "google-hi": 26,
     "youtube": 15
   },
   "items": [
@@ -1718,6 +1718,19 @@
       "domain": "timesofindia.indiatimes.com",
       "id": "53849eb9d149",
       "story": "53849eb9d149",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Arjun Kanungo is recovering after a stress-fracture on his hip",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRS11MmxXdEp4RG1FWGg0ZTJtSGxrRGFvdmh2TG1mLUg4aEFrV0hJeWFza1pkVUJ3WDh3RXNyRHdYX3BFQTNBTDNYdzhZSEI3SW9kRUNqc01DZkNyQ1ZNWDUxbG9XVWJxclNtQjNTM2Iwb3pkcGdxNklpNXNmQ2llTkFWN0VEVjZMQ253VlBqdzRyTGNlcG16X3hEQlhWY3RJLWtNU1VzWFMyNldjQ3kzZ0lNdWVRY1lnSEZFZ3NlbEdsRXpHajg4NnlpazRCOWN5Z0tTQ213d19TTlNKanRnd08yUGZxYVNnemfSAe8BQVVfeXFMTm5IUklxTEgxZldEQnJsZ2pZU1ZHZk8xbVBmbU81YXk0bW5SX2lqTjhVcE9IODQ3TktYSDdwczV6TmhEcWJsTDlLTWRDdEFLbFVxQi1RSkNkcE4tSnVVdG12Q3RhZDVUZ3lPQmgyZ3JDcW9OM1gxUC1BZ25yR2o5TTZhZVhzakdHMEVfQWljamRxcmpGUndsZHdsaUIzd0Z1S1MzNXNYOUJvbUlHYnE3czBTQzJmekxTVjNyb29Tc1hqR01leG05LW5nYVFKbmUyTnZIUXpvQzBlZG5kRUtxSk1PYWlZZjRjajhOYnNaUWs?oc=5",
+      "source": "The Times of India",
+      "date": "2023-03-03T08:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "15e5caeedeee",
+      "story": "15e5caeedeee",
       "spread": 1
     },
     {

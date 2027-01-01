@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01T17:29:03.261Z",
+  "updated": "2027-01-01T23:44:27.146Z",
   "count": 388,
   "sources": {
     "bing": 12,
-    "google": 100,
+    "google": "failed: HTTP 503",
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 30,
-    "google+Arjun Kanungo interview": 48,
-    "google+Arjun Kanungo Island Vision": 10,
-    "google+Arjun Kanungo new single": 51,
-    "google-hi": 27,
+    "google+Arjun Kanungo song": "failed: HTTP 503",
+    "google+Arjun Kanungo concert": "failed: HTTP 503",
+    "google+Arjun Kanungo interview": "failed: HTTP 503",
+    "google+Arjun Kanungo Island Vision": "failed: HTTP 503",
+    "google+Arjun Kanungo new single": "failed: HTTP 503",
+    "google-hi": "failed: HTTP 503",
     "youtube": 15
   },
   "items": [

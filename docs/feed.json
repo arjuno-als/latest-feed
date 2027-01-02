@@ -1,17 +1,17 @@
 {
-  "updated": "2027-01-02T06:29:35.846Z",
+  "updated": "2027-01-02T14:34:03.888Z",
   "count": 389,
   "sources": {
     "bing": 12,
     "google": 100,
     "reddit": "failed: HTTP 404",
     "google+Arjun Kanungo song": 100,
-    "google+Arjun Kanungo concert": 29,
+    "google+Arjun Kanungo concert": 28,
     "google+Arjun Kanungo interview": 47,
-    "google+Arjun Kanungo Island Vision": 9,
-    "google+Arjun Kanungo new single": 53,
+    "google+Arjun Kanungo Island Vision": 10,
+    "google+Arjun Kanungo new single": 54,
     "google-hi": 27,
-    "youtube": "failed: HTTP 503"
+    "youtube": 15
   },
   "items": [
     {
@@ -1721,19 +1721,6 @@
       "domain": "hindustantimes.com",
       "id": "b3c1cc987709",
       "story": "b3c1cc987709",
-      "spread": 1
-    },
-    {
-      "type": "news",
-      "title": "Arjun Kanungo: After a songs becomes a hit, music labels tell us replicate it, which is insulting | Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPZFpkanQ0NFFadEp0Yk1HeWdjWHd3MTV6cTVxRVUza0tVb2NqNkFJMzdRNDFkUGJxa2tsLWlTV3d6TC1LYTRfeEt1ZnZZbFcxNWdUMWpnVnltYmJzR1FCXzlFemowc3h0cE10ODdVbFl4a0JSWVk1MEpWZGx5OVRGd1p2akxuNV91TmVYNzZRaEdUeW1JaWN4SVpBV0tnaTVZcjlTc2NXcVFiTWFENUtXZGhWV1BRZmtlMDBmMTIzYlhSRlVQM251bU9nWk9JaEFlcFdOMjRPOWNJc2FpckJMRGhLTk5vMzBHZDFfbHVOS2JqZWlicEMySjFFWDBjSlJRXy1uTExQa9IBjAJBVV95cUxNaV9oRDNkRjN6NVFQQUNtc1BjcHI3eEdhX0hkUUNuQ2Y0Ni1EWklzei1wLXBqSndibWVvYTdUVTZVLUlKNHMyV3BkcVkwRU95eUx6QmVKRDNjdmpJNmczNzFaN29XUVdqM25wSzhYaWhqN0xwaG96eWl2QlBocm5Fdi1SdW5FeGVHUHFHbndja2NjbnNZQzZQcGdoNjRRLVItM2k4dFVNWFc0Vmx6djNoTkxlSzlOLU5HZHJGX0U4SzZoR05PUkJFUld0V1h2cFpNY2lwcTh4a3ZZN2JkMEJ2Zmt3MGZabDQ1TTB5cHUzS3E2SmtkbzVlWFNxMnlHY2JWb3VuV2dRRXBYYjJl?oc=5",
-      "source": "Hindustan Times",
-      "date": "2023-04-10T07:00:00.000Z",
-      "image": "",
-      "via": "google",
-      "domain": "hindustantimes.com",
-      "id": "73efff0f9cec",
-      "story": "73efff0f9cec",
       "spread": 1
     },
     {
@@ -4991,6 +4978,19 @@
       "domain": "dnaindia.com",
       "id": "ce20bb2a5311",
       "story": "ce20bb2a5311",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Gallan Tipsiyaan Song By Arjun Kanungo | Hindi Video Songs",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcl9XWnNrZG9RczlYYWdadmtYNkd5eTBqaGlwcDZYUFRSNWdRZkFpa2RHYjE5ZG03V1RNNms2eVdYTndadlVhaXBMYkJ6Vl9oQV96elRjWHJlbjZ1WUhZdndaSWpEZnFJb2M1cUl0M0U5aDlvMGk1Ungxb2RsZ0tMcHVQcDI3NmhTdTNqbUNzOTRjcTRmVF9fOUxjYlF6d3ZWdU1WaF82ZzRPVEx5Ty1HZkhVLWg4ZDgzSl9neWJBck9XdEwzTmFYSE1R?oc=5",
+      "source": "The Times of India",
+      "date": "2018-06-22T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "timesofindia.indiatimes.com",
+      "id": "4f9dfc286ac6",
+      "story": "4f9dfc286ac6",
       "spread": 1
     },
     {

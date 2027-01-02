@@ -1,17 +1,17 @@
 {
-  "updated": "2027-01-01T23:44:27.146Z",
-  "count": 388,
+  "updated": "2027-01-02T06:29:35.846Z",
+  "count": 389,
   "sources": {
     "bing": 12,
-    "google": "failed: HTTP 503",
+    "google": 100,
     "reddit": "failed: HTTP 404",
-    "google+Arjun Kanungo song": "failed: HTTP 503",
-    "google+Arjun Kanungo concert": "failed: HTTP 503",
-    "google+Arjun Kanungo interview": "failed: HTTP 503",
-    "google+Arjun Kanungo Island Vision": "failed: HTTP 503",
-    "google+Arjun Kanungo new single": "failed: HTTP 503",
-    "google-hi": "failed: HTTP 503",
-    "youtube": 15
+    "google+Arjun Kanungo song": 100,
+    "google+Arjun Kanungo concert": 29,
+    "google+Arjun Kanungo interview": 47,
+    "google+Arjun Kanungo Island Vision": 9,
+    "google+Arjun Kanungo new single": 53,
+    "google-hi": 27,
+    "youtube": "failed: HTTP 503"
   },
   "items": [
     {
@@ -4458,6 +4458,19 @@
       "domain": "ibtimes.co.in",
       "id": "c7f88454beee",
       "story": "c7f88454beee",
+      "spread": 1
+    },
+    {
+      "type": "news",
+      "title": "Singer Arjun Kanungo on Sonu Nigam’s Video: There Are Powerful People Who Control Everything, But Things Are Changing",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaXh5Z0NKLUlQSUZ5Z1NmazJlN3NfNVA3THlURHR1VEo1SXJCc1duc2pSQUY5VTBzaWc4YXFmS1dwb0puS0VQLWs0LTRMMW5PMmV4aUx3Vmk2NXZYVHZtU0lXRFdxRVZPSUc4VDFia04zRDFuc2xhMGRYaXplMTQ5N3U2QzVIMW02R2o4MEMxbVNWb0NTTVVPeDlXRDBjZHZrQjl4T2x0bW9vSnkwdFFDMW9EYVZ1SzVhNkl6V3VvVzlsMEIyb2ZpcHhwSi10N0ppdG05NjFUc3M1OFE?oc=5",
+      "source": "India Forums",
+      "date": "2020-06-27T07:00:00.000Z",
+      "image": "",
+      "via": "google",
+      "domain": "indiaforums.com",
+      "id": "94b4d3c825d1",
+      "story": "94b4d3c825d1",
       "spread": 1
     },
     {
